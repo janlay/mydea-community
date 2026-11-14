@@ -43,7 +43,7 @@
       "cacheTtlInDays": 1
     },
     {
-      "title": "$_subscription",
+      "title": "$channel.icon $channel.title",
       "service": "youtube",
       "query": "youtube_subscription",
       "params": [
