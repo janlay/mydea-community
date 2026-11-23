@@ -181,7 +181,6 @@
         "type": "object",
         "required": [
           "title",
-          "layout",
           "service",
           "query"
         ],
@@ -218,7 +217,8 @@
               "hive",
               "film",
               "library"
-            ]
+            ],
+            "description": "Required unless the service has a fixed layout: YouTube (service youtube), Continue Watching (service media.library with query continue_watching), and the profile queue. Such a Collection ignores the declared value and renders as hero."
           },
           "limit": {
             "type": [
@@ -287,7 +287,7 @@
             "items": {
               "type": "string"
             },
-            "description": "Publisher shorthand for the two text rows below the artwork. Entries are Title with Year, Rating (both case-insensitive) or an item field key; only the first two are used. Applied on import and subscription only when designItems is omitted or empty; exports never write it, and write designItems in full whenever the design differs from the service default.",
+            "description": "Publisher shorthand for the three text rows below the artwork. Entries are Title with Year, Rating (both case-insensitive) or an item field key; only the first three are used. Applied on import and subscription only when designItems is omitted or empty; exports never write it, and write designItems in full whenever the design differs from the service default.",
             "examples": [
               [
                 "Title with Year",
@@ -505,6 +505,8 @@
             "enum": [
               "empty",
               "titleWithYear",
+              "showWithDate",
+              "episodeLine",
               "rating",
               "resumeRest",
               "watched",
