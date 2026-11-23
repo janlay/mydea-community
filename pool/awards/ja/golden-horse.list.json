@@ -6,9 +6,113 @@
   "license": "CC-BY-NC-SA-4.0",
   "homepage": "https://github.com/janlay/mydea-community",
   "server": "TMDB",
-  "updatedAt": "2026-09-22T08:41:11Z",
+  "updatedAt": "2026-11-23T00:26:19Z",
   "description": "Mydea Community が整理した金馬奨の受賞映画（1962年以降）。各作品に賞の名称と開催年を付けており、Collection で賞別・年別に絞り込めます。",
   "items": [
+    {
+      "id": "golden-horse-2026-best-feature-tt36563084",
+      "mediaType": "movie",
+      "title": "We Are Born Good",
+      "awardYear": 2026,
+      "winner": "楊兩全",
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt36563084"
+      },
+      "award": "最優秀作品賞",
+      "awardOrder": 1
+    },
+    {
+      "id": "golden-horse-2026-best-director-tt38067963",
+      "mediaType": "movie",
+      "title": "Double Happiness",
+      "awardYear": 2026,
+      "winner": "許承傑",
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt38067963"
+      },
+      "award": "最優秀監督賞",
+      "awardOrder": 2
+    },
+    {
+      "id": "golden-horse-2026-best-actor-tt38067963",
+      "mediaType": "movie",
+      "title": "Double Happiness",
+      "awardYear": 2026,
+      "winner": "劉冠廷",
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt38067963"
+      },
+      "award": "最優秀主演男優賞",
+      "awardOrder": 3
+    },
+    {
+      "id": "golden-horse-2026-best-actress-tt38798617",
+      "mediaType": "movie",
+      "title": "Afterpiece",
+      "awardYear": 2026,
+      "winner": "袁澧林",
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt38798617"
+      },
+      "award": "最優秀主演女優賞",
+      "awardOrder": 4
+    },
+    {
+      "id": "golden-horse-2026-best-supporting-actor-tt37535198",
+      "mediaType": "movie",
+      "title": "We're Nothing at All",
+      "awardYear": 2026,
+      "winner": "江𤒹生",
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt37535198"
+      },
+      "award": "最優秀助演男優賞",
+      "awardOrder": 5
+    },
+    {
+      "id": "golden-horse-2026-best-supporting-actress-tt38984207",
+      "mediaType": "movie",
+      "title": "Sunshine Women's Choir",
+      "awardYear": 2026,
+      "winner": "翁倩玉",
+      "releaseDate": "2025",
+      "externalIds": {
+        "imdb": "tt38984207"
+      },
+      "award": "最優秀助演女優賞",
+      "awardOrder": 6
+    },
+    {
+      "id": "golden-horse-2026-best-new-director-tt33396536",
+      "mediaType": "movie",
+      "title": "Girl",
+      "awardYear": 2026,
+      "winner": "舒淇",
+      "releaseDate": "2025",
+      "externalIds": {
+        "imdb": "tt33396536"
+      },
+      "award": "最優秀新人監督賞",
+      "awardOrder": 7
+    },
+    {
+      "id": "golden-horse-2026-best-new-performer-tt43440269",
+      "mediaType": "movie",
+      "title": "Sayang",
+      "awardYear": 2026,
+      "winner": "Nandagopall Mohan",
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt43440269"
+      },
+      "award": "最優秀新人俳優賞",
+      "awardOrder": 8
+    },
     {
       "id": "golden-horse-2025-best-actress-tt33708662",
       "mediaType": "movie",

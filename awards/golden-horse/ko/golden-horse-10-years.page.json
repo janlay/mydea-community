@@ -5,8 +5,8 @@
   "icon": "ticket",
   "collections": [
     {
-      "title": "금마장 — 2025",
-      "description": "2025년 금마장 주요 부문 수상작과 수상자.",
+      "title": "금마장 — 2026",
+      "description": "2026년 금마장 주요 부문 수상작과 수상자.",
       "sortBy": [
         [
           "awardYear",
@@ -28,19 +28,19 @@
       ],
       "filters": [
         {
-          "id": "golden-horse-2025-year",
+          "id": "golden-horse-2026-year",
           "targetType": "movie",
           "field": "awardYear",
           "fieldType": "number",
           "operator": "equals",
-          "value": "2025",
+          "value": "2026",
           "isNegated": false
         }
       ],
       "filterMatchMode": "all"
     },
     {
-      "title": "금마장 2016–2024",
+      "title": "금마장 2017–2025",
       "sortBy": [
         [
           "awardYear",
@@ -67,7 +67,7 @@
           "field": "awardYear",
           "fieldType": "number",
           "operator": "greaterThan",
-          "value": "2015",
+          "value": "2016",
           "isNegated": false
         },
         {
@@ -76,19 +76,19 @@
           "field": "awardYear",
           "fieldType": "number",
           "operator": "lessThan",
-          "value": "2025",
+          "value": "2026",
           "isNegated": false
         }
       ],
       "filterMatchMode": "all",
       "grouping": {
         "field": "awardYear",
-        "buckets": "2024,2023,,2016",
+        "buckets": "2025,2024,,2017",
         "label": "{start}"
       }
     }
   ],
-  "description": "최근 10회(2016–2025년) 금마장 주요 부문 수상 목록.",
+  "description": "최근 10회(2017–2026년) 금마장 주요 부문 수상 목록.",
   "tags": [
     "award",
     "decade"

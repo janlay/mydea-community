@@ -6,9 +6,113 @@
   "license": "CC-BY-NC-SA-4.0",
   "homepage": "https://github.com/janlay/mydea-community",
   "server": "TMDB",
-  "updatedAt": "2026-09-22T08:41:11Z",
+  "updatedAt": "2026-11-23T00:26:19Z",
   "description": "Mydea Community가 정리한 금마장 수상 영화 목록(1962년부터). 작품마다 부문명과 개최 연도를 기록해 Collection에서 부문별·연도별로 골라 볼 수 있습니다.",
   "items": [
+    {
+      "id": "golden-horse-2026-best-feature-tt36563084",
+      "mediaType": "movie",
+      "title": "We Are Born Good",
+      "awardYear": 2026,
+      "winner": "Yeung Leung-chuen",
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt36563084"
+      },
+      "award": "최우수 작품상",
+      "awardOrder": 1
+    },
+    {
+      "id": "golden-horse-2026-best-director-tt38067963",
+      "mediaType": "movie",
+      "title": "Double Happiness",
+      "awardYear": 2026,
+      "winner": "Joseph Hsu",
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt38067963"
+      },
+      "award": "감독상",
+      "awardOrder": 2
+    },
+    {
+      "id": "golden-horse-2026-best-actor-tt38067963",
+      "mediaType": "movie",
+      "title": "Double Happiness",
+      "awardYear": 2026,
+      "winner": "Liu Kuan-ting",
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt38067963"
+      },
+      "award": "남우주연상",
+      "awardOrder": 3
+    },
+    {
+      "id": "golden-horse-2026-best-actress-tt38798617",
+      "mediaType": "movie",
+      "title": "Afterpiece",
+      "awardYear": 2026,
+      "winner": "Angela Yuen",
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt38798617"
+      },
+      "award": "여우주연상",
+      "awardOrder": 4
+    },
+    {
+      "id": "golden-horse-2026-best-supporting-actor-tt37535198",
+      "mediaType": "movie",
+      "title": "We're Nothing at All",
+      "awardYear": 2026,
+      "winner": "Anson Kong",
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt37535198"
+      },
+      "award": "남우조연상",
+      "awardOrder": 5
+    },
+    {
+      "id": "golden-horse-2026-best-supporting-actress-tt38984207",
+      "mediaType": "movie",
+      "title": "Sunshine Women's Choir",
+      "awardYear": 2026,
+      "winner": "Judy Ongg",
+      "releaseDate": "2025",
+      "externalIds": {
+        "imdb": "tt38984207"
+      },
+      "award": "여우조연상",
+      "awardOrder": 6
+    },
+    {
+      "id": "golden-horse-2026-best-new-director-tt33396536",
+      "mediaType": "movie",
+      "title": "Girl",
+      "awardYear": 2026,
+      "winner": "Shu Qi",
+      "releaseDate": "2025",
+      "externalIds": {
+        "imdb": "tt33396536"
+      },
+      "award": "신인감독상",
+      "awardOrder": 7
+    },
+    {
+      "id": "golden-horse-2026-best-new-performer-tt43440269",
+      "mediaType": "movie",
+      "title": "Sayang",
+      "awardYear": 2026,
+      "winner": "Nandagopall Mohan",
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt43440269"
+      },
+      "award": "신인배우상",
+      "awardOrder": 8
+    },
     {
       "id": "golden-horse-2025-best-director-tt35453155",
       "mediaType": "movie",
