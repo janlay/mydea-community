@@ -11,14 +11,18 @@ import subprocess
 import urllib.request
 from pathlib import Path
 
+from extension_meta import read_extension
+
 ROOT = Path(__file__).resolve().parents[2]
-KINDS = {"pages": "page", "lists": "list", "themes": "theme"}
+KINDS = {"pages": "page", "lists": "list", "themes": "theme", "extensions": "extension"}
+# Shared directories hold language-independent resources, stored flat instead of by collection.
+SHARED_DIRS = {"themes", "extensions"}
 
 
 def localized_paths(pattern: str) -> list[Path]:
     """Resources under top-level category directories: <category>/<collection>/<language>/<file>."""
     return sorted(path for category in ROOT.iterdir()
-                  if category.is_dir() and not category.name.startswith(".") and category.name != "themes"
+                  if category.is_dir() and not category.name.startswith(".") and category.name not in SHARED_DIRS
                   for path in category.glob(f"*/*/{pattern}"))
 
 
@@ -39,7 +43,7 @@ def load_baseline(baseline: Path | None) -> dict[tuple[str, str | None, str, str
         return index
     for catalog in baseline.glob("*/*.json") if baseline.is_dir() else []:
         directory = catalog.stem
-        if directory not in KINDS or directory == "themes":
+        if directory not in KINDS or directory in SHARED_DIRS:
             continue
         try:
             items = json.loads(catalog.read_text(encoding="utf-8"))
@@ -47,13 +51,14 @@ def load_baseline(baseline: Path | None) -> dict[tuple[str, str | None, str, str
             continue
         for item in items:
             index[(directory, catalog.parent.name, item.get("collection", ""), item.get("path", ""))] = item
-    themes = baseline / "themes.json" if baseline else None
-    if themes and themes.exists():
-        try:
-            for item in json.loads(themes.read_text(encoding="utf-8")):
-                index[("themes", None, "", item.get("path", ""))] = item
-        except ValueError:
-            pass
+    for directory in SHARED_DIRS:
+        shared = baseline / f"{directory}.json"
+        if shared.exists():
+            try:
+                for item in json.loads(shared.read_text(encoding="utf-8")):
+                    index[(directory, None, "", item.get("path", ""))] = item
+            except ValueError:
+                pass
     return index
 
 
@@ -111,6 +116,19 @@ def is_featured(values: object, category: str, language: str | None, identifier:
     return identifier in category_values if isinstance(category_values, list) else False
 
 
+def attach_pull_request(item: dict, path: Path, previous: dict | None, stats: dict) -> None:
+    if previous is not None and previous.get("digest") == item["digest"]:
+        # Same bytes as the published catalog: keep its pull request instead of asking Git and GitHub again.
+        stats["reused"] += 1
+        if previous.get("pullRequest") is not None:
+            item["pullRequest"] = previous["pullRequest"]
+    else:
+        stats["rebuilt"] += 1
+        pr = pull_request(path, args.repository)
+        if pr is not None:
+            item["pullRequest"] = pr
+
+
 def build_catalog(directory: str, kind: str, language: str | None, featured: object, metadata: object,
                   paths: list[Path], baseline: dict, stats: dict) -> list[dict]:
     items = []
@@ -134,17 +152,43 @@ def build_catalog(directory: str, kind: str, language: str | None, featured: obj
             item["tags"] = tags
         if is_featured(featured, directory, language, identifier, collection):
             item["featured"] = True
-        previous = baseline.get((directory, language, item.get("collection", ""), item["path"]))
-        if previous is not None and previous.get("digest") == item["digest"]:
-            # Same bytes as the published catalog: keep its pull request instead of asking Git and GitHub again.
-            stats["reused"] += 1
-            if previous.get("pullRequest") is not None:
-                item["pullRequest"] = previous["pullRequest"]
-        else:
-            stats["rebuilt"] += 1
-            pr = pull_request(path, args.repository)
-            if pr is not None:
-                item["pullRequest"] = pr
+        attach_pull_request(item, path, baseline.get((directory, language, item.get("collection", ""), item["path"])), stats)
+        items.append(item)
+    return items
+
+
+def build_extension_catalog(featured: object, metadata: object, baseline: dict, stats: dict) -> list[dict]:
+    """Every field comes from the script's own exports; an Extension has no manifest to read."""
+    items = []
+    for path in sorted((ROOT / "extensions").glob("*.extension.js")):
+        raw = path.read_bytes()
+        identifier = path.name[: -len(".extension.js")]
+        script = read_extension(raw.decode("utf-8"))
+        meta = script["meta"]
+        capabilities = script["capabilities"] or {}
+        extra = localized_value(metadata, "extensions", None, identifier)
+        permissions = {"domains": meta["domains"]}
+        if "uses" in capabilities:
+            permissions["uses"] = capabilities["uses"]
+        permissions["capabilities"] = [key for key in capabilities if key != "uses"]
+        item = {"title": meta["name"],
+                "description": extra.get("description", script["description"] or ""),
+                "digest": "sha256:" + hashlib.sha256(raw).hexdigest(),
+                "path": f"extensions/{path.name}",
+                "version": meta["version"],
+                "author": meta["author"],
+                "schemaVersion": script["schemaVersion"],
+                "permissions": permissions}
+        tags = extra.get("tags", [])
+        if tags:
+            item["tags"] = tags
+        if "url" in meta:
+            item["homepage"] = meta["url"]
+        if "icon" in meta:
+            item["icon"] = meta["icon"] if meta["icon"].startswith("builtin:") else f"extensions/{identifier}.png"
+        if is_featured(featured, "extensions", None, identifier):
+            item["featured"] = True
+        attach_pull_request(item, path, baseline.get(("extensions", None, "", item["path"])), stats)
         items.append(item)
     return items
 
@@ -178,8 +222,12 @@ def build(args: argparse.Namespace) -> None:
                            sorted((ROOT / "themes").glob("*.theme.json")), baseline, stats)
     if write_if_changed(output / "themes.json", json.dumps(themes, ensure_ascii=False, indent=2) + "\n"):
         written.append(output / "themes.json")
+    # Always written, even when empty, so that the Registry's catalogs.extensions key stays present.
+    extensions = build_extension_catalog(featured, metadata, baseline, stats)
+    if write_if_changed(output / "extensions.json", json.dumps(extensions, ensure_ascii=False, indent=2) + "\n"):
+        written.append(output / "extensions.json")
     registry = {"schemaVersion": 1, "repository": args.repository,
-                "catalogs": catalog_languages | {"themes": ["."]}}
+                "catalogs": catalog_languages | {"themes": ["."], "extensions": ["."]}}
     if write_if_changed(output / "registry.json", json.dumps(registry, ensure_ascii=False, indent=2) + "\n"):
         written.append(output / "registry.json")
     # Stale catalogs would otherwise survive a copied baseline: a language that no longer carries

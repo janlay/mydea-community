@@ -2,13 +2,13 @@
 
 ## What Goes Where
 
-Upload resources exported by Mydea into the matching directory: `<category>/<collection>/<language>/` for Pages and Lists, or `themes/` for shared Themes. Collection is not a resource kind of its own — export it as part of the Page that uses it; standalone `.collection.json` files are rejected. Keep the original JSON format; do not edit Registry, digest, pull request, or Featured metadata by hand. CI validates every pull request.
+Upload resources exported by Mydea into the matching directory: `<category>/<collection>/<language>/` for Pages and Lists, `themes/` for shared Themes, or `extensions/` for Extension scripts (`<id>.extension.js`, optionally with an `<id>.png` icon). Collection is not a resource kind of its own — export it as part of the Page that uses it; standalone `.collection.json` files are rejected. Keep the original JSON format; do not edit Registry, digest, pull request, or Featured metadata by hand. CI validates every pull request.
 
 ## Licensing
 
 This repository holds two kinds of material under two different licenses.
 
-- **Code** — the scripts under `.community/scripts/` and the workflows under `.github/` — is under the MIT License; see [LICENSE](./LICENSE).
+- **Code** — the scripts under `.community/scripts/`, the workflows under `.github/`, and the Extension scripts under `extensions/` — is under the MIT License; see [LICENSE](./LICENSE).
 - **Community resources** — every Page, List, and Theme document, together with the collection and category `.localized.json` files — is under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0); the full text is in [LICENSE-CONTENT](./LICENSE-CONTENT).
 
 CC BY-NC-SA 4.0 means anyone may copy, redistribute, and adapt the resources, provided they credit the source, do not use the material commercially, and release any adapted material under the same license.

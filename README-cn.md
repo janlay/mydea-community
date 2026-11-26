@@ -7,7 +7,7 @@ Mydea Community 是 Mydea 原生资源的内容、协作与审核仓库。
 ## 贡献资源
 
 1. Fork 本仓库。
-2. 将导出的文件上传到对应集合目录：`<category>/<collection>/<language>/`（页面、区块、列表）或 `themes/`。
+2. 将导出的文件上传到对应集合目录：`<category>/<collection>/<language>/`（页面、区块、列表）、`themes/` 或 `extensions/`（扩展脚本）。
 3. 创建 Pull Request。
 
 文件必须保留 Mydea 导出的原始 JSON 格式。不要手工编辑 Registry、digest、PR 编号或 Featured 信息。
@@ -33,7 +33,7 @@ python3 .community/scripts/build_registry.py --repository janlay/mydea-community
 
 ## 许可协议
 
-代码部分，即 `.community/scripts/` 下的脚本和 `.github/` 下的工作流，采用 [MIT 协议](./LICENSE)。
+代码部分，即 `.community/scripts/` 下的脚本、`.github/` 下的工作流以及 `extensions/` 下的扩展脚本，采用 [MIT 协议](./LICENSE)。
 
 社区资源部分，即所有 Page、合集、List、Theme 文档以及 `.localized.json` 文件，采用 [CC BY-NC-SA 4.0](./LICENSE-CONTENT)：需保留署名，不得用于商业用途，衍生作品须以相同协议发布。转载时请同时署名原贡献者和本仓库。
 

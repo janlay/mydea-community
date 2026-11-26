@@ -52,7 +52,7 @@ jobs:
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           git switch --orphan registry-build
           cp -R "$OUTPUT"/. .
-          git add registry.json themes.json
+          git add registry.json themes.json extensions.json
           for locale_dir in "$OUTPUT"/*/; do
             locale_name="$(basename "$locale_dir")"
             git add "$locale_name"

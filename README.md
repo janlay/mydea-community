@@ -7,7 +7,7 @@ Mydea Community is the content, collaboration, and review repository for native 
 ## Contributing Resources
 
 1. Fork this repository.
-2. Upload exported files to the matching collection directory: `<category>/<collection>/<language>/` (Pages, Collections, and Lists) or `themes/`.
+2. Upload exported files to the matching collection directory: `<category>/<collection>/<language>/` (Pages, Collections, and Lists), `themes/`, or `extensions/` (Extension scripts).
 3. Open a Pull Request.
 
 Keep the original JSON format exported by Mydea. Do not manually maintain the Registry, digest, PR number, or Featured metadata.
@@ -33,7 +33,7 @@ python3 .community/scripts/build_registry.py --repository janlay/mydea-community
 
 ## License
 
-Code — the scripts under `.community/scripts/` and the workflows under `.github/` — is under the [MIT License](./LICENSE).
+Code — the scripts under `.community/scripts/`, the workflows under `.github/`, and the Extension scripts under `extensions/` — is under the [MIT License](./LICENSE).
 
 Community resources — every Page, Collection, List, and Theme document, together with the `.localized.json` files — are under [CC BY-NC-SA 4.0](./LICENSE-CONTENT): credit the source, no commercial use, and share adaptations under the same license. Credit the original contributor along with this repository.
 

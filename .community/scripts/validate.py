@@ -2,8 +2,12 @@
 """Validate Community resources and their local List references."""
 from __future__ import annotations
 
+import codecs
 import json
 import re
+import shutil
+import struct
+import subprocess
 import sys
 from pathlib import Path
 from urllib.parse import urlparse
@@ -13,6 +17,8 @@ try:
 except ImportError:
     print("Install the validation dependency first: python3 -m pip install jsonschema", file=sys.stderr)
     raise SystemExit(2)
+
+from extension_meta import LiteralError, read_extension
 
 ROOT = Path(__file__).resolve().parents[2]
 KINDS = {"pages": "page", "lists": "list", "themes": "theme"}
@@ -27,12 +33,42 @@ STRAY_COLLECTION = re.compile(r"^[a-z0-9][a-z0-9-]*\.collection\.json$")
 # by region, so zh-CN, zh-HK and zh-TW are not accepted.
 IDENTIFIER = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 LANGUAGE = re.compile(r"^[a-z]{2,3}(?:-[A-Z][a-z]{3})?$")
+# Shared directories hold language-independent resources, stored flat instead of by collection.
+SHARED_DIRS = {"themes", "extensions"}
+EXTENSIONS = ROOT / "extensions"
+EXTENSION_SCRIPT = re.compile(r"^([a-z0-9][a-z0-9-]*)\.extension\.js$")
+EXTENSION_ICON = re.compile(r"^([a-z0-9][a-z0-9-]*)\.png$")
+EXTENSION_META_KEYS = {"id", "version", "name", "title", "description", "icon", "author", "url", "updateURL",
+                       "concurrentRequests", "domains", "requiresMetadataCompletion", "requiresCredential",
+                       "playsInBackground", "designatedLanguage"}
+# Service identifiers of the app's built-in scripts (source.rs::BUILTINS) and its other providers.
+RESERVED_SERVICE_IDS = {"tmdb", "imdb", "trakt", "letterboxd", "rottentomatoes", "mdblist", "mdblistsimulated",
+                        "nuvio", "douban", "tvdb", "hackertube", "youtube", "mydea", "library", "plex", "emby",
+                        "jellyfin", "arr", "catalog"}
+SUPPORTED_SCHEMA_VERSIONS = {1}
+CAPABILITY_KEYS = {"query", "search", "lookup", "metadata", "account", "activity", "subtitles", "uses"}
+RAW_BASE = "https://raw.githubusercontent.com/janlay/mydea-community/main/"
+HOST = re.compile(r"(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?")
+BUILTIN_ICON = re.compile(r"builtin:[A-Za-z][A-Za-z0-9]*")
+MAX_SCRIPT_BYTES = 512 * 1024
+MAX_ICON_BYTES = 128 * 1024
+PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
+REEXPORT = "re-export the script from the Mydea source"
+# Extensions run only inside the app's sandbox as service scripts, so they may not load code themselves.
+FORBIDDEN_CODE = [
+    (re.compile(r"^export\s+default\b", re.M), "must not use export default"),
+    (re.compile(r"^import\s", re.M), "must not contain a top-level import statement"),
+    (re.compile(r"\bimport\s*\("), "must not use import()"),
+    (re.compile(r"\brequire\s*\("), "must not call require()"),
+    (re.compile(r"\beval\s*\("), "must not call eval()"),
+    (re.compile(r"\bnew\s+Function\s*\("), "must not call new Function()"),
+]
 
 
 def localized_paths(pattern: str) -> list[Path]:
     """Resources under top-level category directories: <category>/<collection>/<language>/<file>."""
     return sorted(path for category in ROOT.iterdir()
-                  if category.is_dir() and not category.name.startswith(".") and category.name != "themes"
+                  if category.is_dir() and not category.name.startswith(".") and category.name not in SHARED_DIRS
                   for path in category.glob(f"*/*/{pattern}"))
 
 
@@ -80,6 +116,127 @@ def check_list_refs(value: object) -> list[str]:
         for child in value:
             found.extend(check_list_refs(child))
     return sorted(set(found))
+
+
+def check_icon(path: Path) -> int:
+    data = path.read_bytes()
+    if data[:8] != PNG_SIGNATURE or len(data) < 24:
+        fail(path, "must be a PNG image")
+        return 1
+    width, height = struct.unpack(">II", data[16:24])
+    if width != height or len(data) > MAX_ICON_BYTES:
+        fail(path, "must be a square PNG of at most 128 KiB")
+        return 1
+    return 0
+
+
+def check_extension(path: Path, node: str | None) -> int:
+    identifier = EXTENSION_SCRIPT.fullmatch(path.name)[1]
+    raw = path.read_bytes()
+    errors = 0
+
+    def problem(message: str) -> None:
+        nonlocal errors
+        fail(path, message)
+        errors += 1
+
+    if raw.startswith(codecs.BOM_UTF8):
+        problem("must not start with a byte order mark")
+    if len(raw) > MAX_SCRIPT_BYTES:
+        problem("must be at most 512 KiB")
+    try:
+        text = raw.decode("utf-8")
+    except UnicodeDecodeError:
+        problem("must use UTF-8 encoding")
+        return errors
+    for pattern, message in FORBIDDEN_CODE:
+        if pattern.search(text):
+            problem(f"{message}; {REEXPORT}")
+    try:
+        script = read_extension(text)
+    except LiteralError as exc:
+        problem(f"{exc}; {REEXPORT}")
+        return errors
+    if type(script["schemaVersion"]) is not int or script["schemaVersion"] not in SUPPORTED_SCHEMA_VERSIONS:
+        problem(f"export schemaVersion must be one of {sorted(SUPPORTED_SCHEMA_VERSIONS)}; {REEXPORT}")
+    if not script["has_queries"]:
+        problem(f"missing export queries; {REEXPORT}")
+    if script["description"] is not None and not isinstance(script["description"], str):
+        problem("export description must be a string")
+    capabilities = script["capabilities"]
+    if capabilities is None:
+        problem(f"missing export capabilities; {REEXPORT}")
+    else:
+        for key in sorted(set(capabilities) - CAPABILITY_KEYS):
+            problem(f"field capabilities.{key} is not a Mydea capability; {REEXPORT}")
+        if "uses" in capabilities and not (isinstance(capabilities["uses"], list)
+                                           and all(isinstance(use, str) for use in capabilities["uses"])):
+            problem("field capabilities.uses must be a list of strings")
+    meta = script["meta"]
+    if not isinstance(meta, dict):
+        problem(f"missing export meta or it is not an object; {REEXPORT}")
+        return errors
+    for key in sorted(set(meta) - EXTENSION_META_KEYS):
+        problem(f"field meta.{key} is not a Mydea meta field; {REEXPORT}")
+    if meta.get("id") != identifier:
+        problem("field meta.id must match the filename")
+    elif identifier in RESERVED_SERVICE_IDS:
+        problem("field meta.id is reserved for a built-in service")
+    for key in ("name", "author"):
+        if not isinstance(meta.get(key), str) or not meta[key].strip():
+            problem(f"field meta.{key} must be a non-empty string")
+    if not isinstance(meta.get("version"), str) or not re.fullmatch(r"[0-9]+", meta["version"]):
+        problem("field meta.version must be a string of digits")
+    domains = meta.get("domains")
+    if not isinstance(domains, list) or not domains or not all(
+            isinstance(domain, str) and HOST.fullmatch(domain) for domain in domains):
+        problem("field meta.domains must be a non-empty list of lowercase host names without scheme, port, or wildcard")
+    if "url" in meta and not (isinstance(meta["url"], str) and urlparse(meta["url"]).scheme == "https"
+                              and urlparse(meta["url"]).netloc):
+        problem("field meta.url must be an https URL")
+    if "updateURL" in meta and meta["updateURL"] != f"{RAW_BASE}extensions/{identifier}.extension.js":
+        problem(f"field meta.updateURL must be {RAW_BASE}extensions/{identifier}.extension.js")
+    if "icon" in meta:
+        icon = meta["icon"]
+        if not (isinstance(icon, str) and (BUILTIN_ICON.fullmatch(icon) or (
+                icon == f"{RAW_BASE}extensions/{identifier}.png" and (EXTENSIONS / f"{identifier}.png").is_file()))):
+            problem(f"field meta.icon must be builtin:<Name> or {RAW_BASE}extensions/{identifier}.png with that file present")
+    for key in ("requiresMetadataCompletion", "requiresCredential"):
+        if meta.get(key) is not None and not isinstance(meta[key], bool):
+            problem(f"field meta.{key} must be true, false, or null")
+    if meta.get("playsInBackground", False) is not False:
+        problem("field meta.playsInBackground must be false when present")
+    if "concurrentRequests" in meta and not (type(meta["concurrentRequests"]) is int
+                                             and 1 <= meta["concurrentRequests"] <= 60):
+        problem("field meta.concurrentRequests must be an integer from 1 to 60")
+    if node:
+        check = subprocess.run([node, "--input-type=module", "--check"], input=text, text=True, capture_output=True)
+        if check.returncode:
+            detail = next((line for line in check.stderr.splitlines() if "SyntaxError" in line), "syntax error")
+            problem(f"must be valid JavaScript ({detail.strip()}); {REEXPORT}")
+    return errors
+
+
+def check_extensions() -> int:
+    paths = sorted(p for p in EXTENSIONS.iterdir() if not p.name.startswith(".")) if EXTENSIONS.is_dir() else []
+    node = shutil.which("node")
+    if node is None:
+        print("notice: node is not on PATH; Extension syntax checks were skipped", file=sys.stderr)
+    errors = 0
+    for path in paths:
+        icon = EXTENSION_ICON.fullmatch(path.name)
+        if path.is_dir():
+            fail(path, "extensions must be flat; remove this subdirectory")
+            errors += 1
+        elif EXTENSION_SCRIPT.fullmatch(path.name):
+            errors += check_extension(path, node)
+        elif icon and (EXTENSIONS / f"{icon[1]}.extension.js").is_file():
+            errors += check_icon(path)
+        else:
+            fail(path, "only <id>.extension.js scripts and <id>.png icons of existing Extensions belong in extensions/")
+            errors += 1
+    print("✓ extensions validation complete")
+    return errors
 
 
 def main() -> int:
@@ -146,18 +303,22 @@ def main() -> int:
                         fail(path, f"referenced Community List does not exist in the same collection: {ref}")
                         errors += 1
         print(f"✓ {directory} validation complete")
+    errors += check_extensions()
     featured = ROOT / ".community" / "featured.json"
     try:
         data = json.loads(featured.read_text(encoding="utf-8"))
-        for category in KINDS:
-            entries = data.get(category, {}) if category != "themes" else data.get(category, [])
+        for category in [*KINDS, "extensions"]:
+            entries = data.get(category, [] if category in SHARED_DIRS else {})
             if isinstance(entries, dict):
                 entries = [identifier for language_entries in entries.values() for identifier in language_entries]
             for identifier in entries:
-                available = ({identifier for p in localized_paths(f"*.{KINDS[category]}.json")
-                             for identifier in (p.stem.rsplit(".", 1)[0], f"{p.parents[2].name}/{p.parents[1].name}/{p.stem.rsplit('.', 1)[0]}")}
-                             if category != "themes" else
-                             {p.stem.rsplit(".", 1)[0] for p in (ROOT / category).glob(f"*.{KINDS[category]}.json")})
+                if category == "extensions":
+                    available = {p.name[: -len(".extension.js")] for p in EXTENSIONS.glob("*.extension.js")}
+                elif category == "themes":
+                    available = {p.stem.rsplit(".", 1)[0] for p in (ROOT / category).glob(f"*.{KINDS[category]}.json")}
+                else:
+                    available = {identifier for p in localized_paths(f"*.{KINDS[category]}.json")
+                                 for identifier in (p.stem.rsplit(".", 1)[0], f"{p.parents[2].name}/{p.parents[1].name}/{p.stem.rsplit('.', 1)[0]}")}
                 if not isinstance(identifier, str) or identifier not in available:
                     fail(featured, f"Featured resource does not exist in {category}: {identifier}")
                     errors += 1

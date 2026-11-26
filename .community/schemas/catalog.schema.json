@@ -12,8 +12,18 @@
       "tags": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
       "digest": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$", "description": "Change token: the SHA-256 of the file's UTF-8 bytes. Consumers compare it to decide what to re-download; it pins nothing."},
       "featured": {"type": "boolean"},
-      "path": {"type": "string", "pattern": "^(?:[a-z]{2,3}(?:-[A-Z][a-z]{3})?|themes)/[a-z0-9][a-z0-9-]*\\.(page|list|theme)\\.json$"},
-      "pullRequest": {"type": "integer", "minimum": 1}
+      "path": {"type": "string", "pattern": "^(?:(?:[a-z]{2,3}(?:-[A-Z][a-z]{3})?|themes)/[a-z0-9][a-z0-9-]*\\.(page|list|theme)\\.json|extensions/[a-z0-9][a-z0-9-]*\\.extension\\.js)$"},
+      "pullRequest": {"type": "integer", "minimum": 1},
+      "version": {"type": "string", "pattern": "^[0-9]+$", "description": "Extension only: meta.version."},
+      "author": {"type": "string", "minLength": 1, "description": "Extension only: meta.author."},
+      "homepage": {"type": "string", "pattern": "^https://", "description": "Extension only: meta.url."},
+      "icon": {"type": "string", "pattern": "^(?:builtin:[A-Za-z][A-Za-z0-9]*|extensions/[a-z0-9][a-z0-9-]*\\.png)$", "description": "Extension only: a built-in service icon name or a repository-relative icon file."},
+      "schemaVersion": {"type": "integer", "const": 1, "description": "Extension only: the script's schemaVersion export."},
+      "permissions": {"type": "object", "required": ["domains", "capabilities"], "description": "Extension only: what the script asks for, shown before installation.", "properties": {
+        "domains": {"type": "array", "items": {"type": "string"}, "minItems": 1, "uniqueItems": true},
+        "uses": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "capabilities": {"type": "array", "items": {"enum": ["query", "search", "lookup", "metadata", "account", "activity", "subtitles"]}, "uniqueItems": true}
+      }, "additionalProperties": false}
     },
     "additionalProperties": false
   }
