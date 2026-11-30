@@ -3,7 +3,7 @@
   "kind": "page",
   "author": "Mydea",
   "updatedAt": "2026-09-26T13:23:00Z",
-  "title": "The New York Times — The 100 Best Movies of the 21st Century",
+  "title": "NYT — 100 Best Movies of 21st Century",
   "description": "Based on The New York Times “The 100 Best Movies of the 21st Century” poll. The first collection shows the Top 10; the second groups every film by the decade of the year shown in the ranking, newest first.",
   "tags": [
     "press",
@@ -18,13 +18,10 @@
       "limit": 10,
       "filters": [
         {
-          "id": "top10-rank-lt-11",
           "targetType": "movie",
           "field": "rank",
-          "fieldType": "number",
           "operator": "lessThan",
-          "value": "11",
-          "isNegated": false
+          "value": "11"
         }
       ],
       "sortBy": [

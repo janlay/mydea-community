@@ -18,13 +18,10 @@
       "limit": 10,
       "filters": [
         {
-          "id": "cahiers-latest-2025",
           "targetType": "movie",
           "field": "listYear",
-          "fieldType": "number",
           "operator": "equals",
-          "value": "2025",
-          "isNegated": false
+          "value": "2025"
         }
       ],
       "sortBy": [

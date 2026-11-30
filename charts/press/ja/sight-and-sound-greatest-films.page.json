@@ -18,22 +18,16 @@
       "limit": 10,
       "filters": [
         {
-          "id": "ss-critics-2022-top10",
           "targetType": "movie",
           "field": "listYear",
-          "fieldType": "number",
           "operator": "equals",
-          "value": "2022",
-          "isNegated": false
+          "value": "2022"
         },
         {
-          "id": "ss-critics-top10",
           "targetType": "movie",
           "field": "rank",
-          "fieldType": "number",
           "operator": "lessThan",
-          "value": "11",
-          "isNegated": false
+          "value": "11"
         }
       ],
       "sortBy": [
@@ -61,22 +55,16 @@
       "limit": 10,
       "filters": [
         {
-          "id": "ss-directors-2022-top10",
           "targetType": "movie",
           "field": "listYear",
-          "fieldType": "number",
           "operator": "equals",
-          "value": "2022",
-          "isNegated": false
+          "value": "2022"
         },
         {
-          "id": "ss-directors-top10",
           "targetType": "movie",
           "field": "rank",
-          "fieldType": "number",
           "operator": "lessThan",
-          "value": "11",
-          "isNegated": false
+          "value": "11"
         }
       ],
       "sortBy": [

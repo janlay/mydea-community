@@ -18,13 +18,10 @@
       "limit": 10,
       "filters": [
         {
-          "id": "top10-rank-lt-11",
           "targetType": "movie",
           "field": "rank",
-          "fieldType": "number",
           "operator": "lessThan",
-          "value": "11",
-          "isNegated": false
+          "value": "11"
         }
       ],
       "sortBy": [

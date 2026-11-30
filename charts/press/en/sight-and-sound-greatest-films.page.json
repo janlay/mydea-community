@@ -3,7 +3,7 @@
   "kind": "page",
   "author": "Mydea",
   "updatedAt": "2026-11-26T00:00:00Z",
-  "title": "Sight & Sound — Greatest Films of All Time",
+  "title": "Sight and Sound — Greatest Films of All Time",
   "description": "Based on the 2022 Sight & Sound greatest films of all time polls. The critics’ and directors’ top ten are shown separately. Ties share a rank.",
   "tags": [
     "press",
@@ -18,22 +18,16 @@
       "limit": 10,
       "filters": [
         {
-          "id": "ss-critics-2022-top10",
           "targetType": "movie",
           "field": "listYear",
-          "fieldType": "number",
           "operator": "equals",
-          "value": "2022",
-          "isNegated": false
+          "value": "2022"
         },
         {
-          "id": "ss-critics-top10",
           "targetType": "movie",
           "field": "rank",
-          "fieldType": "number",
           "operator": "lessThan",
-          "value": "11",
-          "isNegated": false
+          "value": "11"
         }
       ],
       "sortBy": [
@@ -61,22 +55,16 @@
       "limit": 10,
       "filters": [
         {
-          "id": "ss-directors-2022-top10",
           "targetType": "movie",
           "field": "listYear",
-          "fieldType": "number",
           "operator": "equals",
-          "value": "2022",
-          "isNegated": false
+          "value": "2022"
         },
         {
-          "id": "ss-directors-top10",
           "targetType": "movie",
           "field": "rank",
-          "fieldType": "number",
           "operator": "lessThan",
-          "value": "11",
-          "isNegated": false
+          "value": "11"
         }
       ],
       "sortBy": [

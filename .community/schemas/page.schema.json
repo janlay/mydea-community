@@ -122,8 +122,11 @@
         "properties": {
           "schemaVersion": {
             "type": "integer",
-            "const": 1,
-            "description": "Package format version. The current version is 1."
+            "description": "Package format version. The current version is 2. Version 2 writes designItems as changes from the default design; version 1 writes the full list.",
+            "enum": [
+              1,
+              2
+            ]
           },
           "kind": {
             "type": "string",
@@ -276,7 +279,7 @@
             "minimum": 1
           },
           "designItems": {
-            "description": "Card design. Omitted when it matches the default design for the Collection's service; imports fall back to that default.",
+            "description": "Card design. Version 2: only the rows that differ from the default design for the Collection's service; a default row that has no binding is written with kind empty, and a row that is not written keeps its default. Version 1: the full list. Omitted when the design is the default.",
             "type": "array",
             "items": {
               "$ref": "#/components/schemas/CollectionDesignItem"
@@ -417,17 +420,14 @@
       "Filter": {
         "type": "object",
         "required": [
-          "id",
           "targetType",
           "field",
-          "fieldType",
-          "operator",
-          "value",
-          "isNegated"
+          "operator"
         ],
         "properties": {
           "id": {
-            "type": "string"
+            "type": "string",
+            "description": "Ignored on import; the import gives new IDs. Not written on export."
           },
           "targetType": {
             "type": "string",
@@ -443,7 +443,14 @@
             "type": "string"
           },
           "fieldType": {
-            "type": "string"
+            "type": "string",
+            "enum": [
+              "text",
+              "number",
+              "date",
+              "boolean"
+            ],
+            "description": "Not written for a Page filter whose field is in the fixed Page field list (the field gives the type). Defaults to text."
           },
           "operator": {
             "type": "string",
@@ -459,10 +466,20 @@
             ]
           },
           "value": {
-            "type": "string"
+            "oneOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "description": "A number for a number field, else a string. Not written when empty (boolean operators). The import also reads the string form."
           },
           "isNegated": {
-            "type": "boolean"
+            "type": "boolean",
+            "default": false,
+            "description": "Written only when true."
           }
         }
       },
