@@ -103,7 +103,7 @@
       ],
       "grouping": {
         "field": "listYear",
-        "buckets": "2012,2002,1992",
+        "buckets": "2012,2002,,1952",
         "label": "{start}년대"
       }
     },

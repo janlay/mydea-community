@@ -4,7 +4,7 @@
   "author": "Mydea",
   "license": "CC-BY-NC-SA-4.0",
   "homepage": "https://github.com/janlay/mydea-community",
-  "updatedAt": "2026-11-26T00:00:00Z",
+  "updatedAt": "2026-11-30T00:00:00Z",
   "title": "카이에 뒤 시네마 — 연간 베스트 10",
   "description": "『카이에 뒤 시네마』의 1951년부터 2026년까지 연간 베스트 10 목록. 각 목록의 순위(동순위는 =)와 목록 연도를 보존.",
   "tags": [
@@ -10589,6 +10589,150 @@
         "imdb": "tt32247943",
         "tmdb": "1178602",
         "letterboxd": "miroirs-no-3"
+      }
+    },
+    {
+      "id": "cahiers-top10-2026-01",
+      "mediaType": "movie",
+      "title": "A Man of His Time",
+      "listYear": 2026,
+      "rank": 1,
+      "ranking": "#1",
+      "director": "Emmanuel Marre",
+      "originalTitle": "Notre Salut",
+      "releaseYear": 2026,
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt41593304"
+      }
+    },
+    {
+      "id": "cahiers-top10-2026-02",
+      "mediaType": "movie",
+      "title": "Dao",
+      "listYear": 2026,
+      "rank": 2,
+      "ranking": "#2",
+      "director": "Alain Gomis",
+      "releaseYear": 2026,
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt32358921"
+      }
+    },
+    {
+      "id": "cahiers-top10-2026-03",
+      "mediaType": "movie",
+      "title": "La Gradiva",
+      "listYear": 2026,
+      "rank": 3,
+      "ranking": "#3",
+      "director": "Marine Atlan",
+      "releaseYear": 2026,
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt36107185"
+      }
+    },
+    {
+      "id": "cahiers-top10-2026-04",
+      "mediaType": "movie",
+      "title": "The Mastermind",
+      "listYear": 2026,
+      "rank": 4,
+      "ranking": "#4",
+      "director": "Kelly Reichardt",
+      "releaseYear": 2025,
+      "releaseDate": "2025",
+      "externalIds": {
+        "imdb": "tt33455099"
+      }
+    },
+    {
+      "id": "cahiers-top10-2026-05",
+      "mediaType": "movie",
+      "title": "Ella McCay",
+      "listYear": 2026,
+      "rank": 5,
+      "ranking": "#5",
+      "director": "James L. Brooks",
+      "releaseYear": 2025,
+      "releaseDate": "2025",
+      "externalIds": {
+        "imdb": "tt30096221"
+      }
+    },
+    {
+      "id": "cahiers-top10-2026-06",
+      "mediaType": "movie",
+      "title": "Mary Magdalene",
+      "listYear": 2026,
+      "rank": 6,
+      "ranking": "#6",
+      "director": "Gessica Généus",
+      "originalTitle": "Marie Madeleine",
+      "releaseYear": 2026,
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt42007280"
+      }
+    },
+    {
+      "id": "cahiers-top10-2026-07",
+      "mediaType": "movie",
+      "title": "All of a Sudden",
+      "listYear": 2026,
+      "rank": 7,
+      "ranking": "#7",
+      "director": "Ryusuke Hamaguchi",
+      "releaseYear": 2026,
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt36834996"
+      }
+    },
+    {
+      "id": "cahiers-top10-2026-08",
+      "mediaType": "movie",
+      "title": "The Unknown",
+      "listYear": 2026,
+      "rank": 8,
+      "ranking": "#8",
+      "director": "Arthur Harari",
+      "originalTitle": "L'inconnue",
+      "releaseYear": 2026,
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt32359586"
+      }
+    },
+    {
+      "id": "cahiers-top10-2026-09",
+      "mediaType": "movie",
+      "title": "Hope",
+      "listYear": 2026,
+      "rank": 9,
+      "ranking": "#9",
+      "director": "Na Hong-jin",
+      "releaseYear": 2026,
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt27369017"
+      }
+    },
+    {
+      "id": "cahiers-top10-2026-10",
+      "mediaType": "movie",
+      "title": "Thanks for Coming",
+      "listYear": 2026,
+      "rank": 10,
+      "ranking": "#10",
+      "director": "Alain Cavalier",
+      "originalTitle": "Merci d'être venu",
+      "releaseYear": 2026,
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt41829928"
       }
     }
   ]

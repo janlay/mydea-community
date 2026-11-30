@@ -4,7 +4,7 @@
   "author": "Mydea",
   "license": "CC-BY-NC-SA-4.0",
   "homepage": "https://github.com/janlay/mydea-community",
-  "updatedAt": "2026-11-26T00:00:00Z",
+  "updatedAt": "2026-11-30T00:00:00Z",
   "title": "電影手冊 — 歷年十佳",
   "description": "《電影手冊》1951至2026年歷年十佳榜單，保留各年榜單原始名次（並列名次以=標示）及榜單年份。",
   "tags": [
@@ -10589,6 +10589,160 @@
         "imdb": "tt32247943",
         "tmdb": "1178602",
         "letterboxd": "miroirs-no-3"
+      }
+    },
+    {
+      "id": "cahiers-top10-2026-01",
+      "mediaType": "movie",
+      "title": "我們的救贖",
+      "listYear": 2026,
+      "rank": 1,
+      "ranking": "#1",
+      "englishTitle": "A Man of His Time",
+      "originalTitle": "Notre Salut",
+      "director": "埃马纽埃尔·马雷",
+      "releaseYear": 2026,
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt41593304"
+      }
+    },
+    {
+      "id": "cahiers-top10-2026-02",
+      "mediaType": "movie",
+      "title": "道",
+      "listYear": 2026,
+      "rank": 2,
+      "ranking": "#2",
+      "englishTitle": "Dao",
+      "director": "阿兰·戈米斯",
+      "releaseYear": 2026,
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt32358921"
+      }
+    },
+    {
+      "id": "cahiers-top10-2026-03",
+      "mediaType": "movie",
+      "title": "行走之人",
+      "listYear": 2026,
+      "rank": 3,
+      "ranking": "#3",
+      "englishTitle": "La Gradiva",
+      "director": "玛丽恩·阿特兰",
+      "releaseYear": 2026,
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt36107185"
+      }
+    },
+    {
+      "id": "cahiers-top10-2026-04",
+      "mediaType": "movie",
+      "title": "主謀",
+      "listYear": 2026,
+      "rank": 4,
+      "ranking": "#4",
+      "englishTitle": "The Mastermind",
+      "director": "凯莉·雷查德",
+      "releaseYear": 2025,
+      "releaseDate": "2025",
+      "externalIds": {
+        "imdb": "tt33455099"
+      }
+    },
+    {
+      "id": "cahiers-top10-2026-05",
+      "mediaType": "movie",
+      "title": "艾拉·麥凱",
+      "listYear": 2026,
+      "rank": 5,
+      "ranking": "#5",
+      "englishTitle": "Ella McCay",
+      "director": "詹姆斯·L·布鲁克斯",
+      "releaseYear": 2025,
+      "releaseDate": "2025",
+      "externalIds": {
+        "imdb": "tt30096221"
+      }
+    },
+    {
+      "id": "cahiers-top10-2026-06",
+      "mediaType": "movie",
+      "title": "瑪麗·瑪德琳",
+      "listYear": 2026,
+      "rank": 6,
+      "ranking": "#6",
+      "englishTitle": "Mary Magdalene",
+      "originalTitle": "Marie Madeleine",
+      "director": "盖茜卡·热内乌斯",
+      "releaseYear": 2026,
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt42007280"
+      }
+    },
+    {
+      "id": "cahiers-top10-2026-07",
+      "mediaType": "movie",
+      "title": "突如其來",
+      "listYear": 2026,
+      "rank": 7,
+      "ranking": "#7",
+      "englishTitle": "All of a Sudden",
+      "director": "滨口龙介",
+      "releaseYear": 2026,
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt36834996"
+      }
+    },
+    {
+      "id": "cahiers-top10-2026-08",
+      "mediaType": "movie",
+      "title": "未知",
+      "listYear": 2026,
+      "rank": 8,
+      "ranking": "#8",
+      "englishTitle": "The Unknown",
+      "originalTitle": "L'inconnue",
+      "director": "阿蒂尔·哈拉里",
+      "releaseYear": 2026,
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt32359586"
+      }
+    },
+    {
+      "id": "cahiers-top10-2026-09",
+      "mediaType": "movie",
+      "title": "希望",
+      "listYear": 2026,
+      "rank": 9,
+      "ranking": "#9",
+      "englishTitle": "Hope",
+      "director": "罗泓轸",
+      "releaseYear": 2026,
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt27369017"
+      }
+    },
+    {
+      "id": "cahiers-top10-2026-10",
+      "mediaType": "movie",
+      "title": "感謝你能來",
+      "listYear": 2026,
+      "rank": 10,
+      "ranking": "#10",
+      "englishTitle": "Thanks for Coming",
+      "originalTitle": "Merci d'être venu",
+      "director": "阿兰·卡瓦利埃",
+      "releaseYear": 2026,
+      "releaseDate": "2026",
+      "externalIds": {
+        "imdb": "tt41829928"
       }
     }
   ]
