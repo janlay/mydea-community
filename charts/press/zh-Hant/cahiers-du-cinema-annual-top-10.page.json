@@ -66,6 +66,13 @@
         "Title with Year",
         "ranking"
       ],
+      "filters": [
+        {
+          "field": "listYear",
+          "operator": "lessThan",
+          "value": 2026
+        }
+      ],
       "grouping": {
         "field": "listYear",
         "buckets": "2025,2024,,1951",
