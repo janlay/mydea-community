@@ -420,9 +420,7 @@
       "Filter": {
         "type": "object",
         "required": [
-          "targetType",
-          "field",
-          "operator"
+          "field"
         ],
         "properties": {
           "id": {
@@ -437,7 +435,7 @@
               "season",
               "episode"
             ],
-            "description": "Media target type defined by the query service."
+            "description": "Media target type defined by the query service. For a Mydea List query, omit this property to match items of any media type."
           },
           "field": {
             "type": "string"
@@ -450,10 +448,11 @@
               "date",
               "boolean"
             ],
-            "description": "Not written for a Page filter whose field is in the fixed Page field list (the field gives the type). Defaults to text."
+            "description": "When omitted, a Mydea List query uses the field type from the list. A Page filter uses the type of its fixed Page field. Other fields default to text."
           },
           "operator": {
             "type": "string",
+            "default": "equals",
             "enum": [
               "contains",
               "startsWith",

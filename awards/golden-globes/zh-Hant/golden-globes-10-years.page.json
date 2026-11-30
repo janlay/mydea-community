@@ -35,13 +35,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-2026-year",
-          "targetType": "movie",
           "field": "awardYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         }
       ],
       "filterMatchMode": "all"
@@ -70,22 +65,14 @@
       ],
       "filters": [
         {
-          "id": "older-years-from",
-          "targetType": "movie",
           "field": "awardYear",
-          "fieldType": "number",
           "operator": "greaterThan",
-          "value": "2016",
-          "isNegated": false
+          "value": 2016
         },
         {
-          "id": "older-years-to",
-          "targetType": "movie",
           "field": "awardYear",
-          "fieldType": "number",
           "operator": "lessThan",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         }
       ],
       "filterMatchMode": "all",
@@ -120,13 +107,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-tv-2026-year",
-          "targetType": "show",
           "field": "awardYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         }
       ],
       "filterMatchMode": "all"
@@ -155,22 +137,14 @@
       ],
       "filters": [
         {
-          "id": "years-from",
-          "targetType": "show",
           "field": "awardYear",
-          "fieldType": "number",
           "operator": "greaterThan",
-          "value": "2016",
-          "isNegated": false
+          "value": 2016
         },
         {
-          "id": "years-to",
-          "targetType": "show",
           "field": "awardYear",
-          "fieldType": "number",
           "operator": "lessThan",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         }
       ],
       "filterMatchMode": "all",

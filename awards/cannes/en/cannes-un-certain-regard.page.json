@@ -38,13 +38,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-un-certain-regard-prize-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Un Certain Regard Prize",
-          "isNegated": false
+          "value": "Un Certain Regard Prize"
         }
       ],
       "filterMatchMode": "all"
@@ -75,13 +70,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-ucr-jury-prize-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Un Certain Regard Jury Prize",
-          "isNegated": false
+          "value": "Un Certain Regard Jury Prize"
         }
       ],
       "filterMatchMode": "all"
@@ -112,13 +102,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-ucr-best-director-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Un Certain Regard Best Director",
-          "isNegated": false
+          "value": "Un Certain Regard Best Director"
         }
       ],
       "filterMatchMode": "all"
@@ -149,13 +134,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-ucr-best-screenplay-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Un Certain Regard Best Screenplay",
-          "isNegated": false
+          "value": "Un Certain Regard Best Screenplay"
         }
       ],
       "filterMatchMode": "all"
@@ -186,13 +166,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-ucr-best-actress-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Un Certain Regard Best Actress",
-          "isNegated": false
+          "value": "Un Certain Regard Best Actress"
         }
       ],
       "filterMatchMode": "all"
@@ -223,13 +198,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-ucr-best-actor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Un Certain Regard Best Actor",
-          "isNegated": false
+          "value": "Un Certain Regard Best Actor"
         }
       ],
       "filterMatchMode": "all"
@@ -260,13 +230,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-ucr-best-performance-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Un Certain Regard Best Performance",
-          "isNegated": false
+          "value": "Un Certain Regard Best Performance"
         }
       ],
       "filterMatchMode": "all"
@@ -297,13 +262,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-ucr-special-jury-prize-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Un Certain Regard Special Jury Prize",
-          "isNegated": false
+          "value": "Un Certain Regard Special Jury Prize"
         }
       ],
       "filterMatchMode": "all"
@@ -334,13 +294,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-ucr-coup-de-coeur-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Un Certain Regard Coup de Cœur",
-          "isNegated": false
+          "value": "Un Certain Regard Coup de Cœur"
         }
       ],
       "filterMatchMode": "all"
@@ -371,13 +326,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-ucr-special-mention-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Un Certain Regard Special Mention",
-          "isNegated": false
+          "value": "Un Certain Regard Special Mention"
         }
       ],
       "filterMatchMode": "all"
@@ -408,13 +358,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-ucr-special-distinctions-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Un Certain Regard Special Distinctions",
-          "isNegated": false
+          "value": "Un Certain Regard Special Distinctions"
         }
       ],
       "filterMatchMode": "all"

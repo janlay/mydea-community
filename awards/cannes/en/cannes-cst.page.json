@@ -38,13 +38,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-cst-artist-technician-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "CST Artist-Technician Award",
-          "isNegated": false
+          "value": "CST Artist-Technician Award"
         }
       ],
       "filterMatchMode": "all"
@@ -75,13 +70,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-cst-young-female-technician-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "CST Young Female Film Technician Award",
-          "isNegated": false
+          "value": "CST Young Female Film Technician Award"
         }
       ],
       "filterMatchMode": "all"

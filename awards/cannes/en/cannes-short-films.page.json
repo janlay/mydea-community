@@ -38,13 +38,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-short-film-palme-dor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Short Film Palme d’Or",
-          "isNegated": false
+          "value": "Short Film Palme d’Or"
         }
       ],
       "filterMatchMode": "all"
@@ -75,13 +70,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-short-film-jury-distinction-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Short Film Jury and Special Distinctions",
-          "isNegated": false
+          "value": "Short Film Jury and Special Distinctions"
         }
       ],
       "filterMatchMode": "all"

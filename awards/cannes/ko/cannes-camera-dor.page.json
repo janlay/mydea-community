@@ -38,13 +38,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-camera-dor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "황금카메라상",
-          "isNegated": false
+          "value": "황금카메라상"
         }
       ],
       "filterMatchMode": "all"
@@ -75,13 +70,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-camera-dor-special-mention-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "황금카메라 특별언급",
-          "isNegated": false
+          "value": "황금카메라 특별언급"
         }
       ],
       "filterMatchMode": "all"

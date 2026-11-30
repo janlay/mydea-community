@@ -38,13 +38,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-palme-dor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "パルム・ドール",
-          "isNegated": false
+          "value": "パルム・ドール"
         }
       ],
       "filterMatchMode": "all"
@@ -75,13 +70,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-grand-prix-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "グランプリ",
-          "isNegated": false
+          "value": "グランプリ"
         }
       ],
       "filterMatchMode": "all"
@@ -112,13 +102,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-jury-prize-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "審査員賞",
-          "isNegated": false
+          "value": "審査員賞"
         }
       ],
       "filterMatchMode": "all"
@@ -149,13 +134,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-best-director-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "監督賞",
-          "isNegated": false
+          "value": "監督賞"
         }
       ],
       "filterMatchMode": "all"
@@ -186,13 +166,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-best-screenplay-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "脚本賞",
-          "isNegated": false
+          "value": "脚本賞"
         }
       ],
       "filterMatchMode": "all"
@@ -223,13 +198,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-best-actress-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "女優賞",
-          "isNegated": false
+          "value": "女優賞"
         }
       ],
       "filterMatchMode": "all"
@@ -260,13 +230,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-best-actor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "男優賞",
-          "isNegated": false
+          "value": "男優賞"
         }
       ],
       "filterMatchMode": "all"

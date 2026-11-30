@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-film-grand-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "电影大奖",
-          "isNegated": false
+          "value": "电影大奖"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-film-best-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最佳电影",
-          "isNegated": false
+          "value": "最佳电影"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-film-director-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "电影最佳导演",
-          "isNegated": false
+          "value": "电影最佳导演"
         }
       ],
       "filterMatchMode": "all"
@@ -147,13 +132,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-film-actor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "电影最佳男主角",
-          "isNegated": false
+          "value": "电影最佳男主角"
         }
       ],
       "filterMatchMode": "all"
@@ -184,13 +164,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-film-actress-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "电影最佳女主角",
-          "isNegated": false
+          "value": "电影最佳女主角"
         }
       ],
       "filterMatchMode": "all"

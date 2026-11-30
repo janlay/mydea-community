@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-film-grand-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "영화부문 대상",
-          "isNegated": false
+          "value": "영화부문 대상"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-film-best-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "영화부문 작품상",
-          "isNegated": false
+          "value": "영화부문 작품상"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-film-director-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "영화부문 감독상",
-          "isNegated": false
+          "value": "영화부문 감독상"
         }
       ],
       "filterMatchMode": "all"
@@ -147,13 +132,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-film-actor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "영화부문 남자 최우수 연기상",
-          "isNegated": false
+          "value": "영화부문 남자 최우수 연기상"
         }
       ],
       "filterMatchMode": "all"
@@ -184,13 +164,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-film-actress-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "영화부문 여자 최우수 연기상",
-          "isNegated": false
+          "value": "영화부문 여자 최우수 연기상"
         }
       ],
       "filterMatchMode": "all"

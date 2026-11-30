@@ -35,13 +35,8 @@
       ],
       "filters": [
         {
-          "id": "blue-dragon-2025-year",
-          "targetType": "movie",
           "field": "awardYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2025",
-          "isNegated": false
+          "value": 2025
         }
       ],
       "filterMatchMode": "all"
@@ -70,22 +65,14 @@
       ],
       "filters": [
         {
-          "id": "older-years-from",
-          "targetType": "movie",
           "field": "awardYear",
-          "fieldType": "number",
           "operator": "greaterThan",
-          "value": "2015",
-          "isNegated": false
+          "value": 2015
         },
         {
-          "id": "older-years-to",
-          "targetType": "movie",
           "field": "awardYear",
-          "fieldType": "number",
           "operator": "lessThan",
-          "value": "2025",
-          "isNegated": false
+          "value": 2025
         }
       ],
       "filterMatchMode": "all",

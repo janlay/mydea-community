@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "oscars-best-picture-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最佳影片",
-          "isNegated": false
+          "value": "最佳影片"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "oscars-best-director-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最佳導演",
-          "isNegated": false
+          "value": "最佳導演"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "oscars-best-actor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最佳男主角",
-          "isNegated": false
+          "value": "最佳男主角"
         }
       ],
       "filterMatchMode": "all"
@@ -147,13 +132,8 @@
       ],
       "filters": [
         {
-          "id": "oscars-best-actress-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最佳女主角",
-          "isNegated": false
+          "value": "最佳女主角"
         }
       ],
       "filterMatchMode": "all"
@@ -184,13 +164,8 @@
       ],
       "filters": [
         {
-          "id": "oscars-best-supporting-actor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最佳男配角",
-          "isNegated": false
+          "value": "最佳男配角"
         }
       ],
       "filterMatchMode": "all"
@@ -221,13 +196,8 @@
       ],
       "filters": [
         {
-          "id": "oscars-best-supporting-actress-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最佳女配角",
-          "isNegated": false
+          "value": "最佳女配角"
         }
       ],
       "filterMatchMode": "all"
@@ -258,13 +228,8 @@
       ],
       "filters": [
         {
-          "id": "oscars-best-original-screenplay-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最佳原創劇本",
-          "isNegated": false
+          "value": "最佳原創劇本"
         }
       ],
       "filterMatchMode": "all"
@@ -295,13 +260,8 @@
       ],
       "filters": [
         {
-          "id": "oscars-best-adapted-screenplay-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最佳改編劇本",
-          "isNegated": false
+          "value": "最佳改編劇本"
         }
       ],
       "filterMatchMode": "all"
@@ -332,13 +292,8 @@
       ],
       "filters": [
         {
-          "id": "oscars-best-animated-feature-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最佳動畫長片",
-          "isNegated": false
+          "value": "最佳動畫長片"
         }
       ],
       "filterMatchMode": "all"
@@ -369,13 +324,8 @@
       ],
       "filters": [
         {
-          "id": "oscars-best-international-feature-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最佳國際影片",
-          "isNegated": false
+          "value": "最佳國際影片"
         }
       ],
       "filterMatchMode": "all"

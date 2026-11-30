@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "tiff-peoples-choice-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "观众选择奖",
-          "isNegated": false
+          "value": "观众选择奖"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "tiff-documentary-peoples-choice-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "纪录片观众选择奖",
-          "isNegated": false
+          "value": "纪录片观众选择奖"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "tiff-midnight-madness-peoples-choice-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "午夜疯狂观众选择奖",
-          "isNegated": false
+          "value": "午夜疯狂观众选择奖"
         }
       ],
       "filterMatchMode": "all"
@@ -147,13 +132,8 @@
       ],
       "filters": [
         {
-          "id": "tiff-platform-prize-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Platform 奖",
-          "isNegated": false
+          "value": "Platform 奖"
         }
       ],
       "filterMatchMode": "all"
@@ -184,13 +164,8 @@
       ],
       "filters": [
         {
-          "id": "tiff-best-canadian-feature-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最佳加拿大长片",
-          "isNegated": false
+          "value": "最佳加拿大长片"
         }
       ],
       "filterMatchMode": "all"
@@ -221,13 +196,8 @@
       ],
       "filters": [
         {
-          "id": "tiff-best-canadian-discovery-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最佳加拿大新发现",
-          "isNegated": false
+          "value": "最佳加拿大新发现"
         }
       ],
       "filterMatchMode": "all"

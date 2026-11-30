@@ -38,13 +38,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-la-cinef-first-prize-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "La Cinef First Prize",
-          "isNegated": false
+          "value": "La Cinef First Prize"
         }
       ],
       "filterMatchMode": "all"
@@ -75,13 +70,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-la-cinef-second-prize-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "La Cinef Second Prize",
-          "isNegated": false
+          "value": "La Cinef Second Prize"
         }
       ],
       "filterMatchMode": "all"
@@ -112,13 +102,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-la-cinef-third-prize-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "La Cinef Third Prize",
-          "isNegated": false
+          "value": "La Cinef Third Prize"
         }
       ],
       "filterMatchMode": "all"

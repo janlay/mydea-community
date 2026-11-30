@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-tv-drama-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Television Series – Drama",
-          "isNegated": false
+          "value": "Best Television Series – Drama"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-tv-comedy-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Television Series – Musical or Comedy",
-          "isNegated": false
+          "value": "Best Television Series – Musical or Comedy"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-limited-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Television Limited Series, Anthology Series or Motion Picture Made for Television",
-          "isNegated": false
+          "value": "Best Television Limited Series, Anthology Series or Motion Picture Made for Television"
         }
       ],
       "filterMatchMode": "all"

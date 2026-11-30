@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "venice-golden-lion-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "金狮奖",
-          "isNegated": false
+          "value": "金狮奖"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "venice-grand-jury-prize-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "银狮奖·评审团大奖",
-          "isNegated": false
+          "value": "银狮奖·评审团大奖"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "venice-best-director-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "银狮奖·最佳导演",
-          "isNegated": false
+          "value": "银狮奖·最佳导演"
         }
       ],
       "filterMatchMode": "all"
@@ -147,13 +132,8 @@
       ],
       "filters": [
         {
-          "id": "venice-best-actress-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "沃尔皮杯·最佳女演员",
-          "isNegated": false
+          "value": "沃尔皮杯·最佳女演员"
         }
       ],
       "filterMatchMode": "all"
@@ -184,13 +164,8 @@
       ],
       "filters": [
         {
-          "id": "venice-best-actor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "沃尔皮杯·最佳男演员",
-          "isNegated": false
+          "value": "沃尔皮杯·最佳男演员"
         }
       ],
       "filterMatchMode": "all"
@@ -221,13 +196,8 @@
       ],
       "filters": [
         {
-          "id": "venice-best-screenplay-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最佳编剧奖",
-          "isNegated": false
+          "value": "最佳编剧奖"
         }
       ],
       "filterMatchMode": "all"
@@ -258,13 +228,8 @@
       ],
       "filters": [
         {
-          "id": "venice-special-jury-prize-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "评审团特别奖",
-          "isNegated": false
+          "value": "评审团特别奖"
         }
       ],
       "filterMatchMode": "all"
@@ -295,13 +260,8 @@
       ],
       "filters": [
         {
-          "id": "venice-mastroianni-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "马塞洛·马斯楚安尼奖",
-          "isNegated": false
+          "value": "马塞洛·马斯楚安尼奖"
         }
       ],
       "filterMatchMode": "all"

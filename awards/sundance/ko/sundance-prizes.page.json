@@ -38,13 +38,8 @@
       ],
       "filters": [
         {
-          "id": "sundance-us-grand-jury-dramatic-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "미국 극영화 심사위원대상",
-          "isNegated": false
+          "value": "미국 극영화 심사위원대상"
         }
       ],
       "filterMatchMode": "all"
@@ -75,13 +70,8 @@
       ],
       "filters": [
         {
-          "id": "sundance-us-grand-jury-documentary-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "미국 다큐멘터리 심사위원대상",
-          "isNegated": false
+          "value": "미국 다큐멘터리 심사위원대상"
         }
       ],
       "filterMatchMode": "all"
@@ -112,13 +102,8 @@
       ],
       "filters": [
         {
-          "id": "sundance-world-cinema-grand-jury-dramatic-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "월드 시네마 극영화 심사위원대상",
-          "isNegated": false
+          "value": "월드 시네마 극영화 심사위원대상"
         }
       ],
       "filterMatchMode": "all"
@@ -149,13 +134,8 @@
       ],
       "filters": [
         {
-          "id": "sundance-world-cinema-grand-jury-documentary-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "월드 시네마 다큐멘터리 심사위원대상",
-          "isNegated": false
+          "value": "월드 시네마 다큐멘터리 심사위원대상"
         }
       ],
       "filterMatchMode": "all"

@@ -18,11 +18,9 @@
       "limit": 10,
       "filters": [
         {
-          "targetType": "movie",
           "field": "rank",
-          "fieldType": "number",
           "operator": "lessThan",
-          "value": "11"
+          "value": 11
         }
       ],
       "sortBy": [

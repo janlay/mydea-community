@@ -28,22 +28,12 @@
       ],
       "filters": [
         {
-          "id": "oscars-year-movie",
-          "targetType": "movie",
           "field": "awardYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         },
         {
-          "id": "oscars-year-show",
-          "targetType": "show",
           "field": "awardYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         }
       ],
       "filterMatchMode": "any",
@@ -72,22 +62,12 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-year-movie",
-          "targetType": "movie",
           "field": "awardYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         },
         {
-          "id": "golden-globes-year-show",
-          "targetType": "show",
           "field": "awardYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         }
       ],
       "filterMatchMode": "any",
@@ -116,22 +96,12 @@
       ],
       "filters": [
         {
-          "id": "cannes-year-movie",
-          "targetType": "movie",
           "field": "awardYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         },
         {
-          "id": "cannes-year-show",
-          "targetType": "show",
           "field": "awardYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         }
       ],
       "filterMatchMode": "any",
@@ -160,22 +130,12 @@
       ],
       "filters": [
         {
-          "id": "venice-year-movie",
-          "targetType": "movie",
           "field": "awardYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         },
         {
-          "id": "venice-year-show",
-          "targetType": "show",
           "field": "awardYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         }
       ],
       "filterMatchMode": "any",
@@ -204,22 +164,12 @@
       ],
       "filters": [
         {
-          "id": "emmys-year-movie",
-          "targetType": "movie",
           "field": "awardYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         },
         {
-          "id": "emmys-year-show",
-          "targetType": "show",
           "field": "awardYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         }
       ],
       "filterMatchMode": "any",
@@ -248,22 +198,12 @@
       ],
       "filters": [
         {
-          "id": "baeksang-year-movie",
-          "targetType": "movie",
           "field": "awardYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         },
         {
-          "id": "baeksang-year-show",
-          "targetType": "show",
           "field": "awardYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         }
       ],
       "filterMatchMode": "any",
@@ -292,22 +232,12 @@
       ],
       "filters": [
         {
-          "id": "hkfa-year-movie",
-          "targetType": "movie",
           "field": "awardYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         },
         {
-          "id": "hkfa-year-show",
-          "targetType": "show",
           "field": "awardYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         }
       ],
       "filterMatchMode": "any",
@@ -336,22 +266,12 @@
       ],
       "filters": [
         {
-          "id": "sundance-year-movie",
-          "targetType": "movie",
           "field": "awardYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         },
         {
-          "id": "sundance-year-show",
-          "targetType": "show",
           "field": "awardYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         }
       ],
       "filterMatchMode": "any",

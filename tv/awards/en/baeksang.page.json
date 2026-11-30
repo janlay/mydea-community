@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-tv-grand-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Broadcast Grand Prize",
-          "isNegated": false
+          "value": "Broadcast Grand Prize"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-tv-best-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Drama",
-          "isNegated": false
+          "value": "Best Drama"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-tv-director-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Director Broadcast",
-          "isNegated": false
+          "value": "Best Director Broadcast"
         }
       ],
       "filterMatchMode": "all"
@@ -147,13 +132,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-tv-actor-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Actor Broadcast",
-          "isNegated": false
+          "value": "Best Actor Broadcast"
         }
       ],
       "filterMatchMode": "all"
@@ -184,13 +164,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-tv-actress-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Actress Broadcast",
-          "isNegated": false
+          "value": "Best Actress Broadcast"
         }
       ],
       "filterMatchMode": "all"

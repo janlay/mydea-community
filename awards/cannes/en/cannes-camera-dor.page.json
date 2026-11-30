@@ -38,13 +38,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-camera-dor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Caméra d'Or",
-          "isNegated": false
+          "value": "Caméra d'Or"
         }
       ],
       "filterMatchMode": "all"
@@ -75,13 +70,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-camera-dor-special-mention-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Caméra d’or Special Mention",
-          "isNegated": false
+          "value": "Caméra d’or Special Mention"
         }
       ],
       "filterMatchMode": "all"

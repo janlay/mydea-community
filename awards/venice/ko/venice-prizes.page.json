@@ -37,13 +37,8 @@
       ],
       "filters": [
         {
-          "id": "venice-golden-lion-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "황금사자상",
-          "isNegated": false
+          "value": "황금사자상"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "venice-grand-jury-prize-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "심사위원대상",
-          "isNegated": false
+          "value": "심사위원대상"
         }
       ],
       "filterMatchMode": "all"
@@ -109,13 +99,8 @@
       ],
       "filters": [
         {
-          "id": "venice-best-director-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "은사자상 감독상",
-          "isNegated": false
+          "value": "은사자상 감독상"
         }
       ],
       "filterMatchMode": "all"
@@ -145,13 +130,8 @@
       ],
       "filters": [
         {
-          "id": "venice-best-actress-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "볼피컵 여우주연상",
-          "isNegated": false
+          "value": "볼피컵 여우주연상"
         }
       ],
       "filterMatchMode": "all"
@@ -181,13 +161,8 @@
       ],
       "filters": [
         {
-          "id": "venice-best-actor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "볼피컵 남우주연상",
-          "isNegated": false
+          "value": "볼피컵 남우주연상"
         }
       ],
       "filterMatchMode": "all"
@@ -217,13 +192,8 @@
       ],
       "filters": [
         {
-          "id": "venice-best-screenplay-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "각본상",
-          "isNegated": false
+          "value": "각본상"
         }
       ],
       "filterMatchMode": "all"
@@ -253,13 +223,8 @@
       ],
       "filters": [
         {
-          "id": "venice-special-jury-prize-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "심사위원 특별상",
-          "isNegated": false
+          "value": "심사위원 특별상"
         }
       ],
       "filterMatchMode": "all"
@@ -289,13 +254,8 @@
       ],
       "filters": [
         {
-          "id": "venice-marcello-mastroianni-award-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "마르첼로 마스트로야니상",
-          "isNegated": false
+          "value": "마르첼로 마스트로야니상"
         }
       ],
       "filterMatchMode": "all"

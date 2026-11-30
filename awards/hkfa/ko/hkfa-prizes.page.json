@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "hkfa-best-film-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "최우수 작품상",
-          "isNegated": false
+          "value": "최우수 작품상"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "hkfa-best-director-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "감독상",
-          "isNegated": false
+          "value": "감독상"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "hkfa-best-screenplay-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "각본상",
-          "isNegated": false
+          "value": "각본상"
         }
       ],
       "filterMatchMode": "all"
@@ -147,13 +132,8 @@
       ],
       "filters": [
         {
-          "id": "hkfa-best-actor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "남우주연상",
-          "isNegated": false
+          "value": "남우주연상"
         }
       ],
       "filterMatchMode": "all"
@@ -184,13 +164,8 @@
       ],
       "filters": [
         {
-          "id": "hkfa-best-actress-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "여우주연상",
-          "isNegated": false
+          "value": "여우주연상"
         }
       ],
       "filterMatchMode": "all"
@@ -221,13 +196,8 @@
       ],
       "filters": [
         {
-          "id": "hkfa-best-supporting-actor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "남우조연상",
-          "isNegated": false
+          "value": "남우조연상"
         }
       ],
       "filterMatchMode": "all"
@@ -258,13 +228,8 @@
       ],
       "filters": [
         {
-          "id": "hkfa-best-supporting-actress-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "여우조연상",
-          "isNegated": false
+          "value": "여우조연상"
         }
       ],
       "filterMatchMode": "all"
@@ -295,13 +260,8 @@
       ],
       "filters": [
         {
-          "id": "hkfa-best-new-performer-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "신인상",
-          "isNegated": false
+          "value": "신인상"
         }
       ],
       "filterMatchMode": "all"

@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-tv-drama-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "TV 드라마 작품상",
-          "isNegated": false
+          "value": "TV 드라마 작품상"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-tv-comedy-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "TV 뮤지컬·코미디 작품상",
-          "isNegated": false
+          "value": "TV 뮤지컬·코미디 작품상"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-limited-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "리미티드 시리즈·앤솔러지·TV 영화상",
-          "isNegated": false
+          "value": "리미티드 시리즈·앤솔러지·TV 영화상"
         }
       ],
       "filterMatchMode": "all"

@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "emmys-drama-series-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Outstanding Drama Series",
-          "isNegated": false
+          "value": "Outstanding Drama Series"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "emmys-comedy-series-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Outstanding Comedy Series",
-          "isNegated": false
+          "value": "Outstanding Comedy Series"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "emmys-limited-series-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Outstanding Limited or Anthology Series",
-          "isNegated": false
+          "value": "Outstanding Limited or Anthology Series"
         }
       ],
       "filterMatchMode": "all"
@@ -147,13 +132,8 @@
       ],
       "filters": [
         {
-          "id": "emmys-lead-actor-drama-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Outstanding Lead Actor in a Drama Series",
-          "isNegated": false
+          "value": "Outstanding Lead Actor in a Drama Series"
         }
       ],
       "filterMatchMode": "all"
@@ -184,13 +164,8 @@
       ],
       "filters": [
         {
-          "id": "emmys-lead-actress-drama-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Outstanding Lead Actress in a Drama Series",
-          "isNegated": false
+          "value": "Outstanding Lead Actress in a Drama Series"
         }
       ],
       "filterMatchMode": "all"
@@ -221,13 +196,8 @@
       ],
       "filters": [
         {
-          "id": "emmys-lead-actor-comedy-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Outstanding Lead Actor in a Comedy Series",
-          "isNegated": false
+          "value": "Outstanding Lead Actor in a Comedy Series"
         }
       ],
       "filterMatchMode": "all"
@@ -258,13 +228,8 @@
       ],
       "filters": [
         {
-          "id": "emmys-lead-actress-comedy-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Outstanding Lead Actress in a Comedy Series",
-          "isNegated": false
+          "value": "Outstanding Lead Actress in a Comedy Series"
         }
       ],
       "filterMatchMode": "all"
@@ -293,22 +258,14 @@
       ],
       "filters": [
         {
-          "id": "years-from",
-          "targetType": "show",
           "field": "awardYear",
-          "fieldType": "number",
           "operator": "greaterThan",
-          "value": "2016",
-          "isNegated": false
+          "value": 2016
         },
         {
-          "id": "years-to",
-          "targetType": "show",
           "field": "awardYear",
-          "fieldType": "number",
           "operator": "lessThan",
-          "value": "2027",
-          "isNegated": false
+          "value": 2027
         }
       ],
       "filterMatchMode": "all",

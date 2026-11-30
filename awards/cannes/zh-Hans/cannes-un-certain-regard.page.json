@@ -38,13 +38,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-un-certain-regard-prize-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "一种关注大奖",
-          "isNegated": false
+          "value": "一种关注大奖"
         }
       ],
       "filterMatchMode": "all"
@@ -75,13 +70,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-ucr-jury-prize-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "一种关注评审团奖",
-          "isNegated": false
+          "value": "一种关注评审团奖"
         }
       ],
       "filterMatchMode": "all"
@@ -112,13 +102,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-ucr-best-director-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "一种关注最佳导演",
-          "isNegated": false
+          "value": "一种关注最佳导演"
         }
       ],
       "filterMatchMode": "all"
@@ -149,13 +134,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-ucr-best-screenplay-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "一种关注最佳编剧",
-          "isNegated": false
+          "value": "一种关注最佳编剧"
         }
       ],
       "filterMatchMode": "all"
@@ -186,13 +166,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-ucr-best-actress-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "一种关注最佳女演员",
-          "isNegated": false
+          "value": "一种关注最佳女演员"
         }
       ],
       "filterMatchMode": "all"
@@ -223,13 +198,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-ucr-best-actor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "一种关注最佳男演员",
-          "isNegated": false
+          "value": "一种关注最佳男演员"
         }
       ],
       "filterMatchMode": "all"
@@ -260,13 +230,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-ucr-best-performance-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "一种关注最佳表演",
-          "isNegated": false
+          "value": "一种关注最佳表演"
         }
       ],
       "filterMatchMode": "all"
@@ -297,13 +262,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-ucr-special-jury-prize-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "一种关注评审团特别奖",
-          "isNegated": false
+          "value": "一种关注评审团特别奖"
         }
       ],
       "filterMatchMode": "all"
@@ -334,13 +294,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-ucr-coup-de-coeur-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "一种关注心动奖",
-          "isNegated": false
+          "value": "一种关注心动奖"
         }
       ],
       "filterMatchMode": "all"
@@ -371,13 +326,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-ucr-special-mention-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "一种关注特别提及",
-          "isNegated": false
+          "value": "一种关注特别提及"
         }
       ],
       "filterMatchMode": "all"
@@ -408,13 +358,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-ucr-special-distinctions-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "一种关注其他特别奖",
-          "isNegated": false
+          "value": "一种关注其他特别奖"
         }
       ],
       "filterMatchMode": "all"

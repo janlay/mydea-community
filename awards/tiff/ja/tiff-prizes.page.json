@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "tiff-peoples-choice-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "観客賞",
-          "isNegated": false
+          "value": "観客賞"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "tiff-documentary-peoples-choice-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "ドキュメンタリー観客賞",
-          "isNegated": false
+          "value": "ドキュメンタリー観客賞"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "tiff-midnight-madness-peoples-choice-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "ミッドナイト・マッドネス観客賞",
-          "isNegated": false
+          "value": "ミッドナイト・マッドネス観客賞"
         }
       ],
       "filterMatchMode": "all"
@@ -147,13 +132,8 @@
       ],
       "filters": [
         {
-          "id": "tiff-platform-prize-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "プラットフォーム賞",
-          "isNegated": false
+          "value": "プラットフォーム賞"
         }
       ],
       "filterMatchMode": "all"
@@ -184,13 +164,8 @@
       ],
       "filters": [
         {
-          "id": "tiff-best-canadian-feature-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最優秀カナダ長編映画賞",
-          "isNegated": false
+          "value": "最優秀カナダ長編映画賞"
         }
       ],
       "filterMatchMode": "all"
@@ -221,13 +196,8 @@
       ],
       "filters": [
         {
-          "id": "tiff-best-canadian-discovery-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最優秀カナダ・ディスカバリー賞",
-          "isNegated": false
+          "value": "最優秀カナダ・ディスカバリー賞"
         }
       ],
       "filterMatchMode": "all"

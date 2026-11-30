@@ -38,13 +38,8 @@
       ],
       "filters": [
         {
-          "id": "sundance-us-grand-jury-dramatic-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "美國劇情片評審團大獎",
-          "isNegated": false
+          "value": "美國劇情片評審團大獎"
         }
       ],
       "filterMatchMode": "all"
@@ -75,13 +70,8 @@
       ],
       "filters": [
         {
-          "id": "sundance-us-grand-jury-documentary-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "美國紀錄片評審團大獎",
-          "isNegated": false
+          "value": "美國紀錄片評審團大獎"
         }
       ],
       "filterMatchMode": "all"
@@ -112,13 +102,8 @@
       ],
       "filters": [
         {
-          "id": "sundance-world-cinema-grand-jury-dramatic-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "世界電影劇情片評審團大獎",
-          "isNegated": false
+          "value": "世界電影劇情片評審團大獎"
         }
       ],
       "filterMatchMode": "all"
@@ -149,13 +134,8 @@
       ],
       "filters": [
         {
-          "id": "sundance-world-cinema-grand-jury-documentary-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "世界電影紀錄片評審團大獎",
-          "isNegated": false
+          "value": "世界電影紀錄片評審團大獎"
         }
       ],
       "filterMatchMode": "all"

@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-tv-drama-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "テレビドラマ作品賞",
-          "isNegated": false
+          "value": "テレビドラマ作品賞"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-tv-comedy-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "テレビ作品賞 ミュージカル・コメディ部門",
-          "isNegated": false
+          "value": "テレビ作品賞 ミュージカル・コメディ部門"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-limited-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "リミテッドシリーズ・アンソロジー・テレビ映画賞",
-          "isNegated": false
+          "value": "リミテッドシリーズ・アンソロジー・テレビ映画賞"
         }
       ],
       "filterMatchMode": "all"

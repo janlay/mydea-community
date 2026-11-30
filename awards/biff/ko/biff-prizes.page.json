@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "biff-busan-best-film-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "부산 어워드 작품상",
-          "isNegated": false
+          "value": "부산 어워드 작품상"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "biff-new-currents-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "뉴 커런츠상",
-          "isNegated": false
+          "value": "뉴 커런츠상"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "biff-kim-jiseok-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "지석상",
-          "isNegated": false
+          "value": "지석상"
         }
       ],
       "filterMatchMode": "all"
@@ -147,13 +132,8 @@
       ],
       "filters": [
         {
-          "id": "biff-mecenat-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "비프메세나상",
-          "isNegated": false
+          "value": "비프메세나상"
         }
       ],
       "filterMatchMode": "all"
@@ -184,13 +164,8 @@
       ],
       "filters": [
         {
-          "id": "biff-sonje-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "선재상",
-          "isNegated": false
+          "value": "선재상"
         }
       ],
       "filterMatchMode": "all"

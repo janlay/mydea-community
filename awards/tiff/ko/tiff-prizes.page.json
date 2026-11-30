@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "tiff-peoples-choice-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "관객상",
-          "isNegated": false
+          "value": "관객상"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "tiff-documentary-peoples-choice-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "다큐멘터리 관객상",
-          "isNegated": false
+          "value": "다큐멘터리 관객상"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "tiff-midnight-madness-peoples-choice-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "미드나잇 매드니스 관객상",
-          "isNegated": false
+          "value": "미드나잇 매드니스 관객상"
         }
       ],
       "filterMatchMode": "all"
@@ -147,13 +132,8 @@
       ],
       "filters": [
         {
-          "id": "tiff-platform-prize-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "플랫폼상",
-          "isNegated": false
+          "value": "플랫폼상"
         }
       ],
       "filterMatchMode": "all"
@@ -184,13 +164,8 @@
       ],
       "filters": [
         {
-          "id": "tiff-best-canadian-feature-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "캐나다 장편영화상",
-          "isNegated": false
+          "value": "캐나다 장편영화상"
         }
       ],
       "filterMatchMode": "all"
@@ -221,13 +196,8 @@
       ],
       "filters": [
         {
-          "id": "tiff-best-canadian-discovery-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "캐나다 디스커버리상",
-          "isNegated": false
+          "value": "캐나다 디스커버리상"
         }
       ],
       "filterMatchMode": "all"

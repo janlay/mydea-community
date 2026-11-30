@@ -41,13 +41,8 @@
       ],
       "filters": [
         {
-          "id": "venice-2026-year",
-          "targetType": "movie",
           "field": "awardYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         }
       ],
       "filterMatchMode": "all"
@@ -76,22 +71,14 @@
       ],
       "filters": [
         {
-          "id": "older-years-from",
-          "targetType": "movie",
           "field": "awardYear",
-          "fieldType": "number",
           "operator": "greaterThan",
-          "value": "2016",
-          "isNegated": false
+          "value": 2016
         },
         {
-          "id": "older-years-to",
-          "targetType": "movie",
           "field": "awardYear",
-          "fieldType": "number",
           "operator": "lessThan",
-          "value": "2026",
-          "isNegated": false
+          "value": 2026
         }
       ],
       "filterMatchMode": "all",

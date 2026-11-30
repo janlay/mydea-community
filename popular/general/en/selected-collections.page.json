@@ -106,13 +106,9 @@
       ],
       "filters": [
         {
-          "id": "nyt-movies-top10",
-          "targetType": "movie",
           "field": "rank",
-          "fieldType": "number",
           "operator": "lessThan",
-          "value": "11",
-          "isNegated": false
+          "value": 11
         }
       ],
       "layout": "itunes",
@@ -141,13 +137,9 @@
       ],
       "filters": [
         {
-          "id": "nyt-tv-shows-top10",
-          "targetType": "show",
           "field": "rank",
-          "fieldType": "number",
           "operator": "lessThan",
-          "value": "11",
-          "isNegated": false
+          "value": 11
         }
       ],
       "layout": "itunes"

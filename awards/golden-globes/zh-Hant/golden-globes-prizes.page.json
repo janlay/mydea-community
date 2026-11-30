@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-drama-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最佳劇情片",
-          "isNegated": false
+          "value": "最佳劇情片"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-comedy-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最佳音樂或喜劇片",
-          "isNegated": false
+          "value": "最佳音樂或喜劇片"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-animated-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最佳動畫片",
-          "isNegated": false
+          "value": "最佳動畫片"
         }
       ],
       "filterMatchMode": "all"
@@ -147,13 +132,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-foreign-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最佳非英語片",
-          "isNegated": false
+          "value": "最佳非英語片"
         }
       ],
       "filterMatchMode": "all"
@@ -184,13 +164,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-boxoffice-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "電影與票房成就獎",
-          "isNegated": false
+          "value": "電影與票房成就獎"
         }
       ],
       "filterMatchMode": "all"

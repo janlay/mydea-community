@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-drama-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "작품상 드라마",
-          "isNegated": false
+          "value": "작품상 드라마"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-comedy-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "작품상 뮤지컬·코미디",
-          "isNegated": false
+          "value": "작품상 뮤지컬·코미디"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-animated-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "애니메이션 영화상",
-          "isNegated": false
+          "value": "애니메이션 영화상"
         }
       ],
       "filterMatchMode": "all"
@@ -147,13 +132,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-foreign-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "비영어권 영화상",
-          "isNegated": false
+          "value": "비영어권 영화상"
         }
       ],
       "filterMatchMode": "all"
@@ -184,13 +164,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-boxoffice-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "시네마틱 및 박스오피스 성취상",
-          "isNegated": false
+          "value": "시네마틱 및 박스오피스 성취상"
         }
       ],
       "filterMatchMode": "all"

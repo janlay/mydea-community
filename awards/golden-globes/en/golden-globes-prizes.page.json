@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-drama-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Motion Picture – Drama",
-          "isNegated": false
+          "value": "Best Motion Picture – Drama"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-comedy-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Motion Picture – Musical or Comedy",
-          "isNegated": false
+          "value": "Best Motion Picture – Musical or Comedy"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-animated-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Motion Picture – Animated",
-          "isNegated": false
+          "value": "Best Motion Picture – Animated"
         }
       ],
       "filterMatchMode": "all"
@@ -147,13 +132,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-foreign-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Motion Picture – Non-English Language",
-          "isNegated": false
+          "value": "Best Motion Picture – Non-English Language"
         }
       ],
       "filterMatchMode": "all"
@@ -184,13 +164,8 @@
       ],
       "filters": [
         {
-          "id": "golden-globes-boxoffice-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Cinematic and Box Office Achievement",
-          "isNegated": false
+          "value": "Cinematic and Box Office Achievement"
         }
       ],
       "filterMatchMode": "all"

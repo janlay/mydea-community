@@ -18,11 +18,9 @@
       "limit": 10,
       "filters": [
         {
-          "targetType": "show",
           "field": "rank",
           "operator": "lessThan",
-          "value": "11",
-          "fieldType": "number"
+          "value": 11
         }
       ],
       "sortBy": [

@@ -18,18 +18,13 @@
       "limit": 10,
       "filters": [
         {
-          "targetType": "movie",
           "field": "listYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2022"
+          "value": 2022
         },
         {
-          "targetType": "movie",
           "field": "rank",
-          "fieldType": "number",
           "operator": "lessThan",
-          "value": "11"
+          "value": 11
         }
       ],
       "sortBy": [
@@ -57,18 +52,13 @@
       "limit": 10,
       "filters": [
         {
-          "targetType": "movie",
           "field": "listYear",
-          "fieldType": "number",
-          "operator": "equals",
-          "value": "2022"
+          "value": 2022
         },
         {
-          "targetType": "movie",
           "field": "rank",
-          "fieldType": "number",
           "operator": "lessThan",
-          "value": "11"
+          "value": 11
         }
       ],
       "sortBy": [
@@ -113,7 +103,7 @@
       ],
       "grouping": {
         "field": "listYear",
-        "buckets": "2012,2002,,1952",
+        "buckets": "2012,2002,1992",
         "label": "{start} 年"
       }
     },

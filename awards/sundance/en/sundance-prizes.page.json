@@ -38,13 +38,8 @@
       ],
       "filters": [
         {
-          "id": "sundance-us-grand-jury-dramatic-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "U.S. Grand Jury Prize: Dramatic",
-          "isNegated": false
+          "value": "U.S. Grand Jury Prize: Dramatic"
         }
       ],
       "filterMatchMode": "all"
@@ -75,13 +70,8 @@
       ],
       "filters": [
         {
-          "id": "sundance-us-grand-jury-documentary-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "U.S. Grand Jury Prize: Documentary",
-          "isNegated": false
+          "value": "U.S. Grand Jury Prize: Documentary"
         }
       ],
       "filterMatchMode": "all"
@@ -112,13 +102,8 @@
       ],
       "filters": [
         {
-          "id": "sundance-world-cinema-grand-jury-dramatic-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "World Cinema Grand Jury Prize: Dramatic",
-          "isNegated": false
+          "value": "World Cinema Grand Jury Prize: Dramatic"
         }
       ],
       "filterMatchMode": "all"
@@ -149,13 +134,8 @@
       ],
       "filters": [
         {
-          "id": "sundance-world-cinema-grand-jury-documentary-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "World Cinema Grand Jury Prize: Documentary",
-          "isNegated": false
+          "value": "World Cinema Grand Jury Prize: Documentary"
         }
       ],
       "filterMatchMode": "all"

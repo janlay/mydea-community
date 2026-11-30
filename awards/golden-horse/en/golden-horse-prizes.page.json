@@ -29,13 +29,8 @@
       ],
       "filters": [
         {
-          "id": "golden-horse-best-feature-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Narrative Feature",
-          "isNegated": false
+          "value": "Best Narrative Feature"
         }
       ],
       "filterMatchMode": "all"
@@ -65,13 +60,8 @@
       ],
       "filters": [
         {
-          "id": "golden-horse-best-director-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Director",
-          "isNegated": false
+          "value": "Best Director"
         }
       ],
       "filterMatchMode": "all"
@@ -101,13 +91,8 @@
       ],
       "filters": [
         {
-          "id": "golden-horse-best-actor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Leading Actor",
-          "isNegated": false
+          "value": "Best Leading Actor"
         }
       ],
       "filterMatchMode": "all"
@@ -137,13 +122,8 @@
       ],
       "filters": [
         {
-          "id": "golden-horse-best-actress-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Leading Actress",
-          "isNegated": false
+          "value": "Best Leading Actress"
         }
       ],
       "filterMatchMode": "all"
@@ -173,13 +153,8 @@
       ],
       "filters": [
         {
-          "id": "golden-horse-best-supporting-actor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Supporting Actor",
-          "isNegated": false
+          "value": "Best Supporting Actor"
         }
       ],
       "filterMatchMode": "all"
@@ -209,13 +184,8 @@
       ],
       "filters": [
         {
-          "id": "golden-horse-best-supporting-actress-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Supporting Actress",
-          "isNegated": false
+          "value": "Best Supporting Actress"
         }
       ],
       "filterMatchMode": "all"
@@ -245,13 +215,8 @@
       ],
       "filters": [
         {
-          "id": "golden-horse-best-new-director-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best New Director",
-          "isNegated": false
+          "value": "Best New Director"
         }
       ],
       "filterMatchMode": "all"
@@ -281,13 +246,8 @@
       ],
       "filters": [
         {
-          "id": "golden-horse-best-new-performer-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best New Performer",
-          "isNegated": false
+          "value": "Best New Performer"
         }
       ],
       "filterMatchMode": "all"

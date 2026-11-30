@@ -38,13 +38,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-short-film-palme-dor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "단편 황금종려상",
-          "isNegated": false
+          "value": "단편 황금종려상"
         }
       ],
       "filterMatchMode": "all"
@@ -75,13 +70,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-short-film-jury-distinction-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "단편 심사위원상·특별상",
-          "isNegated": false
+          "value": "단편 심사위원상·특별상"
         }
       ],
       "filterMatchMode": "all"

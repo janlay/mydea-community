@@ -38,13 +38,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-cst-artist-technician-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "CST藝術技術獎",
-          "isNegated": false
+          "value": "CST藝術技術獎"
         }
       ],
       "filterMatchMode": "all"
@@ -75,13 +70,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-cst-young-female-technician-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "CST青年女性電影技術獎",
-          "isNegated": false
+          "value": "CST青年女性電影技術獎"
         }
       ],
       "filterMatchMode": "all"

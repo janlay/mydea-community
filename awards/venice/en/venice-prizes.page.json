@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "venice-golden-lion-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Golden Lion",
-          "isNegated": false
+          "value": "Golden Lion"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "venice-grand-jury-prize-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Silver Lion – Grand Jury Prize",
-          "isNegated": false
+          "value": "Silver Lion – Grand Jury Prize"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "venice-best-director-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Silver Lion – Best Director",
-          "isNegated": false
+          "value": "Silver Lion – Best Director"
         }
       ],
       "filterMatchMode": "all"
@@ -147,13 +132,8 @@
       ],
       "filters": [
         {
-          "id": "venice-best-actress-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Volpi Cup for Best Actress",
-          "isNegated": false
+          "value": "Volpi Cup for Best Actress"
         }
       ],
       "filterMatchMode": "all"
@@ -184,13 +164,8 @@
       ],
       "filters": [
         {
-          "id": "venice-best-actor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Volpi Cup for Best Actor",
-          "isNegated": false
+          "value": "Volpi Cup for Best Actor"
         }
       ],
       "filterMatchMode": "all"
@@ -221,13 +196,8 @@
       ],
       "filters": [
         {
-          "id": "venice-best-screenplay-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Screenplay",
-          "isNegated": false
+          "value": "Best Screenplay"
         }
       ],
       "filterMatchMode": "all"
@@ -258,13 +228,8 @@
       ],
       "filters": [
         {
-          "id": "venice-special-jury-prize-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Special Jury Prize",
-          "isNegated": false
+          "value": "Special Jury Prize"
         }
       ],
       "filterMatchMode": "all"
@@ -295,13 +260,8 @@
       ],
       "filters": [
         {
-          "id": "venice-mastroianni-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Marcello Mastroianni Award",
-          "isNegated": false
+          "value": "Marcello Mastroianni Award"
         }
       ],
       "filterMatchMode": "all"

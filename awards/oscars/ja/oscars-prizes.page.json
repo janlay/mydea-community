@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "oscars-best-picture-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "作品賞",
-          "isNegated": false
+          "value": "作品賞"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "oscars-best-director-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "監督賞",
-          "isNegated": false
+          "value": "監督賞"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "oscars-best-actor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "主演男優賞",
-          "isNegated": false
+          "value": "主演男優賞"
         }
       ],
       "filterMatchMode": "all"
@@ -147,13 +132,8 @@
       ],
       "filters": [
         {
-          "id": "oscars-best-actress-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "主演女優賞",
-          "isNegated": false
+          "value": "主演女優賞"
         }
       ],
       "filterMatchMode": "all"
@@ -184,13 +164,8 @@
       ],
       "filters": [
         {
-          "id": "oscars-best-supporting-actor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "助演男優賞",
-          "isNegated": false
+          "value": "助演男優賞"
         }
       ],
       "filterMatchMode": "all"
@@ -221,13 +196,8 @@
       ],
       "filters": [
         {
-          "id": "oscars-best-supporting-actress-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "助演女優賞",
-          "isNegated": false
+          "value": "助演女優賞"
         }
       ],
       "filterMatchMode": "all"
@@ -258,13 +228,8 @@
       ],
       "filters": [
         {
-          "id": "oscars-best-original-screenplay-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "脚本賞",
-          "isNegated": false
+          "value": "脚本賞"
         }
       ],
       "filterMatchMode": "all"
@@ -295,13 +260,8 @@
       ],
       "filters": [
         {
-          "id": "oscars-best-adapted-screenplay-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "脚色賞",
-          "isNegated": false
+          "value": "脚色賞"
         }
       ],
       "filterMatchMode": "all"
@@ -332,13 +292,8 @@
       ],
       "filters": [
         {
-          "id": "oscars-best-animated-feature-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "長編アニメ映画賞",
-          "isNegated": false
+          "value": "長編アニメ映画賞"
         }
       ],
       "filterMatchMode": "all"
@@ -369,13 +324,8 @@
       ],
       "filters": [
         {
-          "id": "oscars-best-international-feature-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "国際長編映画賞",
-          "isNegated": false
+          "value": "国際長編映画賞"
         }
       ],
       "filterMatchMode": "all"

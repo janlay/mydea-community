@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-film-grand-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "映画部門 大賞",
-          "isNegated": false
+          "value": "映画部門 大賞"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-film-best-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "映画部門 作品賞",
-          "isNegated": false
+          "value": "映画部門 作品賞"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-film-director-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "映画部門 監督賞",
-          "isNegated": false
+          "value": "映画部門 監督賞"
         }
       ],
       "filterMatchMode": "all"
@@ -147,13 +132,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-film-actor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "映画部門 男性最優秀演技賞",
-          "isNegated": false
+          "value": "映画部門 男性最優秀演技賞"
         }
       ],
       "filterMatchMode": "all"
@@ -184,13 +164,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-film-actress-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "映画部門 女性最優秀演技賞",
-          "isNegated": false
+          "value": "映画部門 女性最優秀演技賞"
         }
       ],
       "filterMatchMode": "all"

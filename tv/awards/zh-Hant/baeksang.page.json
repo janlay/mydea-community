@@ -36,13 +36,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-tv-grand-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "電視大獎",
-          "isNegated": false
+          "value": "電視大獎"
         }
       ],
       "filterMatchMode": "all"
@@ -73,13 +68,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-tv-best-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最佳電視劇",
-          "isNegated": false
+          "value": "最佳電視劇"
         }
       ],
       "filterMatchMode": "all"
@@ -110,13 +100,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-tv-director-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "電視最佳導演",
-          "isNegated": false
+          "value": "電視最佳導演"
         }
       ],
       "filterMatchMode": "all"
@@ -147,13 +132,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-tv-actor-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "電視最佳男主角",
-          "isNegated": false
+          "value": "電視最佳男主角"
         }
       ],
       "filterMatchMode": "all"
@@ -184,13 +164,8 @@
       ],
       "filters": [
         {
-          "id": "baeksang-tv-actress-award",
-          "targetType": "show",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "電視最佳女主角",
-          "isNegated": false
+          "value": "電視最佳女主角"
         }
       ],
       "filterMatchMode": "all"

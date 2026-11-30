@@ -38,13 +38,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-camera-dor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "カメラ・ドール",
-          "isNegated": false
+          "value": "カメラ・ドール"
         }
       ],
       "filterMatchMode": "all"
@@ -75,13 +70,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-camera-dor-special-mention-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "カメラ・ドール特別賞",
-          "isNegated": false
+          "value": "カメラ・ドール特別賞"
         }
       ],
       "filterMatchMode": "all"

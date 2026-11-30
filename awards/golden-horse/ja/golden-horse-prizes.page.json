@@ -29,13 +29,8 @@
       ],
       "filters": [
         {
-          "id": "golden-horse-best-feature-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最優秀作品賞",
-          "isNegated": false
+          "value": "最優秀作品賞"
         }
       ],
       "filterMatchMode": "all"
@@ -65,13 +60,8 @@
       ],
       "filters": [
         {
-          "id": "golden-horse-best-director-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最優秀監督賞",
-          "isNegated": false
+          "value": "最優秀監督賞"
         }
       ],
       "filterMatchMode": "all"
@@ -101,13 +91,8 @@
       ],
       "filters": [
         {
-          "id": "golden-horse-best-actor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最優秀主演男優賞",
-          "isNegated": false
+          "value": "最優秀主演男優賞"
         }
       ],
       "filterMatchMode": "all"
@@ -137,13 +122,8 @@
       ],
       "filters": [
         {
-          "id": "golden-horse-best-actress-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最優秀主演女優賞",
-          "isNegated": false
+          "value": "最優秀主演女優賞"
         }
       ],
       "filterMatchMode": "all"
@@ -173,13 +153,8 @@
       ],
       "filters": [
         {
-          "id": "golden-horse-best-supporting-actor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最優秀助演男優賞",
-          "isNegated": false
+          "value": "最優秀助演男優賞"
         }
       ],
       "filterMatchMode": "all"
@@ -209,13 +184,8 @@
       ],
       "filters": [
         {
-          "id": "golden-horse-best-supporting-actress-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最優秀助演女優賞",
-          "isNegated": false
+          "value": "最優秀助演女優賞"
         }
       ],
       "filterMatchMode": "all"
@@ -245,13 +215,8 @@
       ],
       "filters": [
         {
-          "id": "golden-horse-best-new-director-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最優秀新人監督賞",
-          "isNegated": false
+          "value": "最優秀新人監督賞"
         }
       ],
       "filterMatchMode": "all"
@@ -281,13 +246,8 @@
       ],
       "filters": [
         {
-          "id": "golden-horse-best-new-performer-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "最優秀新人俳優賞",
-          "isNegated": false
+          "value": "最優秀新人俳優賞"
         }
       ],
       "filterMatchMode": "all"

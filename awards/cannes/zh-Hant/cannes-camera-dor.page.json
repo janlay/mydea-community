@@ -38,13 +38,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-camera-dor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "金攝影機獎",
-          "isNegated": false
+          "value": "金攝影機獎"
         }
       ],
       "filterMatchMode": "all"
@@ -75,13 +70,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-camera-dor-special-mention-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "金攝影機特別提及",
-          "isNegated": false
+          "value": "金攝影機特別提及"
         }
       ],
       "filterMatchMode": "all"

@@ -38,13 +38,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-palme-dor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Palme d'Or",
-          "isNegated": false
+          "value": "Palme d'Or"
         }
       ],
       "filterMatchMode": "all"
@@ -75,13 +70,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-grand-prix-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Grand Prix",
-          "isNegated": false
+          "value": "Grand Prix"
         }
       ],
       "filterMatchMode": "all"
@@ -112,13 +102,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-jury-prize-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Jury Prize",
-          "isNegated": false
+          "value": "Jury Prize"
         }
       ],
       "filterMatchMode": "all"
@@ -149,13 +134,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-best-director-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Director",
-          "isNegated": false
+          "value": "Best Director"
         }
       ],
       "filterMatchMode": "all"
@@ -186,13 +166,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-best-screenplay-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Screenplay",
-          "isNegated": false
+          "value": "Best Screenplay"
         }
       ],
       "filterMatchMode": "all"
@@ -223,13 +198,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-best-actress-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Actress",
-          "isNegated": false
+          "value": "Best Actress"
         }
       ],
       "filterMatchMode": "all"
@@ -260,13 +230,8 @@
       ],
       "filters": [
         {
-          "id": "cannes-best-actor-award",
-          "targetType": "movie",
           "field": "award",
-          "fieldType": "text",
-          "operator": "equals",
-          "value": "Best Actor",
-          "isNegated": false
+          "value": "Best Actor"
         }
       ],
       "filterMatchMode": "all"
