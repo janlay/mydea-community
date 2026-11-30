@@ -85,6 +85,60 @@
         "Title with Year",
         "ranking"
       ]
+    },
+    {
+      "title": "Critics’ Top 10 by Decade",
+      "layout": "grid",
+      "sortBy": [
+        [
+          "rank",
+          "asc"
+        ]
+      ],
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/press/en/sight-and-sound-critics.list.json"
+        }
+      ],
+      "bindings": [
+        "Title with Year",
+        "ranking"
+      ],
+      "grouping": {
+        "field": "listYear",
+        "buckets": "2012,2002,,1952",
+        "label": "{start}s"
+      }
+    },
+    {
+      "title": "Directors’ Top 10 by Decade",
+      "layout": "grid",
+      "sortBy": [
+        [
+          "rank",
+          "asc"
+        ]
+      ],
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/press/en/sight-and-sound-directors.list.json"
+        }
+      ],
+      "bindings": [
+        "Title with Year",
+        "ranking"
+      ],
+      "grouping": {
+        "field": "listYear",
+        "buckets": "2012,2002,1992",
+        "label": "{start}s"
+      }
     }
   ]
 }

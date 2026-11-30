@@ -85,6 +85,60 @@
         "Title with Year",
         "ranking"
       ]
+    },
+    {
+      "title": "批評家トップ10（年代別）",
+      "layout": "grid",
+      "sortBy": [
+        [
+          "rank",
+          "asc"
+        ]
+      ],
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/press/ja/sight-and-sound-critics.list.json"
+        }
+      ],
+      "bindings": [
+        "Title with Year",
+        "ranking"
+      ],
+      "grouping": {
+        "field": "listYear",
+        "buckets": "2012,2002,,1952",
+        "label": "{start}年代"
+      }
+    },
+    {
+      "title": "監督トップ10（年代別）",
+      "layout": "grid",
+      "sortBy": [
+        [
+          "rank",
+          "asc"
+        ]
+      ],
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/press/ja/sight-and-sound-directors.list.json"
+        }
+      ],
+      "bindings": [
+        "Title with Year",
+        "ranking"
+      ],
+      "grouping": {
+        "field": "listYear",
+        "buckets": "2012,2002,1992",
+        "label": "{start}年代"
+      }
     }
   ]
 }
