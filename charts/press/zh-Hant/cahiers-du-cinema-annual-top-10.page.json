@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "kind": "page",
+  "author": "Mydea",
+  "updatedAt": "2026-11-26T00:00:00Z",
+  "title": "電影手冊 — 歷年十佳",
+  "description": "基於《電影手冊》1951至2025年歷年十佳榜單。第一組為2025年榜單，第二組按年代分組，由新到舊排列。",
+  "tags": [
+    "press",
+    "movie",
+    "cahiers"
+  ],
+  "icon": "film",
+  "collections": [
+    {
+      "title": "最新榜單（2025）",
+      "layout": "carousel",
+      "limit": 10,
+      "filters": [
+        {
+          "id": "cahiers-latest-2025",
+          "targetType": "movie",
+          "field": "listYear",
+          "fieldType": "number",
+          "operator": "equals",
+          "value": "2025",
+          "isNegated": false
+        }
+      ],
+      "sortBy": [
+        [
+          "rank",
+          "asc"
+        ]
+      ],
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/press/zh-Hant/cahiers-du-cinema-annual-top-10.list.json"
+        }
+      ],
+      "bindings": [
+        "Title with Year",
+        "ranking"
+      ]
+    },
+    {
+      "title": "按年代",
+      "layout": "grid",
+      "sortBy": [
+        [
+          "listYear",
+          "desc"
+        ],
+        [
+          "rank",
+          "asc"
+        ]
+      ],
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/press/zh-Hant/cahiers-du-cinema-annual-top-10.list.json"
+        }
+      ],
+      "bindings": [
+        "Title with Year",
+        "ranking"
+      ],
+      "grouping": {
+        "field": "listYear",
+        "buckets": "2020,2010,2000,1990,1980,1970,1960,1950",
+        "label": "{start}s"
+      }
+    }
+  ]
+}

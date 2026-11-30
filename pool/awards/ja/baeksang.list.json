@@ -18,7 +18,9 @@
       "winner": "しあわせな選択",
       "releaseDate": "2025",
       "externalIds": {
-        "imdb": "tt1527793"
+        "imdb": "tt1527793",
+        "tmdb": "639988",
+        "letterboxd": "no-other-choice-2025"
       },
       "award": "映画部門 作品賞",
       "awardOrder": 2
@@ -32,7 +34,9 @@
       "winner": "ユ・ヘジン",
       "releaseDate": "2026",
       "externalIds": {
-        "imdb": "tt38626703"
+        "imdb": "tt38626703",
+        "tmdb": "1321179",
+        "letterboxd": "the-kings-warden"
       },
       "award": "映画部門 大賞",
       "awardOrder": 1
@@ -46,7 +50,9 @@
       "winner": "ムン・ガヨン",
       "releaseDate": "2025",
       "externalIds": {
-        "imdb": "tt37764737"
+        "imdb": "tt37764737",
+        "tmdb": "1264805",
+        "letterboxd": "once-we-were-us"
       },
       "award": "映画部門 女性最優秀演技賞",
       "awardOrder": 5
@@ -60,7 +66,9 @@
       "winner": "パク・ジョンミン",
       "releaseDate": "2025",
       "externalIds": {
-        "imdb": "tt33514451"
+        "imdb": "tt33514451",
+        "tmdb": "1316719",
+        "letterboxd": "the-ugly-1"
       },
       "award": "映画部門 男性最優秀演技賞",
       "awardOrder": 4
@@ -74,7 +82,9 @@
       "winner": "ユン・ガウン",
       "releaseDate": "2025",
       "externalIds": {
-        "imdb": "tt37661885"
+        "imdb": "tt37661885",
+        "tmdb": "1317512",
+        "letterboxd": "the-world-of-love"
       },
       "award": "映画部門 監督賞",
       "awardOrder": 3
@@ -88,7 +98,9 @@
       "winner": "ハルビン",
       "releaseDate": "2024",
       "externalIds": {
-        "imdb": "tt23630030"
+        "imdb": "tt23630030",
+        "tmdb": "610251",
+        "letterboxd": "harbin"
       },
       "award": "映画部門 作品賞",
       "awardOrder": 2
@@ -102,7 +114,9 @@
       "winner": "ホン・ギョンピョ",
       "releaseDate": "2024",
       "externalIds": {
-        "imdb": "tt23630030"
+        "imdb": "tt23630030",
+        "tmdb": "610251",
+        "letterboxd": "harbin"
       },
       "award": "映画部門 大賞",
       "awardOrder": 1
@@ -116,7 +130,9 @@
       "winner": "チョン・ドヨン",
       "releaseDate": "2024",
       "externalIds": {
-        "imdb": "tt28284984"
+        "imdb": "tt28284984",
+        "tmdb": "1089223",
+        "letterboxd": "revolver-2024"
       },
       "award": "映画部門 女性最優秀演技賞",
       "awardOrder": 5
@@ -130,7 +146,9 @@
       "winner": "チョ・ジョンソク",
       "releaseDate": "2024",
       "externalIds": {
-        "imdb": "tt32175399"
+        "imdb": "tt32175399",
+        "tmdb": "965094",
+        "letterboxd": "pilot-2024"
       },
       "award": "映画部門 男性最優秀演技賞",
       "awardOrder": 4
@@ -144,7 +162,9 @@
       "winner": "オ・スンウク",
       "releaseDate": "2024",
       "externalIds": {
-        "imdb": "tt28284984"
+        "imdb": "tt28284984",
+        "tmdb": "1089223",
+        "letterboxd": "revolver-2024"
       },
       "award": "映画部門 監督賞",
       "awardOrder": 3
@@ -158,7 +178,9 @@
       "winner": "ソウルの春",
       "releaseDate": "2023",
       "externalIds": {
-        "imdb": "tt22507524"
+        "imdb": "tt22507524",
+        "tmdb": "919207",
+        "letterboxd": "1212-the-day"
       },
       "award": "映画部門 作品賞",
       "awardOrder": 2
@@ -172,7 +194,9 @@
       "winner": "キム・ソンス",
       "releaseDate": "2023",
       "externalIds": {
-        "imdb": "tt22507524"
+        "imdb": "tt22507524",
+        "tmdb": "919207",
+        "letterboxd": "1212-the-day"
       },
       "award": "映画部門 大賞",
       "awardOrder": 1
@@ -180,13 +204,15 @@
     {
       "id": "baeksang-2024-film-actress-exhuma",
       "mediaType": "movie",
-      "title": "破墓／パミョ",
+      "title": "パミョ",
       "originalTitle": "파묘",
       "awardYear": 2024,
       "winner": "キム・ゴウン",
       "releaseDate": "2024",
       "externalIds": {
-        "imdb": "tt27802490"
+        "imdb": "tt27802490",
+        "tmdb": "838209",
+        "letterboxd": "exhuma"
       },
       "award": "映画部門 女性最優秀演技賞",
       "awardOrder": 5
@@ -200,7 +226,9 @@
       "winner": "ファン・ジョンミン",
       "releaseDate": "2023",
       "externalIds": {
-        "imdb": "tt22507524"
+        "imdb": "tt22507524",
+        "tmdb": "919207",
+        "letterboxd": "1212-the-day"
       },
       "award": "映画部門 男性最優秀演技賞",
       "awardOrder": 4
@@ -208,13 +236,15 @@
     {
       "id": "baeksang-2024-film-director-exhuma",
       "mediaType": "movie",
-      "title": "破墓／パミョ",
+      "title": "パミョ",
       "originalTitle": "파묘",
       "awardYear": 2024,
       "winner": "チャン・ジェヒョン",
       "releaseDate": "2024",
       "externalIds": {
-        "imdb": "tt27802490"
+        "imdb": "tt27802490",
+        "tmdb": "838209",
+        "letterboxd": "exhuma"
       },
       "award": "映画部門 監督賞",
       "awardOrder": 3
@@ -228,7 +258,9 @@
       "winner": "梟－フクロウ－",
       "releaseDate": "2022",
       "externalIds": {
-        "imdb": "tt23871504"
+        "imdb": "tt23871504",
+        "tmdb": "806128",
+        "letterboxd": "the-night-owl-2022"
       },
       "award": "映画部門 作品賞",
       "awardOrder": 2
@@ -242,7 +274,9 @@
       "winner": "別れる決心",
       "releaseDate": "2022",
       "externalIds": {
-        "imdb": "tt12477480"
+        "imdb": "tt12477480",
+        "tmdb": "705996",
+        "letterboxd": "decision-to-leave"
       },
       "award": "映画部門 大賞",
       "awardOrder": 1
@@ -256,7 +290,9 @@
       "winner": "タン・ウェイ",
       "releaseDate": "2022",
       "externalIds": {
-        "imdb": "tt12477480"
+        "imdb": "tt12477480",
+        "tmdb": "705996",
+        "letterboxd": "decision-to-leave"
       },
       "award": "映画部門 女性最優秀演技賞",
       "awardOrder": 5
@@ -270,7 +306,9 @@
       "winner": "リュ・ジュンヨル",
       "releaseDate": "2022",
       "externalIds": {
-        "imdb": "tt23871504"
+        "imdb": "tt23871504",
+        "tmdb": "806128",
+        "letterboxd": "the-night-owl-2022"
       },
       "award": "映画部門 男性最優秀演技賞",
       "awardOrder": 4
@@ -284,7 +322,9 @@
       "winner": "パク・チャヌク",
       "releaseDate": "2022",
       "externalIds": {
-        "imdb": "tt12477480"
+        "imdb": "tt12477480",
+        "tmdb": "705996",
+        "letterboxd": "decision-to-leave"
       },
       "award": "映画部門 監督賞",
       "awardOrder": 3
@@ -298,7 +338,9 @@
       "winner": "モガディシュ 脱出までの14日間",
       "releaseDate": "2021",
       "externalIds": {
-        "imdb": "tt14810692"
+        "imdb": "tt14810692",
+        "tmdb": "607844",
+        "letterboxd": "escape-from-mogadishu"
       },
       "award": "映画部門 作品賞",
       "awardOrder": 2
@@ -312,7 +354,9 @@
       "winner": "リュ・スンワン",
       "releaseDate": "2021",
       "externalIds": {
-        "imdb": "tt14810692"
+        "imdb": "tt14810692",
+        "tmdb": "607844",
+        "letterboxd": "escape-from-mogadishu"
       },
       "award": "映画部門 大賞",
       "awardOrder": 1
@@ -326,7 +370,9 @@
       "winner": "イ・ヘヨン",
       "releaseDate": "2021",
       "externalIds": {
-        "imdb": "tt14776918"
+        "imdb": "tt14776918",
+        "tmdb": "820517",
+        "letterboxd": "in-front-of-your-face"
       },
       "award": "映画部門 女性最優秀演技賞",
       "awardOrder": 5
@@ -340,7 +386,9 @@
       "winner": "ソル・ギョング",
       "releaseDate": "2022",
       "externalIds": {
-        "imdb": "tt17491616"
+        "imdb": "tt17491616",
+        "tmdb": "573787",
+        "letterboxd": "kingmaker"
       },
       "award": "映画部門 男性最優秀演技賞",
       "awardOrder": 4
@@ -354,7 +402,9 @@
       "winner": "ピョン・ソンヒョン",
       "releaseDate": "2022",
       "externalIds": {
-        "imdb": "tt17491616"
+        "imdb": "tt17491616",
+        "tmdb": "573787",
+        "letterboxd": "kingmaker"
       },
       "award": "映画部門 監督賞",
       "awardOrder": 3
@@ -368,7 +418,9 @@
       "winner": "サムジンカンパニー1995",
       "releaseDate": "2020",
       "externalIds": {
-        "imdb": "tt13210996"
+        "imdb": "tt13210996",
+        "tmdb": "630211",
+        "letterboxd": "samjin-company-english-class"
       },
       "award": "映画部門 作品賞",
       "awardOrder": 2
@@ -376,13 +428,15 @@
     {
       "id": "baeksang-2021-film-grand-book-fish",
       "mediaType": "movie",
-      "title": "자산어보",
+      "title": "茲山魚譜 チャサンオボ",
       "originalTitle": "자산어보",
       "awardYear": 2021,
       "winner": "イ・ジュニク",
       "releaseDate": "2021",
       "externalIds": {
-        "imdb": "tt14371900"
+        "imdb": "tt14371900",
+        "tmdb": "581390",
+        "letterboxd": "the-book-of-fish"
       },
       "award": "映画部門 大賞",
       "awardOrder": 1
@@ -396,7 +450,9 @@
       "winner": "チョン・ジョンソ",
       "releaseDate": "2020",
       "externalIds": {
-        "imdb": "tt10530176"
+        "imdb": "tt10530176",
+        "tmdb": "575604",
+        "letterboxd": "the-call-2020-3"
       },
       "award": "映画部門 女性最優秀演技賞",
       "awardOrder": 5
@@ -410,7 +466,9 @@
       "winner": "ユ・アイン",
       "releaseDate": "2020",
       "externalIds": {
-        "imdb": "tt10431572"
+        "imdb": "tt10431572",
+        "tmdb": "606740",
+        "letterboxd": "voice-of-silence"
       },
       "award": "映画部門 男性最優秀演技賞",
       "awardOrder": 4
@@ -424,7 +482,9 @@
       "winner": "ホン・ウィジョン",
       "releaseDate": "2020",
       "externalIds": {
-        "imdb": "tt10431572"
+        "imdb": "tt10431572",
+        "tmdb": "606740",
+        "letterboxd": "voice-of-silence"
       },
       "award": "映画部門 監督賞",
       "awardOrder": 3
@@ -438,7 +498,9 @@
       "winner": "パラサイト 半地下の家族",
       "releaseDate": "2019",
       "externalIds": {
-        "imdb": "tt6751668"
+        "imdb": "tt6751668",
+        "tmdb": "496243",
+        "letterboxd": "parasite-2019"
       },
       "award": "映画部門 作品賞",
       "awardOrder": 2
@@ -452,7 +514,9 @@
       "winner": "ポン・ジュノ",
       "releaseDate": "2019",
       "externalIds": {
-        "imdb": "tt6751668"
+        "imdb": "tt6751668",
+        "tmdb": "496243",
+        "letterboxd": "parasite-2019"
       },
       "award": "映画部門 大賞",
       "awardOrder": 1
@@ -466,7 +530,9 @@
       "winner": "チョン・ドヨン",
       "releaseDate": "2019",
       "externalIds": {
-        "imdb": "tt10248334"
+        "imdb": "tt10248334",
+        "tmdb": "574297",
+        "letterboxd": "birthday-2019"
       },
       "award": "映画部門 女性最優秀演技賞",
       "awardOrder": 5
@@ -480,7 +546,9 @@
       "winner": "イ・ビョンホン",
       "releaseDate": "2020",
       "externalIds": {
-        "imdb": "tt11358398"
+        "imdb": "tt11358398",
+        "tmdb": "566397",
+        "letterboxd": "the-man-standing-next"
       },
       "award": "映画部門 男性最優秀演技賞",
       "awardOrder": 4
@@ -494,7 +562,9 @@
       "winner": "キム・ボラ",
       "releaseDate": "2018",
       "externalIds": {
-        "imdb": "tt8951086"
+        "imdb": "tt8951086",
+        "tmdb": "547404",
+        "letterboxd": "house-of-hummingbird"
       },
       "award": "映画部門 監督賞",
       "awardOrder": 3
@@ -502,13 +572,15 @@
     {
       "id": "baeksang-2019-film-best-spy-north",
       "mediaType": "movie",
-      "title": "工作 黒金星（ブラック・ヴィーナス）と呼ばれた男",
+      "title": "工作 黒金星と呼ばれた男",
       "originalTitle": "공작",
       "awardYear": 2019,
       "winner": "工作 黒金星と呼ばれた男",
       "releaseDate": "2018",
       "externalIds": {
-        "imdb": "tt8290698"
+        "imdb": "tt8290698",
+        "tmdb": "517991",
+        "letterboxd": "the-spy-gone-north"
       },
       "award": "映画部門 作品賞",
       "awardOrder": 2
@@ -522,7 +594,9 @@
       "winner": "チョン・ウソン",
       "releaseDate": "2019",
       "externalIds": {
-        "imdb": "tt8562562"
+        "imdb": "tt8562562",
+        "tmdb": "570508",
+        "letterboxd": "innocent-witness"
       },
       "award": "映画部門 大賞",
       "awardOrder": 1
@@ -536,7 +610,9 @@
       "winner": "ハン・ジミン",
       "releaseDate": "2018",
       "externalIds": {
-        "imdb": "tt6479534"
+        "imdb": "tt6479534",
+        "tmdb": "544814",
+        "letterboxd": "miss-baek"
       },
       "award": "映画部門 女性最優秀演技賞",
       "awardOrder": 5
@@ -544,13 +620,15 @@
     {
       "id": "baeksang-2019-film-actor-spy-north",
       "mediaType": "movie",
-      "title": "工作 黒金星（ブラック・ヴィーナス）と呼ばれた男",
+      "title": "工作 黒金星と呼ばれた男",
       "originalTitle": "공작",
       "awardYear": 2019,
       "winner": "イ・ソンミン",
       "releaseDate": "2018",
       "externalIds": {
-        "imdb": "tt8290698"
+        "imdb": "tt8290698",
+        "tmdb": "517991",
+        "letterboxd": "the-spy-gone-north"
       },
       "award": "映画部門 男性最優秀演技賞",
       "awardOrder": 4
@@ -564,7 +642,9 @@
       "winner": "カン・ヒョンチョル",
       "releaseDate": "2018",
       "externalIds": {
-        "imdb": "tt7046974"
+        "imdb": "tt7046974",
+        "tmdb": "554779",
+        "letterboxd": "swing-kids-2018"
       },
       "award": "映画部門 監督賞",
       "awardOrder": 3
@@ -578,7 +658,9 @@
       "winner": "天命の城",
       "releaseDate": "2017",
       "externalIds": {
-        "imdb": "tt7160176"
+        "imdb": "tt7160176",
+        "tmdb": "437081",
+        "letterboxd": "the-fortress-2017"
       },
       "award": "映画部門 作品賞",
       "awardOrder": 2
@@ -592,7 +674,9 @@
       "winner": "1987、ある闘いの真実",
       "releaseDate": "2017",
       "externalIds": {
-        "imdb": "tt6493286"
+        "imdb": "tt6493286",
+        "tmdb": "437103",
+        "letterboxd": "1987-when-the-day-comes"
       },
       "award": "映画部門 大賞",
       "awardOrder": 1
@@ -606,7 +690,9 @@
       "winner": "ナ・ムニ",
       "releaseDate": "2017",
       "externalIds": {
-        "imdb": "tt7342204"
+        "imdb": "tt7342204",
+        "tmdb": "470524",
+        "letterboxd": "i-can-speak"
       },
       "award": "映画部門 女性最優秀演技賞",
       "awardOrder": 5
@@ -620,7 +706,9 @@
       "winner": "キム・ユンソク",
       "releaseDate": "2017",
       "externalIds": {
-        "imdb": "tt6493286"
+        "imdb": "tt6493286",
+        "tmdb": "437103",
+        "letterboxd": "1987-when-the-day-comes"
       },
       "award": "映画部門 男性最優秀演技賞",
       "awardOrder": 4
@@ -628,13 +716,15 @@
     {
       "id": "baeksang-2018-film-director-along-gods",
       "mediaType": "movie",
-      "title": "神と共に 第一章：罪と罰",
+      "title": "神と共に 第一章:罪と罰",
       "originalTitle": "신과함께-죄와 벌",
       "awardYear": 2018,
       "winner": "キム・ヨンファ",
       "releaseDate": "2017",
       "externalIds": {
-        "imdb": "tt7160070"
+        "imdb": "tt7160070",
+        "tmdb": "397567",
+        "letterboxd": "along-with-the-gods-the-two-worlds"
       },
       "award": "映画部門 監督賞",
       "awardOrder": 3
@@ -642,13 +732,15 @@
     {
       "id": "baeksang-2017-film-best-wailing",
       "mediaType": "movie",
-      "title": "哭声／コクソン",
+      "title": "コクソン",
       "originalTitle": "곡성",
       "awardYear": 2017,
       "winner": "哭声／コクソン",
       "releaseDate": "2016",
       "externalIds": {
-        "imdb": "tt5215952"
+        "imdb": "tt5215952",
+        "tmdb": "293670",
+        "letterboxd": "the-wailing"
       },
       "award": "映画部門 作品賞",
       "awardOrder": 2
@@ -662,7 +754,9 @@
       "winner": "パク・チャヌク",
       "releaseDate": "2016",
       "externalIds": {
-        "imdb": "tt4016934"
+        "imdb": "tt4016934",
+        "tmdb": "290098",
+        "letterboxd": "the-handmaiden"
       },
       "award": "映画部門 大賞",
       "awardOrder": 1
@@ -676,7 +770,9 @@
       "winner": "ソン・イェジン",
       "releaseDate": "2016",
       "externalIds": {
-        "imdb": "tt5947416"
+        "imdb": "tt5947416",
+        "tmdb": "408360",
+        "letterboxd": "the-last-princess-2016"
       },
       "award": "映画部門 女性最優秀演技賞",
       "awardOrder": 5
@@ -690,7 +786,9 @@
       "winner": "ソン・ガンホ",
       "releaseDate": "2016",
       "externalIds": {
-        "imdb": "tt4914580"
+        "imdb": "tt4914580",
+        "tmdb": "363579",
+        "letterboxd": "the-age-of-shadows"
       },
       "award": "映画部門 男性最優秀演技賞",
       "awardOrder": 4
@@ -704,7 +802,9 @@
       "winner": "キム・ジウン",
       "releaseDate": "2016",
       "externalIds": {
-        "imdb": "tt4914580"
+        "imdb": "tt4914580",
+        "tmdb": "363579",
+        "letterboxd": "the-age-of-shadows"
       },
       "award": "映画部門 監督賞",
       "awardOrder": 3
@@ -718,7 +818,8 @@
       "winner": "ウンジュンとサンヨン",
       "releaseDate": "2025",
       "externalIds": {
-        "imdb": "tt31014107"
+        "imdb": "tt31014107",
+        "tmdb": "224414"
       },
       "award": "テレビ部門 作品賞",
       "awardOrder": 2
@@ -732,7 +833,8 @@
       "winner": "リュ・スンリョン",
       "releaseDate": "2025",
       "externalIds": {
-        "imdb": "tt38570528"
+        "imdb": "tt38570528",
+        "tmdb": "275592"
       },
       "award": "テレビ部門 大賞",
       "awardOrder": 1
@@ -746,7 +848,8 @@
       "winner": "パク・ボヨン",
       "releaseDate": "2025",
       "externalIds": {
-        "imdb": "tt36724865"
+        "imdb": "tt36724865",
+        "tmdb": "261980"
       },
       "award": "テレビ部門 女性最優秀演技賞",
       "awardOrder": 5
@@ -760,7 +863,8 @@
       "winner": "パク・シヌ",
       "releaseDate": "2025",
       "externalIds": {
-        "imdb": "tt36724865"
+        "imdb": "tt36724865",
+        "tmdb": "261980"
       },
       "award": "テレビ部門 演出賞",
       "awardOrder": 3
@@ -774,7 +878,8 @@
       "winner": "ヒョンビン",
       "releaseDate": "2025",
       "externalIds": {
-        "imdb": "tt33298903"
+        "imdb": "tt33298903",
+        "tmdb": "246473"
       },
       "award": "テレビ部門 男性最優秀演技賞",
       "awardOrder": 4
@@ -788,7 +893,8 @@
       "winner": "おつかれさま",
       "releaseDate": "2025",
       "externalIds": {
-        "imdb": "tt26471411"
+        "imdb": "tt26471411",
+        "tmdb": "219246"
       },
       "award": "テレビ部門 作品賞",
       "awardOrder": 2
@@ -796,13 +902,14 @@
     {
       "id": "baeksang-2025-tv-grand-culinary",
       "mediaType": "tv",
-      "title": "白と黒のスプーン ～料理階級戦争～",
+      "title": "白と黒のスプーン〜料理階級戦争〜",
       "originalTitle": "흑백요리사: 요리 계급 전쟁",
       "awardYear": 2025,
       "winner": "白と黒のスプーン ～料理階級戦争～",
       "releaseDate": "2024",
       "externalIds": {
-        "imdb": "tt33040785"
+        "imdb": "tt33040785",
+        "tmdb": "245684"
       },
       "award": "テレビ部門 大賞",
       "awardOrder": 1
@@ -810,13 +917,14 @@
     {
       "id": "baeksang-2025-tv-actress-jeongnyeon",
       "mediaType": "tv",
-      "title": "ジョンニョン：スター誕生",
+      "title": "ジョンニョン: スター誕生",
       "originalTitle": "정년이",
       "awardYear": 2025,
       "winner": "キム・テリ",
       "releaseDate": "2024",
       "externalIds": {
-        "imdb": "tt28197611"
+        "imdb": "tt28197611",
+        "tmdb": "214528"
       },
       "award": "テレビ部門 女性最優秀演技賞",
       "awardOrder": 5
@@ -830,7 +938,8 @@
       "winner": "ソン・ヨナ",
       "releaseDate": "2024",
       "externalIds": {
-        "tmdb": "240942"
+        "tmdb": "240942",
+        "imdb": "tt30324574"
       },
       "award": "テレビ部門 演出賞",
       "awardOrder": 3
@@ -844,7 +953,8 @@
       "winner": "チュ・ジフン",
       "releaseDate": "2025",
       "externalIds": {
-        "imdb": "tt28106730"
+        "imdb": "tt28106730",
+        "tmdb": "217553"
       },
       "award": "テレビ部門 男性最優秀演技賞",
       "awardOrder": 4
@@ -852,13 +962,14 @@
     {
       "id": "baeksang-2024-tv-best-my-dearest",
       "mediaType": "tv",
-      "title": "恋人～あの日聞いた花の咲く音～",
+      "title": "恋人〜あの日聞いた花の咲く音〜",
       "originalTitle": "연인",
       "awardYear": 2024,
       "winner": "恋人～あの日聞いた花の咲く音～",
       "releaseDate": "2023",
       "externalIds": {
-        "imdb": "tt26228190"
+        "imdb": "tt26228190",
+        "tmdb": "206693"
       },
       "award": "テレビ部門 作品賞",
       "awardOrder": 2
@@ -866,13 +977,14 @@
     {
       "id": "baeksang-2024-tv-grand-moving",
       "mediaType": "tv",
-      "title": "ムービング",
+      "title": "ムービング (テレビドラマ)",
       "originalTitle": "무빙",
       "awardYear": 2024,
       "winner": "ムービング",
       "releaseDate": "2023",
       "externalIds": {
-        "imdb": "tt24640580"
+        "imdb": "tt24640580",
+        "tmdb": "126485"
       },
       "award": "テレビ部門 大賞",
       "awardOrder": 1
@@ -886,7 +998,8 @@
       "winner": "イ・ハニ",
       "releaseDate": "2024",
       "externalIds": {
-        "imdb": "tt30012439"
+        "imdb": "tt30012439",
+        "tmdb": "220836"
       },
       "award": "テレビ部門 女性最優秀演技賞",
       "awardOrder": 5
@@ -900,7 +1013,8 @@
       "winner": "ハン・ドンウク",
       "releaseDate": "2023",
       "externalIds": {
-        "imdb": "tt20600022"
+        "imdb": "tt20600022",
+        "tmdb": "210704"
       },
       "award": "テレビ部門 演出賞",
       "awardOrder": 3
@@ -908,13 +1022,14 @@
     {
       "id": "baeksang-2024-tv-actor-my-dearest",
       "mediaType": "tv",
-      "title": "恋人～あの日聞いた花の咲く音～",
+      "title": "恋人〜あの日聞いた花の咲く音〜",
       "originalTitle": "연인",
       "awardYear": 2024,
       "winner": "ナムグン・ミン",
       "releaseDate": "2023",
       "externalIds": {
-        "imdb": "tt26228190"
+        "imdb": "tt26228190",
+        "tmdb": "206693"
       },
       "award": "テレビ部門 男性最優秀演技賞",
       "awardOrder": 4
@@ -922,13 +1037,14 @@
     {
       "id": "baeksang-2023-tv-best-glory",
       "mediaType": "tv",
-      "title": "ザ・グローリー ～輝かしき復讐～",
+      "title": "ザ・グローリー 〜輝かしき復讐〜",
       "originalTitle": "더 글로리",
       "awardYear": 2023,
       "winner": "ザ・グローリー ～輝かしき復讐～",
       "releaseDate": "2022",
       "externalIds": {
-        "imdb": "tt21344706"
+        "imdb": "tt21344706",
+        "tmdb": "136283"
       },
       "award": "テレビ部門 作品賞",
       "awardOrder": 2
@@ -942,7 +1058,8 @@
       "winner": "パク・ウンビン",
       "releaseDate": "2022",
       "externalIds": {
-        "imdb": "tt20869502"
+        "imdb": "tt20869502",
+        "tmdb": "197067"
       },
       "award": "テレビ部門 大賞",
       "awardOrder": 1
@@ -950,13 +1067,14 @@
     {
       "id": "baeksang-2023-tv-actress-glory",
       "mediaType": "tv",
-      "title": "ザ・グローリー ～輝かしき復讐～",
+      "title": "ザ・グローリー 〜輝かしき復讐〜",
       "originalTitle": "더 글로리",
       "awardYear": 2023,
       "winner": "ソン・ヘギョ",
       "releaseDate": "2022",
       "externalIds": {
-        "imdb": "tt21344706"
+        "imdb": "tt21344706",
+        "tmdb": "136283"
       },
       "award": "テレビ部門 女性最優秀演技賞",
       "awardOrder": 5
@@ -970,7 +1088,8 @@
       "winner": "ユ・インシク",
       "releaseDate": "2022",
       "externalIds": {
-        "imdb": "tt20869502"
+        "imdb": "tt20869502",
+        "tmdb": "197067"
       },
       "award": "テレビ部門 演出賞",
       "awardOrder": 3
@@ -978,13 +1097,14 @@
     {
       "id": "baeksang-2023-tv-actor-reborn-rich",
       "mediaType": "tv",
-      "title": "財閥家の末息子～Reborn Rich～",
+      "title": "財閥家の末息子",
       "originalTitle": "재벌집 막내아들",
       "awardYear": 2023,
       "winner": "イ・ソンミン",
       "releaseDate": "2022",
       "externalIds": {
-        "imdb": "tt18352538"
+        "imdb": "tt18352538",
+        "tmdb": "153496"
       },
       "award": "テレビ部門 男性最優秀演技賞",
       "awardOrder": 4
@@ -992,13 +1112,14 @@
     {
       "id": "baeksang-2022-tv-best-dp",
       "mediaType": "tv",
-      "title": "D.P. －脱走兵追跡官－",
+      "title": "D.P. -脱走兵追跡官-",
       "originalTitle": "D.P.",
       "awardYear": 2022,
       "winner": "D.P. －脱走兵追跡官－",
       "releaseDate": "2021",
       "externalIds": {
-        "imdb": "tt13024974"
+        "imdb": "tt13024974",
+        "tmdb": "110534"
       },
       "award": "テレビ部門 作品賞",
       "awardOrder": 2
@@ -1012,7 +1133,8 @@
       "winner": "イカゲーム",
       "releaseDate": "2021",
       "externalIds": {
-        "imdb": "tt10919420"
+        "imdb": "tt10919420",
+        "tmdb": "93405"
       },
       "award": "テレビ部門 大賞",
       "awardOrder": 1
@@ -1026,7 +1148,8 @@
       "winner": "キム・テリ",
       "releaseDate": "2022",
       "externalIds": {
-        "imdb": "tt17513352"
+        "imdb": "tt17513352",
+        "tmdb": "129888"
       },
       "award": "テレビ部門 女性最優秀演技賞",
       "awardOrder": 5
@@ -1040,7 +1163,8 @@
       "winner": "ファン・ドンヒョク",
       "releaseDate": "2021",
       "externalIds": {
-        "imdb": "tt10919420"
+        "imdb": "tt10919420",
+        "tmdb": "93405"
       },
       "award": "テレビ部門 演出賞",
       "awardOrder": 3
@@ -1054,7 +1178,8 @@
       "winner": "イ・ジュノ",
       "releaseDate": "2021",
       "externalIds": {
-        "imdb": "tt14687200"
+        "imdb": "tt14687200",
+        "tmdb": "132925"
       },
       "award": "テレビ部門 男性最優秀演技賞",
       "awardOrder": 4
@@ -1062,13 +1187,14 @@
     {
       "id": "baeksang-2021-tv-best-beyond-evil",
       "mediaType": "tv",
-      "title": "怪物",
+      "title": "怪物 (テレビドラマ)",
       "originalTitle": "괴물",
       "awardYear": 2021,
       "winner": "怪物",
       "releaseDate": "2021",
       "externalIds": {
-        "imdb": "tt13634872"
+        "imdb": "tt13634872",
+        "tmdb": "116612"
       },
       "award": "テレビ部門 作品賞",
       "awardOrder": 2
@@ -1082,7 +1208,8 @@
       "winner": "ユ・ジェソク",
       "releaseDate": "2019",
       "externalIds": {
-        "imdb": "tt15334046"
+        "imdb": "tt15334046",
+        "tmdb": "91121"
       },
       "award": "テレビ部門 大賞",
       "awardOrder": 1
@@ -1090,13 +1217,14 @@
     {
       "id": "baeksang-2021-tv-actress-penthouse",
       "mediaType": "tv",
-      "title": "ペントハウス",
+      "title": "ペントハウス (テレビドラマ)",
       "originalTitle": "펜트하우스",
       "awardYear": 2021,
       "winner": "キム・ソヨン",
       "releaseDate": "2020",
       "externalIds": {
-        "imdb": "tt13067118"
+        "imdb": "tt13067118",
+        "tmdb": "99489"
       },
       "award": "テレビ部門 女性最優秀演技賞",
       "awardOrder": 5
@@ -1104,13 +1232,14 @@
     {
       "id": "baeksang-2021-tv-director-flower-evil",
       "mediaType": "tv",
-      "title": "悪の花",
+      "title": "悪の花 (2020年のテレビドラマ)",
       "originalTitle": "악의 꽃",
       "awardYear": 2021,
       "winner": "キム・チョルギュ",
       "releaseDate": "2020",
       "externalIds": {
-        "imdb": "tt11691684"
+        "imdb": "tt11691684",
+        "tmdb": "99494"
       },
       "award": "テレビ部門 演出賞",
       "awardOrder": 3
@@ -1118,13 +1247,14 @@
     {
       "id": "baeksang-2021-tv-actor-beyond-evil",
       "mediaType": "tv",
-      "title": "怪物",
+      "title": "怪物 (テレビドラマ)",
       "originalTitle": "괴물",
       "awardYear": 2021,
       "winner": "シン・ハギュン",
       "releaseDate": "2021",
       "externalIds": {
-        "imdb": "tt13634872"
+        "imdb": "tt13634872",
+        "tmdb": "116612"
       },
       "award": "テレビ部門 男性最優秀演技賞",
       "awardOrder": 4
@@ -1132,13 +1262,14 @@
     {
       "id": "baeksang-2020-tv-best-stove",
       "mediaType": "tv",
-      "title": "ストーブリーグ",
+      "title": "ストーブリーグ (テレビドラマ)",
       "originalTitle": "스토브리그",
       "awardYear": 2020,
       "winner": "ストーブリーグ",
       "releaseDate": "2019",
       "externalIds": {
-        "imdb": "tt11378124"
+        "imdb": "tt11378124",
+        "tmdb": "95484"
       },
       "award": "テレビ部門 作品賞",
       "awardOrder": 2
@@ -1152,7 +1283,8 @@
       "winner": "椿の花咲く頃",
       "releaseDate": "2019",
       "externalIds": {
-        "imdb": "tt10826064"
+        "imdb": "tt10826064",
+        "tmdb": "93097"
       },
       "award": "テレビ部門 大賞",
       "awardOrder": 1
@@ -1166,7 +1298,8 @@
       "winner": "キム・ヒエ",
       "releaseDate": "2020",
       "externalIds": {
-        "imdb": "tt12042964"
+        "imdb": "tt12042964",
+        "tmdb": "96164"
       },
       "award": "テレビ部門 女性最優秀演技賞",
       "awardOrder": 5
@@ -1180,7 +1313,8 @@
       "winner": "モ・ワニル",
       "releaseDate": "2020",
       "externalIds": {
-        "imdb": "tt12042964"
+        "imdb": "tt12042964",
+        "tmdb": "96164"
       },
       "award": "テレビ部門 演出賞",
       "awardOrder": 3
@@ -1194,7 +1328,8 @@
       "winner": "カン・ハヌル",
       "releaseDate": "2019",
       "externalIds": {
-        "imdb": "tt10826064"
+        "imdb": "tt10826064",
+        "tmdb": "93097"
       },
       "award": "テレビ部門 男性最優秀演技賞",
       "awardOrder": 4
@@ -1202,13 +1337,14 @@
     {
       "id": "baeksang-2019-tv-best-my-mister",
       "mediaType": "tv",
-      "title": "マイ・ディア・ミスター ～私のおじさん～",
+      "title": "マイ・ディア・ミスター〜私のおじさん〜",
       "originalTitle": "나의 아저씨",
       "awardYear": 2019,
       "winner": "マイ・ディア・ミスター ～私のおじさん～",
       "releaseDate": "2018",
       "externalIds": {
-        "imdb": "tt7923710"
+        "imdb": "tt7923710",
+        "tmdb": "76662"
       },
       "award": "テレビ部門 作品賞",
       "awardOrder": 2
@@ -1222,7 +1358,8 @@
       "winner": "キム・ヘジャ",
       "releaseDate": "2019",
       "externalIds": {
-        "imdb": "tt9466968"
+        "imdb": "tt9466968",
+        "tmdb": "86546"
       },
       "award": "テレビ部門 大賞",
       "awardOrder": 1
@@ -1230,13 +1367,14 @@
     {
       "id": "baeksang-2019-tv-actress-sky-castle",
       "mediaType": "tv",
-      "title": "SKYキャッスル ～上流階級の妻たち～",
+      "title": "SKYキャッスル〜上流階級の妻たち〜",
       "originalTitle": "SKY 캐슬",
       "awardYear": 2019,
       "winner": "ヨム・ジョンア",
       "releaseDate": "2018",
       "externalIds": {
-        "imdb": "tt9151274"
+        "imdb": "tt9151274",
+        "tmdb": "84327"
       },
       "award": "テレビ部門 女性最優秀演技賞",
       "awardOrder": 5
@@ -1244,13 +1382,14 @@
     {
       "id": "baeksang-2019-tv-director-sky-castle",
       "mediaType": "tv",
-      "title": "SKYキャッスル ～上流階級の妻たち～",
+      "title": "SKYキャッスル〜上流階級の妻たち〜",
       "originalTitle": "SKY 캐슬",
       "awardYear": 2019,
       "winner": "チョ・ヒョンタク",
       "releaseDate": "2018",
       "externalIds": {
-        "imdb": "tt9151274"
+        "imdb": "tt9151274",
+        "tmdb": "84327"
       },
       "award": "テレビ部門 演出賞",
       "awardOrder": 3
@@ -1264,7 +1403,8 @@
       "winner": "イ・ビョンホン",
       "releaseDate": "2018",
       "externalIds": {
-        "imdb": "tt7094780"
+        "imdb": "tt7094780",
+        "tmdb": "75820"
       },
       "award": "テレビ部門 男性最優秀演技賞",
       "awardOrder": 4
@@ -1278,7 +1418,8 @@
       "winner": "マザー 無償の愛",
       "releaseDate": "2018",
       "externalIds": {
-        "imdb": "tt7795226"
+        "imdb": "tt7795226",
+        "tmdb": "76092"
       },
       "award": "テレビ部門 作品賞",
       "awardOrder": 2
@@ -1286,13 +1427,14 @@
     {
       "id": "baeksang-2018-tv-grand-stranger",
       "mediaType": "tv",
-      "title": "秘密の森",
+      "title": "秘密の森〜深い闇の向こうに〜",
       "originalTitle": "비밀의 숲",
       "awardYear": 2018,
       "winner": "秘密の森",
       "releaseDate": "2017",
       "externalIds": {
-        "imdb": "tt6461346"
+        "imdb": "tt6461346",
+        "tmdb": "70626"
       },
       "award": "テレビ部門 大賞",
       "awardOrder": 1
@@ -1306,7 +1448,8 @@
       "winner": "キム・ナムジュ",
       "releaseDate": "2018",
       "externalIds": {
-        "imdb": "tt7890244"
+        "imdb": "tt7890244",
+        "tmdb": "76715"
       },
       "award": "テレビ部門 女性最優秀演技賞",
       "awardOrder": 5
@@ -1320,7 +1463,8 @@
       "winner": "キム・ユンチョル",
       "releaseDate": "2017",
       "externalIds": {
-        "imdb": "tt6898288"
+        "imdb": "tt6898288",
+        "tmdb": "71497"
       },
       "award": "テレビ部門 演出賞",
       "awardOrder": 3
@@ -1328,13 +1472,14 @@
     {
       "id": "baeksang-2018-tv-actor-stranger",
       "mediaType": "tv",
-      "title": "秘密の森",
+      "title": "秘密の森〜深い闇の向こうに〜",
       "originalTitle": "비밀의 숲",
       "awardYear": 2018,
       "winner": "チョ・スンウ",
       "releaseDate": "2017",
       "externalIds": {
-        "imdb": "tt6461346"
+        "imdb": "tt6461346",
+        "tmdb": "70626"
       },
       "award": "テレビ部門 男性最優秀演技賞",
       "awardOrder": 4
@@ -1348,7 +1493,8 @@
       "winner": "ディア・マイ・フレンズ",
       "releaseDate": "2016",
       "externalIds": {
-        "imdb": "tt5689030"
+        "imdb": "tt5689030",
+        "tmdb": "66434"
       },
       "award": "テレビ部門 作品賞",
       "awardOrder": 2
@@ -1356,13 +1502,14 @@
     {
       "id": "baeksang-2017-tv-grand-goblin",
       "mediaType": "tv",
-      "title": "トッケビ ～君がくれた愛しい日々～",
+      "title": "トッケビ〜君がくれた愛しい日々〜",
       "originalTitle": "도깨비",
       "awardYear": 2017,
       "winner": "キム・ウンスク",
       "releaseDate": "2016",
       "externalIds": {
-        "imdb": "tt5994364"
+        "imdb": "tt5994364",
+        "tmdb": "67915"
       },
       "award": "テレビ部門 大賞",
       "awardOrder": 1
@@ -1370,13 +1517,14 @@
     {
       "id": "baeksang-2017-tv-actress-another-miss-oh",
       "mediaType": "tv",
-      "title": "また!?オ・ヘヨン ～僕が愛した未来～",
+      "title": "また!?オ・ヘヨン 〜僕が愛した未来〜",
       "originalTitle": "또 오해영",
       "awardYear": 2017,
       "winner": "ソ・ヒョンジン",
       "releaseDate": "2016",
       "externalIds": {
-        "imdb": "tt5679572"
+        "imdb": "tt5679572",
+        "tmdb": "66082"
       },
       "award": "テレビ部門 女性最優秀演技賞",
       "awardOrder": 5
@@ -1390,7 +1538,8 @@
       "winner": "ユ・インシク",
       "releaseDate": "2016",
       "externalIds": {
-        "imdb": "tt6157190"
+        "imdb": "tt6157190",
+        "tmdb": "68398"
       },
       "award": "テレビ部門 演出賞",
       "awardOrder": 3
@@ -1398,13 +1547,14 @@
     {
       "id": "baeksang-2017-tv-actor-goblin",
       "mediaType": "tv",
-      "title": "トッケビ ～君がくれた愛しい日々～",
+      "title": "トッケビ〜君がくれた愛しい日々〜",
       "originalTitle": "도깨비",
       "awardYear": 2017,
       "winner": "コン・ユ",
       "releaseDate": "2016",
       "externalIds": {
-        "imdb": "tt5994364"
+        "imdb": "tt5994364",
+        "tmdb": "67915"
       },
       "award": "テレビ部門 男性最優秀演技賞",
       "awardOrder": 4

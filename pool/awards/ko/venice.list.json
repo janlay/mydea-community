@@ -12,12 +12,13 @@
     {
       "id": "venice-golden-lion-2026-woman-unknown",
       "mediaType": "movie",
-      "title": "Woman Unknown",
+      "title": "마리가 뭐 어때서",
       "awardYear": 2026,
       "winner": "마이 엘-투키",
       "releaseDate": "2026",
       "externalIds": {
-        "imdb": "tt34888026"
+        "imdb": "tt34888026",
+        "tmdb": "1511780"
       },
       "award": "황금사자상",
       "originalTitle": "Kvinde ukendt"
@@ -30,7 +31,9 @@
       "winner": "이창동",
       "releaseDate": "2026",
       "externalIds": {
-        "imdb": "tt37803364"
+        "imdb": "tt37803364",
+        "tmdb": "1483525",
+        "letterboxd": "possible-love"
       },
       "award": "심사위원대상",
       "englishTitle": "Possible Love"
@@ -43,19 +46,21 @@
       "winner": "일리야 흐르자노프스키",
       "releaseDate": "2026",
       "externalIds": {
-        "imdb": "tt43702526"
+        "imdb": "tt43702526",
+        "tmdb": "1734147"
       },
       "award": "은사자상 감독상"
     },
     {
       "id": "venice-best-actress-2026-woman-unknown",
       "mediaType": "movie",
-      "title": "Woman Unknown",
+      "title": "마리가 뭐 어때서",
       "awardYear": 2026,
       "winner": "마틸드 아르셀",
       "releaseDate": "2026",
       "externalIds": {
-        "imdb": "tt34888026"
+        "imdb": "tt34888026",
+        "tmdb": "1511780"
       },
       "award": "볼피컵 여우주연상",
       "originalTitle": "Kvinde ukendt"
@@ -63,12 +68,14 @@
     {
       "id": "venice-best-actor-2026-wild-horse-nine",
       "mediaType": "movie",
-      "title": "Wild Horse Nine",
+      "title": "와일드 호스 나인",
       "awardYear": 2026,
       "winner": "존 말코비치",
       "releaseDate": "2026",
       "externalIds": {
-        "imdb": "tt15799564"
+        "imdb": "tt15799564",
+        "tmdb": "891621",
+        "letterboxd": "wild-horse-nine"
       },
       "award": "볼피컵 남우주연상"
     },
@@ -80,7 +87,8 @@
       "winner": "코랄리 아메데오 & 스테판 브리제 & 올리비에 고르스",
       "releaseDate": "2026",
       "externalIds": {
-        "imdb": "tt41802342"
+        "imdb": "tt41802342",
+        "tmdb": "1430815"
       },
       "award": "각본상",
       "originalTitle": "Un bon petit soldat"
@@ -88,12 +96,14 @@
     {
       "id": "venice-special-jury-prize-2026-naza",
       "mediaType": "movie",
-      "title": "NAZA",
+      "title": "나자",
       "awardYear": 2026,
       "winner": "유발 아브라함 & 라헬 소르",
       "releaseDate": "2026",
       "externalIds": {
-        "imdb": "tt44766123"
+        "imdb": "tt44766123",
+        "tmdb": "1755291",
+        "letterboxd": "naza"
       },
       "award": "심사위원 특별상"
     },
@@ -105,7 +115,8 @@
       "winner": "말루 케비지",
       "releaseDate": "2026",
       "externalIds": {
-        "imdb": "tt42826707"
+        "imdb": "tt42826707",
+        "tmdb": "1429602"
       },
       "award": "마르첼로 마스트로야니상",
       "originalTitle": "15/18"
@@ -116,7 +127,9 @@
       "title": "At Work",
       "releaseDate": "2025",
       "externalIds": {
-        "letterboxd": "at-work"
+        "letterboxd": "at-work",
+        "imdb": "tt37660587",
+        "tmdb": "1430820"
       },
       "awardYear": 2025,
       "winner": "발레리 돈젤리 & 질 마르샹",
@@ -128,7 +141,9 @@
       "title": "파더 마더 시스터 브라더",
       "releaseDate": "2025",
       "externalIds": {
-        "letterboxd": "father-mother-sister-brother"
+        "letterboxd": "father-mother-sister-brother",
+        "imdb": "tt31189315",
+        "tmdb": "1159206"
       },
       "awardYear": 2025,
       "winner": "짐 자무시",
@@ -138,10 +153,12 @@
     {
       "id": "venice-mastroianni-2025-silent-friend-27",
       "mediaType": "movie",
-      "title": "Silent Friend",
+      "title": "침묵의 친구",
       "releaseDate": "2025",
       "externalIds": {
-        "letterboxd": "silent-friend"
+        "letterboxd": "silent-friend",
+        "imdb": "tt27811632",
+        "tmdb": "1168719"
       },
       "awardYear": 2025,
       "winner": "루나 베들러",
@@ -153,7 +170,9 @@
       "title": "스매싱 머신",
       "releaseDate": "2025",
       "externalIds": {
-        "letterboxd": "the-smashing-machine"
+        "letterboxd": "the-smashing-machine",
+        "imdb": "tt11214558",
+        "tmdb": "760329"
       },
       "awardYear": 2025,
       "winner": "베니 사프디",
@@ -163,10 +182,12 @@
     {
       "id": "venice-grand-jury-prize-2025-the-voice-of-hind-rajab-65",
       "mediaType": "movie",
-      "title": "힌드 라잡의 목소리",
+      "title": "힌드의 목소리",
       "releaseDate": "2025",
       "externalIds": {
-        "letterboxd": "the-voice-of-hind-rajab"
+        "letterboxd": "the-voice-of-hind-rajab",
+        "imdb": "tt36943034",
+        "tmdb": "1480382"
       },
       "awardYear": 2025,
       "winner": "카우테르 벤 하니아",
@@ -179,7 +200,9 @@
       "title": "Below the Clouds",
       "releaseDate": "2025",
       "externalIds": {
-        "letterboxd": "below-the-clouds"
+        "letterboxd": "below-the-clouds",
+        "imdb": "tt36874833",
+        "tmdb": "1457188"
       },
       "awardYear": 2025,
       "winner": "잔프랑코 로시",
@@ -191,7 +214,9 @@
       "title": "La grazia",
       "releaseDate": "2025",
       "externalIds": {
-        "letterboxd": "la-grazia"
+        "letterboxd": "la-grazia",
+        "imdb": "tt34886821",
+        "tmdb": "1397364"
       },
       "awardYear": 2025,
       "winner": "토니 세르빌로",
@@ -203,7 +228,9 @@
       "title": "The Sun Rises on Us All",
       "releaseDate": "2025",
       "externalIds": {
-        "letterboxd": "the-sun-rises-on-us-all"
+        "letterboxd": "the-sun-rises-on-us-all",
+        "imdb": "tt32907482",
+        "tmdb": "1329673"
       },
       "awardYear": 2025,
       "winner": "신즈레이",
@@ -215,7 +242,9 @@
       "title": "아임 스틸 히어",
       "releaseDate": "2024",
       "externalIds": {
-        "letterboxd": "i-m-still-here"
+        "letterboxd": "i-m-still-here",
+        "imdb": "tt14961016",
+        "tmdb": "1000837"
       },
       "awardYear": 2024,
       "winner": "무리로 하우제르 & 헤이토르 로레가",
@@ -228,7 +257,9 @@
       "title": "룸 넥스트 도어",
       "releaseDate": "2024",
       "externalIds": {
-        "letterboxd": "the-room-next-door"
+        "letterboxd": "the-room-next-door",
+        "imdb": "tt29439114",
+        "tmdb": "1088514"
       },
       "awardYear": 2024,
       "winner": "페드로 알모도바르",
@@ -241,7 +272,9 @@
       "title": "And Their Children After Them",
       "releaseDate": "2024",
       "externalIds": {
-        "letterboxd": "and-their-children-after-them"
+        "letterboxd": "and-their-children-after-them",
+        "imdb": "tt28522540",
+        "tmdb": "1103678"
       },
       "awardYear": 2024,
       "winner": "폴 키르셰",
@@ -253,7 +286,9 @@
       "title": "브루탈리스트",
       "releaseDate": "2024",
       "externalIds": {
-        "letterboxd": "the-brutalist"
+        "letterboxd": "the-brutalist",
+        "imdb": "tt8999762",
+        "tmdb": "549509"
       },
       "awardYear": 2024,
       "winner": "브래디 코베이",
@@ -266,7 +301,9 @@
       "title": "베르밀리오",
       "releaseDate": "2024",
       "externalIds": {
-        "letterboxd": "vermiglio"
+        "letterboxd": "vermiglio",
+        "imdb": "tt28618488",
+        "tmdb": "1151244"
       },
       "awardYear": 2024,
       "winner": "마우라 델페로",
@@ -291,7 +328,9 @@
       "title": "The Quiet Son",
       "releaseDate": "2024",
       "externalIds": {
-        "letterboxd": "the-quiet-son"
+        "letterboxd": "the-quiet-son",
+        "imdb": "tt28601337",
+        "tmdb": "1118848"
       },
       "awardYear": 2024,
       "winner": "뱅상 랭동",
@@ -303,7 +342,9 @@
       "title": "베이비걸",
       "releaseDate": "2024",
       "externalIds": {
-        "letterboxd": "babygirl"
+        "letterboxd": "babygirl",
+        "imdb": "tt30057084",
+        "tmdb": "1097549"
       },
       "awardYear": 2024,
       "winner": "니콜 키드먼",
@@ -313,10 +354,12 @@
     {
       "id": "venice-best-screenplay-2023-el-conde-15",
       "mediaType": "movie",
-      "title": "엘 콘데",
+      "title": "공작",
       "releaseDate": "2023",
       "externalIds": {
-        "letterboxd": "el-conde"
+        "letterboxd": "el-conde",
+        "imdb": "tt21113540",
+        "tmdb": "991708"
       },
       "awardYear": 2023,
       "winner": "기예르모 칼데론 & 파블로 라라인",
@@ -329,7 +372,9 @@
       "title": "가여운 것들",
       "releaseDate": "2023",
       "externalIds": {
-        "letterboxd": "poor-things"
+        "letterboxd": "poor-things",
+        "imdb": "tt14230458",
+        "tmdb": "792307"
       },
       "awardYear": 2023,
       "winner": "요르고스 란티모스",
@@ -342,7 +387,9 @@
       "title": "이오 카피타노",
       "releaseDate": "2023",
       "externalIds": {
-        "letterboxd": "io-capitano"
+        "letterboxd": "io-capitano",
+        "imdb": "tt14225838",
+        "tmdb": "937746"
       },
       "awardYear": 2023,
       "winner": "세이두 사르",
@@ -355,7 +402,9 @@
       "title": "이오 카피타노",
       "releaseDate": "2023",
       "externalIds": {
-        "letterboxd": "io-capitano"
+        "letterboxd": "io-capitano",
+        "imdb": "tt14225838",
+        "tmdb": "937746"
       },
       "awardYear": 2023,
       "winner": "마테오 가로네",
@@ -368,7 +417,9 @@
       "title": "악은 존재하지 않는다",
       "releaseDate": "2023",
       "externalIds": {
-        "letterboxd": "evil-does-not-exist"
+        "letterboxd": "evil-does-not-exist",
+        "imdb": "tt28490044",
+        "tmdb": "1156125"
       },
       "awardYear": 2023,
       "winner": "하마구치 류스케",
@@ -381,7 +432,9 @@
       "title": "그린 보더",
       "releaseDate": "2023",
       "externalIds": {
-        "letterboxd": "green-border"
+        "letterboxd": "green-border",
+        "imdb": "tt27722543",
+        "tmdb": "1121956"
       },
       "awardYear": 2023,
       "winner": "아그니에슈카 홀란트",
@@ -394,7 +447,8 @@
       "title": "메모리",
       "releaseDate": "2023",
       "externalIds": {
-        "letterboxd": "memory"
+        "letterboxd": "memory",
+        "imdb": "tt19864828"
       },
       "awardYear": 2023,
       "winner": "피터 사스가드",
@@ -407,7 +461,9 @@
       "title": "프리실라",
       "releaseDate": "2023",
       "externalIds": {
-        "letterboxd": "priscilla"
+        "letterboxd": "priscilla",
+        "imdb": "tt22041854",
+        "tmdb": "1020006"
       },
       "awardYear": 2023,
       "winner": "케일리 스패니",
@@ -420,7 +476,9 @@
       "title": "이니셰린의 밴시",
       "releaseDate": "2022",
       "externalIds": {
-        "letterboxd": "the-banshees-of-inisherin"
+        "letterboxd": "the-banshees-of-inisherin",
+        "imdb": "tt11813216",
+        "tmdb": "674324"
       },
       "awardYear": 2022,
       "winner": "마틴 맥도나",
@@ -433,7 +491,9 @@
       "title": "낸 골딘, 모든 아름다움과 유혈사태",
       "releaseDate": "2022",
       "externalIds": {
-        "letterboxd": "all-the-beauty-and-the-bloodshed"
+        "letterboxd": "all-the-beauty-and-the-bloodshed",
+        "imdb": "tt21374850",
+        "tmdb": "1004663"
       },
       "awardYear": 2022,
       "winner": "로라 포이트러스",
@@ -443,10 +503,12 @@
     {
       "id": "venice-mastroianni-2022-bones-and-all-24",
       "mediaType": "movie",
-      "title": "본즈 앤 올",
+      "title": "본즈 & 올",
       "releaseDate": "2022",
       "externalIds": {
-        "letterboxd": "bones-and-all"
+        "letterboxd": "bones-and-all",
+        "imdb": "tt10168670",
+        "tmdb": "791177"
       },
       "awardYear": 2022,
       "winner": "테일러 러셀",
@@ -456,10 +518,12 @@
     {
       "id": "venice-best-director-2022-bones-and-all-27",
       "mediaType": "movie",
-      "title": "본즈 앤 올",
+      "title": "본즈 & 올",
       "releaseDate": "2022",
       "externalIds": {
-        "letterboxd": "bones-and-all"
+        "letterboxd": "bones-and-all",
+        "imdb": "tt10168670",
+        "tmdb": "791177"
       },
       "awardYear": 2022,
       "winner": "루카 구아다니노",
@@ -472,7 +536,9 @@
       "title": "생토메르",
       "releaseDate": "2022",
       "externalIds": {
-        "letterboxd": "saint-omer"
+        "letterboxd": "saint-omer",
+        "imdb": "tt15376894",
+        "tmdb": "925943"
       },
       "awardYear": 2022,
       "winner": "알리스 디옵",
@@ -485,7 +551,9 @@
       "title": "노 베어스",
       "releaseDate": "2022",
       "externalIds": {
-        "letterboxd": "no-bears"
+        "letterboxd": "no-bears",
+        "imdb": "tt20205236",
+        "tmdb": "974521"
       },
       "awardYear": 2022,
       "winner": "자파르 파나히",
@@ -498,7 +566,9 @@
       "title": "이니셰린의 밴시",
       "releaseDate": "2022",
       "externalIds": {
-        "letterboxd": "the-banshees-of-inisherin"
+        "letterboxd": "the-banshees-of-inisherin",
+        "imdb": "tt11813216",
+        "tmdb": "674324"
       },
       "awardYear": 2022,
       "winner": "콜린 패럴",
@@ -511,7 +581,9 @@
       "title": "타르",
       "releaseDate": "2022",
       "externalIds": {
-        "letterboxd": "tar"
+        "letterboxd": "tar",
+        "imdb": "tt14444726",
+        "tmdb": "817758"
       },
       "awardYear": 2022,
       "winner": "케이트 블란쳇",
@@ -524,7 +596,9 @@
       "title": "로스트 도터",
       "releaseDate": "2021",
       "externalIds": {
-        "letterboxd": "the-lost-daughter"
+        "letterboxd": "the-lost-daughter",
+        "imdb": "tt9100054",
+        "tmdb": "554230"
       },
       "awardYear": 2021,
       "winner": "매기 질런홀",
@@ -537,7 +611,9 @@
       "title": "레벤느망",
       "releaseDate": "2021",
       "externalIds": {
-        "letterboxd": "happening"
+        "letterboxd": "happening",
+        "imdb": "tt13880104",
+        "tmdb": "793998"
       },
       "awardYear": 2021,
       "winner": "오드리 디완",
@@ -550,7 +626,9 @@
       "title": "신의 손",
       "releaseDate": "2021",
       "externalIds": {
-        "letterboxd": "the-hand-of-god"
+        "letterboxd": "the-hand-of-god",
+        "imdb": "tt12680684",
+        "tmdb": "722778"
       },
       "awardYear": 2021,
       "winner": "필리포 스코티",
@@ -563,7 +641,9 @@
       "title": "파워 오브 도그",
       "releaseDate": "2021",
       "externalIds": {
-        "letterboxd": "the-power-of-the-dog"
+        "letterboxd": "the-power-of-the-dog",
+        "imdb": "tt10293406",
+        "tmdb": "600583"
       },
       "awardYear": 2021,
       "winner": "제인 캠피언",
@@ -576,7 +656,9 @@
       "title": "신의 손",
       "releaseDate": "2021",
       "externalIds": {
-        "letterboxd": "the-hand-of-god"
+        "letterboxd": "the-hand-of-god",
+        "imdb": "tt12680684",
+        "tmdb": "722778"
       },
       "awardYear": 2021,
       "winner": "파올로 소렌티노",
@@ -589,7 +671,9 @@
       "title": "Il buco",
       "releaseDate": "2021",
       "externalIds": {
-        "letterboxd": "il-buco"
+        "letterboxd": "il-buco",
+        "imdb": "tt11012320",
+        "tmdb": "660708"
       },
       "awardYear": 2021,
       "winner": "미켈란젤로 프라마르티노",
@@ -601,7 +685,9 @@
       "title": "On the Job: The Missing 8",
       "releaseDate": "2021",
       "externalIds": {
-        "letterboxd": "on-the-job-the-missing-8"
+        "letterboxd": "on-the-job-the-missing-8",
+        "imdb": "tt3785036",
+        "tmdb": "800368"
       },
       "awardYear": 2021,
       "winner": "존 아실라",
@@ -613,7 +699,9 @@
       "title": "패러렐 마더스",
       "releaseDate": "2021",
       "externalIds": {
-        "letterboxd": "parallel-mothers"
+        "letterboxd": "parallel-mothers",
+        "imdb": "tt12618926",
+        "tmdb": "766798"
       },
       "awardYear": 2021,
       "winner": "페넬로페 크루스",
@@ -626,7 +714,8 @@
       "title": "제자",
       "releaseDate": "2020",
       "externalIds": {
-        "letterboxd": "the-disciple"
+        "letterboxd": "the-disciple",
+        "imdb": "tt11423784"
       },
       "awardYear": 2020,
       "winner": "차이타냐 탐하네",
@@ -640,7 +729,8 @@
       "releaseDate": "2020",
       "externalIds": {
         "imdb": "tt9770150",
-        "letterboxd": "nomadland"
+        "letterboxd": "nomadland",
+        "tmdb": "581734"
       },
       "awardYear": 2020,
       "winner": "클로이 자오",
@@ -653,7 +743,9 @@
       "title": "태양의 아이들",
       "releaseDate": "2020",
       "externalIds": {
-        "letterboxd": "sun-children"
+        "letterboxd": "sun-children",
+        "imdb": "tt11767722",
+        "tmdb": "670343"
       },
       "awardYear": 2020,
       "winner": "루홀라 자마니",
@@ -666,7 +758,9 @@
       "title": "스파이의 아내",
       "releaseDate": "2020",
       "externalIds": {
-        "letterboxd": "wife-of-a-spy"
+        "letterboxd": "wife-of-a-spy",
+        "imdb": "tt11917942",
+        "tmdb": "688301"
       },
       "awardYear": 2020,
       "winner": "구로사와 기요시",
@@ -679,7 +773,9 @@
       "title": "뉴 오더",
       "releaseDate": "2020",
       "externalIds": {
-        "letterboxd": "new-order"
+        "letterboxd": "new-order",
+        "imdb": "tt1954688",
+        "tmdb": "173718"
       },
       "awardYear": 2020,
       "winner": "미첼 프랑코",
@@ -689,10 +785,12 @@
     {
       "id": "venice-special-jury-prize-2020-dear-comrades-8",
       "mediaType": "movie",
-      "title": "디어 컴레이즈",
+      "title": "친애하는 동지들!",
       "releaseDate": "2020",
       "externalIds": {
-        "letterboxd": "dear-comrades"
+        "letterboxd": "dear-comrades",
+        "imdb": "tt10796286",
+        "tmdb": "587609"
       },
       "awardYear": 2020,
       "winner": "안드레이 콘찰롭스키",
@@ -705,7 +803,9 @@
       "title": "Padrenostro",
       "releaseDate": "2020",
       "externalIds": {
-        "letterboxd": "padrenostro"
+        "letterboxd": "padrenostro",
+        "imdb": "tt10798072",
+        "tmdb": "669665"
       },
       "awardYear": 2020,
       "winner": "피에르프란체스코 파비노",
@@ -717,7 +817,9 @@
       "title": "그녀의 조각들",
       "releaseDate": "2020",
       "externalIds": {
-        "letterboxd": "pieces-of-a-woman"
+        "letterboxd": "pieces-of-a-woman",
+        "imdb": "tt11161474",
+        "tmdb": "641662"
       },
       "awardYear": 2020,
       "winner": "바네사 커비",
@@ -730,7 +832,9 @@
       "title": "No. 7 Cherry Lane",
       "releaseDate": "2019",
       "externalIds": {
-        "letterboxd": "no-7-cherry-lane"
+        "letterboxd": "no-7-cherry-lane",
+        "imdb": "tt10687168",
+        "tmdb": "616020"
       },
       "awardYear": 2019,
       "winner": "양범",
@@ -742,7 +846,9 @@
       "title": "조커",
       "releaseDate": "2019",
       "externalIds": {
-        "letterboxd": "joker"
+        "letterboxd": "joker",
+        "imdb": "tt7286456",
+        "tmdb": "475557"
       },
       "awardYear": 2019,
       "winner": "토드 필립스",
@@ -755,7 +861,9 @@
       "title": "베이비티스",
       "releaseDate": "2019",
       "externalIds": {
-        "letterboxd": "babyteeth"
+        "letterboxd": "babyteeth",
+        "imdb": "tt8399664",
+        "tmdb": "522098"
       },
       "awardYear": 2019,
       "winner": "토비 월리스",
@@ -768,7 +876,9 @@
       "title": "끝없음에 관하여",
       "releaseDate": "2019",
       "externalIds": {
-        "letterboxd": "about-endlessness"
+        "letterboxd": "about-endlessness",
+        "imdb": "tt6817944",
+        "tmdb": "348672"
       },
       "awardYear": 2019,
       "winner": "로이 안데르손",
@@ -781,7 +891,9 @@
       "title": "장교와 스파이",
       "releaseDate": "2019",
       "externalIds": {
-        "letterboxd": "an-officer-and-a-spy"
+        "letterboxd": "an-officer-and-a-spy",
+        "imdb": "tt2398149",
+        "tmdb": "399121"
       },
       "awardYear": 2019,
       "winner": "로만 폴란스키",
@@ -794,7 +906,9 @@
       "title": "The Mafia Is No Longer What It Used to Be",
       "releaseDate": "2019",
       "externalIds": {
-        "letterboxd": "the-mafia-is-no-longer-what-it-used-to-be"
+        "letterboxd": "the-mafia-is-no-longer-what-it-used-to-be",
+        "imdb": "tt10673846",
+        "tmdb": "618215"
       },
       "awardYear": 2019,
       "winner": "프랑코 마레스코",
@@ -807,7 +921,8 @@
       "releaseDate": "2019",
       "externalIds": {
         "imdb": "tt4516162",
-        "letterboxd": "martin-eden"
+        "letterboxd": "martin-eden",
+        "tmdb": "582873"
       },
       "awardYear": 2019,
       "winner": "루카 마리넬리",
@@ -820,7 +935,9 @@
       "title": "Gloria Mundi",
       "releaseDate": "2019",
       "externalIds": {
-        "letterboxd": "gloria-mundi"
+        "letterboxd": "gloria-mundi",
+        "imdb": "tt9584814",
+        "tmdb": "572521"
       },
       "awardYear": 2019,
       "winner": "아리안 아스카리드",
@@ -832,7 +949,9 @@
       "title": "카우보이의 노래",
       "releaseDate": "2018",
       "externalIds": {
-        "letterboxd": "the-ballad-of-buster-scruggs"
+        "letterboxd": "the-ballad-of-buster-scruggs",
+        "imdb": "tt6412452",
+        "tmdb": "537996"
       },
       "awardYear": 2018,
       "winner": "조엘 코엔 & 에단 코엔",
@@ -845,7 +964,9 @@
       "title": "로마",
       "releaseDate": "2018",
       "externalIds": {
-        "letterboxd": "roma"
+        "letterboxd": "roma",
+        "imdb": "tt6155172",
+        "tmdb": "426426"
       },
       "awardYear": 2018,
       "winner": "알폰소 쿠아론",
@@ -858,7 +979,9 @@
       "title": "나이팅게일",
       "releaseDate": "2018",
       "externalIds": {
-        "letterboxd": "the-nightingale"
+        "letterboxd": "the-nightingale",
+        "imdb": "tt4068576",
+        "tmdb": "400090"
       },
       "awardYear": 2018,
       "winner": "바이칼리 가남바르",
@@ -871,7 +994,9 @@
       "title": "시스터스 브라더스",
       "releaseDate": "2018",
       "externalIds": {
-        "letterboxd": "the-sisters-brothers"
+        "letterboxd": "the-sisters-brothers",
+        "imdb": "tt4971344",
+        "tmdb": "440161"
       },
       "awardYear": 2018,
       "winner": "자크 오디아르",
@@ -884,7 +1009,9 @@
       "title": "더 페이버릿: 여왕의 여자",
       "releaseDate": "2018",
       "externalIds": {
-        "letterboxd": "the-favourite"
+        "letterboxd": "the-favourite",
+        "imdb": "tt5083738",
+        "tmdb": "375262"
       },
       "awardYear": 2018,
       "winner": "요르고스 란티모스",
@@ -897,7 +1024,9 @@
       "title": "나이팅게일",
       "releaseDate": "2018",
       "externalIds": {
-        "letterboxd": "the-nightingale"
+        "letterboxd": "the-nightingale",
+        "imdb": "tt4068576",
+        "tmdb": "400090"
       },
       "awardYear": 2018,
       "winner": "제니퍼 켄트",
@@ -910,7 +1039,9 @@
       "title": "고흐, 영원의 문에서",
       "releaseDate": "2018",
       "externalIds": {
-        "letterboxd": "at-eternity-s-gate"
+        "letterboxd": "at-eternity-s-gate",
+        "imdb": "tt6938828",
+        "tmdb": "491472"
       },
       "awardYear": 2018,
       "winner": "윌럼 더포",
@@ -923,7 +1054,9 @@
       "title": "더 페이버릿: 여왕의 여자",
       "releaseDate": "2018",
       "externalIds": {
-        "letterboxd": "the-favourite"
+        "letterboxd": "the-favourite",
+        "imdb": "tt5083738",
+        "tmdb": "375262"
       },
       "awardYear": 2018,
       "winner": "올리비아 콜먼",
@@ -937,7 +1070,8 @@
       "releaseDate": "2017",
       "externalIds": {
         "imdb": "tt5027774",
-        "letterboxd": "three-billboards-outside-ebbing-missouri"
+        "letterboxd": "three-billboards-outside-ebbing-missouri",
+        "tmdb": "359940"
       },
       "awardYear": 2017,
       "winner": "마틴 맥도나",
@@ -950,7 +1084,9 @@
       "title": "셰이프 오브 워터: 사랑의 모양",
       "releaseDate": "2017",
       "externalIds": {
-        "letterboxd": "the-shape-of-water"
+        "letterboxd": "the-shape-of-water",
+        "imdb": "tt5580390",
+        "tmdb": "399055"
       },
       "awardYear": 2017,
       "winner": "기예르모 델 토로",
@@ -963,7 +1099,9 @@
       "title": "린 온 피트",
       "releaseDate": "2017",
       "externalIds": {
-        "letterboxd": "lean-on-pete"
+        "letterboxd": "lean-on-pete",
+        "imdb": "tt5340300",
+        "tmdb": "407890"
       },
       "awardYear": 2017,
       "winner": "찰리 플러머",
@@ -976,7 +1114,8 @@
       "title": "아직 끝나지 않았다",
       "releaseDate": "2017",
       "externalIds": {
-        "letterboxd": "custody"
+        "letterboxd": "custody",
+        "imdb": "tt6002232"
       },
       "awardYear": 2017,
       "winner": "자비에 르그랑",
@@ -989,7 +1128,9 @@
       "title": "폭스트롯",
       "releaseDate": "2017",
       "externalIds": {
-        "letterboxd": "foxtrot"
+        "letterboxd": "foxtrot",
+        "imdb": "tt6896536",
+        "tmdb": "444431"
       },
       "awardYear": 2017,
       "winner": "사무엘 마오즈",
@@ -1003,7 +1144,8 @@
       "releaseDate": "2017",
       "externalIds": {
         "imdb": "tt6958212",
-        "letterboxd": "sweet-country"
+        "letterboxd": "sweet-country",
+        "tmdb": "468210"
       },
       "awardYear": 2017,
       "winner": "워릭 손턴",
@@ -1016,7 +1158,9 @@
       "title": "인설트",
       "releaseDate": "2017",
       "externalIds": {
-        "letterboxd": "the-insult"
+        "letterboxd": "the-insult",
+        "imdb": "tt7048622",
+        "tmdb": "468284"
       },
       "awardYear": 2017,
       "winner": "카멜 엘 바샤",
@@ -1029,7 +1173,9 @@
       "title": "한나",
       "releaseDate": "2017",
       "externalIds": {
-        "letterboxd": "hannah"
+        "letterboxd": "hannah",
+        "imdb": "tt4432006",
+        "tmdb": "468287"
       },
       "awardYear": 2017,
       "winner": "샬럿 램플링",
@@ -1043,7 +1189,8 @@
       "releaseDate": "2016",
       "externalIds": {
         "imdb": "tt1619029",
-        "letterboxd": "jackie"
+        "letterboxd": "jackie",
+        "tmdb": "376866"
       },
       "awardYear": 2016,
       "winner": "노아 오펜하임",
@@ -1056,7 +1203,9 @@
       "title": "떠나간 여인",
       "releaseDate": "2016",
       "externalIds": {
-        "letterboxd": "the-woman-who-left"
+        "letterboxd": "the-woman-who-left",
+        "imdb": "tt5843990",
+        "tmdb": "408542"
       },
       "awardYear": 2016,
       "winner": "라브 디아스",
@@ -1069,7 +1218,9 @@
       "title": "프란츠",
       "releaseDate": "2016",
       "externalIds": {
-        "letterboxd": "frantz"
+        "letterboxd": "frantz",
+        "imdb": "tt5029608",
+        "tmdb": "377263"
       },
       "awardYear": 2016,
       "winner": "파울라 베어",
@@ -1083,7 +1234,8 @@
       "releaseDate": "2016",
       "externalIds": {
         "imdb": "tt4551318",
-        "letterboxd": "paradise-2016"
+        "letterboxd": "paradise-2016",
+        "tmdb": "408539"
       },
       "awardYear": 2016,
       "winner": "안드레이 콘찰롭스키",
@@ -1096,7 +1248,9 @@
       "title": "언테임드",
       "releaseDate": "2016",
       "externalIds": {
-        "letterboxd": "the-untamed"
+        "letterboxd": "the-untamed",
+        "imdb": "tt5265960",
+        "tmdb": "387801"
       },
       "awardYear": 2016,
       "winner": "아마트 에스칼란테",
@@ -1109,7 +1263,9 @@
       "title": "녹터널 애니멀스",
       "releaseDate": "2016",
       "externalIds": {
-        "letterboxd": "nocturnal-animals"
+        "letterboxd": "nocturnal-animals",
+        "imdb": "tt4550098",
+        "tmdb": "340666"
       },
       "awardYear": 2016,
       "winner": "톰 포드",
@@ -1119,10 +1275,12 @@
     {
       "id": "venice-special-jury-prize-2016-the-bad-batch-4",
       "mediaType": "movie",
-      "title": "더 배드 배치",
+      "title": "버려진 자들의 땅",
       "releaseDate": "2016",
       "externalIds": {
-        "letterboxd": "the-bad-batch"
+        "letterboxd": "the-bad-batch",
+        "imdb": "tt4334266",
+        "tmdb": "316154"
       },
       "awardYear": 2016,
       "winner": "애나 릴리 아미르푸르",
@@ -1132,10 +1290,12 @@
     {
       "id": "venice-best-actor-2016-the-distinguished-citizen-64",
       "mediaType": "movie",
-      "title": "더 디스팅귀시드 시티즌",
+      "title": "우등시민",
       "releaseDate": "2016",
       "externalIds": {
-        "letterboxd": "the-distinguished-citizen"
+        "letterboxd": "the-distinguished-citizen",
+        "imdb": "tt4562518",
+        "tmdb": "408537"
       },
       "awardYear": 2016,
       "winner": "오스카르 마르티네스",
@@ -1149,7 +1309,8 @@
       "releaseDate": "2016",
       "externalIds": {
         "imdb": "tt3783958",
-        "letterboxd": "la-la-land"
+        "letterboxd": "la-la-land",
+        "tmdb": "313369"
       },
       "awardYear": 2016,
       "winner": "엠마 스톤",
@@ -1162,7 +1323,9 @@
       "title": "Courted",
       "releaseDate": "2015",
       "externalIds": {
-        "letterboxd": "courted"
+        "letterboxd": "courted",
+        "imdb": "tt4216908",
+        "tmdb": "329809"
       },
       "awardYear": 2015,
       "winner": "크리스티앙 뱅상",
@@ -1171,10 +1334,12 @@
     {
       "id": "venice-golden-lion-2015-from-afar-59",
       "mediaType": "movie",
-      "title": "From Afar",
+      "title": "먼 곳으로부터",
       "releaseDate": "2015",
       "externalIds": {
-        "letterboxd": "from-afar"
+        "letterboxd": "from-afar",
+        "imdb": "tt4721400",
+        "tmdb": "352162"
       },
       "awardYear": 2015,
       "winner": "로렌소 비가스",
@@ -1183,10 +1348,12 @@
     {
       "id": "venice-mastroianni-2015-beasts-of-no-nation-17",
       "mediaType": "movie",
-      "title": "Beasts of No Nation",
+      "title": "국적 없는 짐승들",
       "releaseDate": "2015",
       "externalIds": {
-        "letterboxd": "beasts-of-no-nation"
+        "letterboxd": "beasts-of-no-nation",
+        "imdb": "tt1365050",
+        "tmdb": "283587"
       },
       "awardYear": 2015,
       "winner": "에이브러햄 아타",
@@ -1198,7 +1365,9 @@
       "title": "The Clan",
       "releaseDate": "2015",
       "externalIds": {
-        "letterboxd": "the-clan"
+        "letterboxd": "the-clan",
+        "imdb": "tt4411504",
+        "tmdb": "352161"
       },
       "awardYear": 2015,
       "winner": "파블로 트라페로",
@@ -1207,10 +1376,12 @@
     {
       "id": "venice-grand-jury-prize-2015-anomalisa-55",
       "mediaType": "movie",
-      "title": "Anomalisa",
+      "title": "아노말리사",
       "releaseDate": "2015",
       "externalIds": {
-        "letterboxd": "anomalisa"
+        "letterboxd": "anomalisa",
+        "imdb": "tt2401878",
+        "tmdb": "291270"
       },
       "awardYear": 2015,
       "winner": "찰리 코프먼 & 듀크 존슨",
@@ -1222,7 +1393,9 @@
       "title": "Frenzy",
       "releaseDate": "2015",
       "externalIds": {
-        "letterboxd": "frenzy"
+        "letterboxd": "frenzy",
+        "imdb": "tt4895740",
+        "tmdb": "352196"
       },
       "awardYear": 2015,
       "winner": "에민 알페르",
@@ -1234,7 +1407,9 @@
       "title": "Courted",
       "releaseDate": "2015",
       "externalIds": {
-        "letterboxd": "courted"
+        "letterboxd": "courted",
+        "imdb": "tt4216908",
+        "tmdb": "329809"
       },
       "awardYear": 2015,
       "winner": "파브리스 루키니",
@@ -1246,7 +1421,9 @@
       "title": "For Your Love",
       "releaseDate": "2015",
       "externalIds": {
-        "letterboxd": "for-your-love"
+        "letterboxd": "for-your-love",
+        "imdb": "tt4898888",
+        "tmdb": "352199"
       },
       "awardYear": 2015,
       "winner": "발레리아 골리노",
@@ -1258,7 +1435,9 @@
       "title": "Tales",
       "releaseDate": "2014",
       "externalIds": {
-        "letterboxd": "tales"
+        "letterboxd": "tales",
+        "imdb": "tt3526482",
+        "tmdb": "283607"
       },
       "awardYear": 2014,
       "winner": "라흐샨 바니 에테마드 & 파리드 모스타파비",
@@ -1267,10 +1446,12 @@
     {
       "id": "venice-golden-lion-2014-a-pigeon-sat-on-a-branch-reflecting-on-existence-58",
       "mediaType": "movie",
-      "title": "A Pigeon Sat on a Branch Reflecting on Existence",
+      "title": "비둘기, 가지에 앉아 존재를 성찰하다",
       "releaseDate": "2014",
       "externalIds": {
-        "letterboxd": "a-pigeon-sat-on-a-branch-reflecting-on-existence"
+        "letterboxd": "a-pigeon-sat-on-a-branch-reflecting-on-existence",
+        "imdb": "tt1883180",
+        "tmdb": "110390"
       },
       "awardYear": 2014,
       "winner": "로이 안데르손",
@@ -1282,7 +1463,9 @@
       "title": "The Last Hammer Blow",
       "releaseDate": "2014",
       "externalIds": {
-        "letterboxd": "the-last-hammer-blow"
+        "letterboxd": "the-last-hammer-blow",
+        "imdb": "tt3227712",
+        "tmdb": "283699"
       },
       "awardYear": 2014,
       "winner": "로맹 폴",
@@ -1294,7 +1477,9 @@
       "title": "The Postman's White Nights",
       "releaseDate": "2014",
       "externalIds": {
-        "letterboxd": "the-postman-s-white-nights"
+        "letterboxd": "the-postman-s-white-nights",
+        "imdb": "tt3591984",
+        "tmdb": "283703"
       },
       "awardYear": 2014,
       "winner": "안드레이 콘찰롭스키",
@@ -1303,10 +1488,12 @@
     {
       "id": "venice-grand-jury-prize-2014-the-look-of-silence-54",
       "mediaType": "movie",
-      "title": "The Look of Silence",
+      "title": "침묵의 시선",
       "releaseDate": "2014",
       "externalIds": {
-        "letterboxd": "the-look-of-silence"
+        "letterboxd": "the-look-of-silence",
+        "imdb": "tt3521134",
+        "tmdb": "267480"
       },
       "awardYear": 2014,
       "winner": "조슈아 오펜하이머",
@@ -1315,10 +1502,12 @@
     {
       "id": "venice-special-jury-prize-2014-sivas-2",
       "mediaType": "movie",
-      "title": "Sivas",
+      "title": "시바스",
       "releaseDate": "2014",
       "externalIds": {
-        "letterboxd": "sivas"
+        "letterboxd": "sivas",
+        "imdb": "tt3894344",
+        "tmdb": "283706"
       },
       "awardYear": 2014,
       "winner": "칸 뮈지데지",
@@ -1330,7 +1519,9 @@
       "title": "Hungry Hearts",
       "releaseDate": "2014",
       "externalIds": {
-        "letterboxd": "hungry-hearts"
+        "letterboxd": "hungry-hearts",
+        "imdb": "tt3344922",
+        "tmdb": "283698"
       },
       "awardYear": 2014,
       "winner": "애덤 드라이버",
@@ -1342,7 +1533,9 @@
       "title": "Hungry Hearts",
       "releaseDate": "2014",
       "externalIds": {
-        "letterboxd": "hungry-hearts"
+        "letterboxd": "hungry-hearts",
+        "imdb": "tt3344922",
+        "tmdb": "283698"
       },
       "awardYear": 2014,
       "winner": "알바 로르바허",
@@ -1354,7 +1547,9 @@
       "title": "필로미나의 기적",
       "releaseDate": "2013",
       "externalIds": {
-        "letterboxd": "philomena"
+        "letterboxd": "philomena",
+        "imdb": "tt2431286",
+        "tmdb": "205220"
       },
       "awardYear": 2013,
       "winner": "스티브 쿠건 & 제프 포프",
@@ -1364,10 +1559,12 @@
     {
       "id": "venice-golden-lion-2013-sacro-gra-57",
       "mediaType": "movie",
-      "title": "Sacro GRA",
+      "title": "성스러운 도로",
       "releaseDate": "2013",
       "externalIds": {
-        "letterboxd": "sacro-gra"
+        "letterboxd": "sacro-gra",
+        "imdb": "tt3172520",
+        "tmdb": "216790"
       },
       "awardYear": 2013,
       "winner": "잔프랑코 로시",
@@ -1379,7 +1576,9 @@
       "title": "Joe",
       "releaseDate": "2013",
       "externalIds": {
-        "letterboxd": "joe"
+        "letterboxd": "joe",
+        "imdb": "tt2382396",
+        "tmdb": "157847"
       },
       "awardYear": 2013,
       "winner": "타이 셰리던",
@@ -1388,10 +1587,12 @@
     {
       "id": "venice-best-director-2013-miss-violence-17",
       "mediaType": "movie",
-      "title": "Miss Violence",
+      "title": "은밀한 가족",
       "releaseDate": "2013",
       "externalIds": {
-        "letterboxd": "miss-violence"
+        "letterboxd": "miss-violence",
+        "imdb": "tt3078242",
+        "tmdb": "211052"
       },
       "awardYear": 2013,
       "winner": "알렉산드로스 아브라나스",
@@ -1403,7 +1604,8 @@
       "title": "Stray Dogs",
       "releaseDate": "2013",
       "externalIds": {
-        "letterboxd": "stray-dogs"
+        "letterboxd": "stray-dogs",
+        "imdb": "tt3119416"
       },
       "awardYear": 2013,
       "winner": "차이밍량",
@@ -1415,7 +1617,9 @@
       "title": "The Police Officer's Wife",
       "releaseDate": "2013",
       "externalIds": {
-        "letterboxd": "the-police-officer-s-wife"
+        "letterboxd": "the-police-officer-s-wife",
+        "imdb": "tt1734429",
+        "tmdb": "210228"
       },
       "awardYear": 2013,
       "winner": "필립 그뢰닝",
@@ -1424,10 +1628,12 @@
     {
       "id": "venice-best-actor-2013-miss-violence-61",
       "mediaType": "movie",
-      "title": "Miss Violence",
+      "title": "은밀한 가족",
       "releaseDate": "2013",
       "externalIds": {
-        "letterboxd": "miss-violence"
+        "letterboxd": "miss-violence",
+        "imdb": "tt3078242",
+        "tmdb": "211052"
       },
       "awardYear": 2013,
       "winner": "테미스 파누",
@@ -1439,7 +1645,9 @@
       "title": "A Street in Palermo",
       "releaseDate": "2013",
       "externalIds": {
-        "letterboxd": "a-street-in-palermo"
+        "letterboxd": "a-street-in-palermo",
+        "imdb": "tt1966637",
+        "tmdb": "216788"
       },
       "awardYear": 2013,
       "winner": "엘레나 코타",
@@ -1451,7 +1659,9 @@
       "title": "피에타",
       "releaseDate": "2012",
       "externalIds": {
-        "letterboxd": "pieta"
+        "letterboxd": "pieta",
+        "imdb": "tt2299842",
+        "tmdb": "123377"
       },
       "awardYear": 2012,
       "winner": "김기덕",
@@ -1477,7 +1687,9 @@
       "title": "마스터",
       "releaseDate": "2012",
       "externalIds": {
-        "letterboxd": "the-master"
+        "letterboxd": "the-master",
+        "imdb": "tt1560747",
+        "tmdb": "68722"
       },
       "awardYear": 2012,
       "winner": "폴 토머스 앤더슨",
@@ -1490,7 +1702,9 @@
       "title": "Paradise: Faith",
       "releaseDate": "2012",
       "externalIds": {
-        "letterboxd": "paradise-faith"
+        "letterboxd": "paradise-faith",
+        "imdb": "tt2371824",
+        "tmdb": "129734"
       },
       "awardYear": 2012,
       "winner": "울리히 자이들",
@@ -1502,7 +1716,9 @@
       "title": "마스터",
       "releaseDate": "2012",
       "externalIds": {
-        "letterboxd": "the-master"
+        "letterboxd": "the-master",
+        "imdb": "tt1560747",
+        "tmdb": "68722"
       },
       "awardYear": 2012,
       "winner": "호아킨 피닉스 & 필립 시모어 호프먼",
@@ -1512,10 +1728,12 @@
     {
       "id": "venice-best-actress-2012-fill-the-void-61",
       "mediaType": "movie",
-      "title": "Fill the Void",
+      "title": "필 더 보이드",
       "releaseDate": "2012",
       "externalIds": {
-        "letterboxd": "fill-the-void"
+        "letterboxd": "fill-the-void",
+        "imdb": "tt2219514",
+        "tmdb": "122088"
       },
       "awardYear": 2012,
       "winner": "하다스 야론",
@@ -1527,7 +1745,9 @@
       "title": "파우스트",
       "releaseDate": "2011",
       "externalIds": {
-        "letterboxd": "faust"
+        "letterboxd": "faust",
+        "imdb": "tt1437357",
+        "tmdb": "77560"
       },
       "awardYear": 2011,
       "winner": "알렉산드르 소쿠로프",
@@ -1537,10 +1757,12 @@
     {
       "id": "venice-mastroianni-2011-himizu-13",
       "mediaType": "movie",
-      "title": "Himizu",
+      "title": "두더지",
       "releaseDate": "2011",
       "externalIds": {
-        "letterboxd": "himizu"
+        "letterboxd": "himizu",
+        "imdb": "tt1900893",
+        "tmdb": "98631"
       },
       "awardYear": 2011,
       "winner": "소메타니 쇼타 & 니카이도 후미",
@@ -1552,7 +1774,9 @@
       "title": "People Mountain People Sea",
       "releaseDate": "2011",
       "externalIds": {
-        "letterboxd": "people-mountain-people-sea"
+        "letterboxd": "people-mountain-people-sea",
+        "imdb": "tt2050604",
+        "tmdb": "102869"
       },
       "awardYear": 2011,
       "winner": "차이상쥔",
@@ -1564,7 +1788,9 @@
       "title": "Terraferma",
       "releaseDate": "2011",
       "externalIds": {
-        "letterboxd": "terraferma"
+        "letterboxd": "terraferma",
+        "imdb": "tt1641410",
+        "tmdb": "73872"
       },
       "awardYear": 2011,
       "winner": "에마누엘레 크리아레세",
@@ -1576,7 +1802,9 @@
       "title": "셰임",
       "releaseDate": "2011",
       "externalIds": {
-        "letterboxd": "shame"
+        "letterboxd": "shame",
+        "imdb": "tt1723811",
+        "tmdb": "76025"
       },
       "awardYear": 2011,
       "winner": "마이클 패스벤더",
@@ -1589,7 +1817,9 @@
       "title": "심플 라이프",
       "releaseDate": "2011",
       "externalIds": {
-        "letterboxd": "a-simple-life"
+        "letterboxd": "a-simple-life",
+        "imdb": "tt2008006",
+        "tmdb": "91186"
       },
       "awardYear": 2011,
       "winner": "엽덕한",
@@ -1602,7 +1832,9 @@
       "title": "썸웨어",
       "releaseDate": "2010",
       "externalIds": {
-        "letterboxd": "somewhere"
+        "letterboxd": "somewhere",
+        "imdb": "tt1421051",
+        "tmdb": "39210"
       },
       "awardYear": 2010,
       "winner": "소피아 코폴라",
@@ -1615,7 +1847,9 @@
       "title": "블랙 스완",
       "releaseDate": "2010",
       "externalIds": {
-        "letterboxd": "black-swan"
+        "letterboxd": "black-swan",
+        "imdb": "tt0947798",
+        "tmdb": "44214"
       },
       "awardYear": 2010,
       "winner": "밀라 쿠니스",
@@ -1625,10 +1859,12 @@
     {
       "id": "venice-best-director-2010-the-last-circus-14",
       "mediaType": "movie",
-      "title": "The Last Circus",
+      "title": "광대를 위한 슬픈 발라드",
       "releaseDate": "2010",
       "externalIds": {
-        "letterboxd": "the-last-circus"
+        "letterboxd": "the-last-circus",
+        "imdb": "tt1572491",
+        "tmdb": "56812"
       },
       "awardYear": 2010,
       "winner": "알렉스 데 라 이글레시아",
@@ -1637,10 +1873,12 @@
     {
       "id": "venice-grand-jury-prize-2010-essential-killing-50",
       "mediaType": "movie",
-      "title": "Essential Killing",
+      "title": "특급 살인",
       "releaseDate": "2010",
       "externalIds": {
-        "letterboxd": "essential-killing"
+        "letterboxd": "essential-killing",
+        "imdb": "tt1561768",
+        "tmdb": "48243"
       },
       "awardYear": 2010,
       "winner": "예지 스콜리모프스키",
@@ -1649,10 +1887,12 @@
     {
       "id": "venice-best-actor-2010-essential-killing-58",
       "mediaType": "movie",
-      "title": "Essential Killing",
+      "title": "특급 살인",
       "releaseDate": "2010",
       "externalIds": {
-        "letterboxd": "essential-killing"
+        "letterboxd": "essential-killing",
+        "imdb": "tt1561768",
+        "tmdb": "48243"
       },
       "awardYear": 2010,
       "winner": "빈센트 갈로",
@@ -1664,7 +1904,9 @@
       "title": "블랙 스완",
       "releaseDate": "2010",
       "externalIds": {
-        "letterboxd": "black-swan"
+        "letterboxd": "black-swan",
+        "imdb": "tt0947798",
+        "tmdb": "44214"
       },
       "awardYear": 2010,
       "winner": "아리안 라베드",
@@ -1674,10 +1916,12 @@
     {
       "id": "venice-golden-lion-2009-lebanon-53",
       "mediaType": "movie",
-      "title": "Lebanon",
+      "title": "레바논",
       "releaseDate": "2009",
       "externalIds": {
-        "letterboxd": "lebanon"
+        "letterboxd": "lebanon",
+        "imdb": "tt1483831",
+        "tmdb": "32084"
       },
       "awardYear": 2009,
       "winner": "사무엘 마오즈",
@@ -1689,7 +1933,9 @@
       "title": "The Big Dream",
       "releaseDate": "2009",
       "externalIds": {
-        "letterboxd": "the-big-dream"
+        "letterboxd": "the-big-dream",
+        "imdb": "tt1194231",
+        "tmdb": "51477"
       },
       "awardYear": 2009,
       "winner": "자스민 트린카",
@@ -1701,7 +1947,9 @@
       "title": "Women Without Men",
       "releaseDate": "2009",
       "externalIds": {
-        "letterboxd": "women-without-men"
+        "letterboxd": "women-without-men",
+        "imdb": "tt1498887",
+        "tmdb": "44159"
       },
       "awardYear": 2009,
       "winner": "시린 네샤트",
@@ -1710,10 +1958,12 @@
     {
       "id": "venice-grand-jury-prize-2009-soul-kitchen-49",
       "mediaType": "movie",
-      "title": "Soul Kitchen",
+      "title": "소울 키친",
       "releaseDate": "2009",
       "externalIds": {
-        "letterboxd": "soul-kitchen"
+        "letterboxd": "soul-kitchen",
+        "imdb": "tt1244668",
+        "tmdb": "31175"
       },
       "awardYear": 2009,
       "winner": "파티 아킨",
@@ -1725,7 +1975,9 @@
       "title": "싱글맨",
       "releaseDate": "2009",
       "externalIds": {
-        "letterboxd": "a-single-man"
+        "letterboxd": "a-single-man",
+        "imdb": "tt1315981",
+        "tmdb": "34653"
       },
       "awardYear": 2009,
       "winner": "콜린 퍼스",
@@ -1738,7 +1990,9 @@
       "title": "La doppia ora",
       "releaseDate": "2009",
       "externalIds": {
-        "letterboxd": "la-doppia-ora"
+        "letterboxd": "la-doppia-ora",
+        "imdb": "tt1379222",
+        "tmdb": "42571"
       },
       "awardYear": 2009,
       "winner": "크세니야 라포포르트",
@@ -1750,7 +2004,9 @@
       "title": "더 레슬러",
       "releaseDate": "2008",
       "externalIds": {
-        "letterboxd": "the-wrestler"
+        "letterboxd": "the-wrestler",
+        "imdb": "tt1125849",
+        "tmdb": "12163"
       },
       "awardYear": 2008,
       "winner": "대런 애러노프스키",
@@ -1760,10 +2016,12 @@
     {
       "id": "venice-mastroianni-2008-the-burning-plain-10",
       "mediaType": "movie",
-      "title": "The Burning Plain",
+      "title": "욕망의 대지",
       "releaseDate": "2008",
       "externalIds": {
-        "letterboxd": "the-burning-plain"
+        "letterboxd": "the-burning-plain",
+        "imdb": "tt1068641",
+        "tmdb": "12165"
       },
       "awardYear": 2008,
       "winner": "제니퍼 로렌스",
@@ -1775,7 +2033,9 @@
       "title": "Paper Soldier",
       "releaseDate": "2008",
       "externalIds": {
-        "letterboxd": "paper-soldier"
+        "letterboxd": "paper-soldier",
+        "imdb": "tt1284576",
+        "tmdb": "12428"
       },
       "awardYear": 2008,
       "winner": "알렉세이 게르만 주니어",
@@ -1787,7 +2047,9 @@
       "title": "Teza",
       "releaseDate": "2008",
       "externalIds": {
-        "letterboxd": "teza"
+        "letterboxd": "teza",
+        "imdb": "tt1284592",
+        "tmdb": "12427"
       },
       "awardYear": 2008,
       "winner": "하일레 게리마",
@@ -1799,7 +2061,9 @@
       "title": "Giovanna's Father",
       "releaseDate": "2008",
       "externalIds": {
-        "letterboxd": "giovanna-s-father"
+        "letterboxd": "giovanna-s-father",
+        "imdb": "tt1249306",
+        "tmdb": "12424"
       },
       "awardYear": 2008,
       "winner": "실비오 올란도",
@@ -1811,7 +2075,9 @@
       "title": "The Other One",
       "releaseDate": "2008",
       "externalIds": {
-        "letterboxd": "the-other-one"
+        "letterboxd": "the-other-one",
+        "imdb": "tt1171704",
+        "tmdb": "12425"
       },
       "awardYear": 2008,
       "winner": "도미니크 블랑",
@@ -1823,7 +2089,9 @@
       "title": "색, 계",
       "releaseDate": "2007",
       "externalIds": {
-        "letterboxd": "lust-caution"
+        "letterboxd": "lust-caution",
+        "imdb": "tt0808357",
+        "tmdb": "4588"
       },
       "awardYear": 2007,
       "winner": "이안",
@@ -1833,10 +2101,12 @@
     {
       "id": "venice-mastroianni-2007-the-secret-of-the-grain-9",
       "mediaType": "movie",
-      "title": "The Secret of the Grain",
+      "title": "생선 쿠스쿠스",
       "releaseDate": "2007",
       "externalIds": {
-        "letterboxd": "the-secret-of-the-grain"
+        "letterboxd": "the-secret-of-the-grain",
+        "imdb": "tt0487419",
+        "tmdb": "8280"
       },
       "awardYear": 2007,
       "winner": "하프시아 헤르지",
@@ -1845,10 +2115,12 @@
     {
       "id": "venice-best-director-2007-redacted-11",
       "mediaType": "movie",
-      "title": "Redacted",
+      "title": "리댁티드",
       "releaseDate": "2007",
       "externalIds": {
-        "letterboxd": "redacted"
+        "letterboxd": "redacted",
+        "imdb": "tt0937237",
+        "tmdb": "11600"
       },
       "awardYear": 2007,
       "winner": "브라이언 드 팔마",
@@ -1857,10 +2129,12 @@
     {
       "id": "venice-grand-jury-prize-2007-the-secret-of-the-grain-47",
       "mediaType": "movie",
-      "title": "The Secret of the Grain",
+      "title": "생선 쿠스쿠스",
       "releaseDate": "2007",
       "externalIds": {
-        "letterboxd": "the-secret-of-the-grain"
+        "letterboxd": "the-secret-of-the-grain",
+        "imdb": "tt0487419",
+        "tmdb": "8280"
       },
       "awardYear": 2007,
       "winner": "압둘라티프 케시시",
@@ -1869,10 +2143,12 @@
     {
       "id": "venice-best-actor-2007-the-assassination-of-jesse-james-by-the-coward-robert-ford-55",
       "mediaType": "movie",
-      "title": "The Assassination of Jesse James by the Coward Robert Ford",
+      "title": "비겁한 로버트 포드의 제시 제임스 암살",
       "releaseDate": "2007",
       "externalIds": {
-        "letterboxd": "the-assassination-of-jesse-james-by-the-coward-robert-ford"
+        "letterboxd": "the-assassination-of-jesse-james-by-the-coward-robert-ford",
+        "imdb": "tt0443680",
+        "tmdb": "4512"
       },
       "awardYear": 2007,
       "winner": "브래드 피트",
@@ -1884,7 +2160,9 @@
       "title": "아임 낫 데어",
       "releaseDate": "2007",
       "externalIds": {
-        "letterboxd": "i-m-not-there"
+        "letterboxd": "i-m-not-there",
+        "imdb": "tt0368794",
+        "tmdb": "3902"
       },
       "awardYear": 2007,
       "winner": "케이트 블란쳇",
@@ -1897,7 +2175,9 @@
       "title": "스틸 라이프",
       "releaseDate": "2006",
       "externalIds": {
-        "letterboxd": "still-life"
+        "letterboxd": "still-life",
+        "imdb": "tt0859765",
+        "tmdb": "2346"
       },
       "awardYear": 2006,
       "winner": "지아장커",
@@ -1910,7 +2190,9 @@
       "title": "The Untouchable",
       "releaseDate": "2006",
       "externalIds": {
-        "letterboxd": "the-untouchable"
+        "letterboxd": "the-untouchable",
+        "imdb": "tt0810077",
+        "tmdb": "99215"
       },
       "awardYear": 2006,
       "winner": "이실드 르 베스코",
@@ -1922,7 +2204,9 @@
       "title": "Private Fears in Public Places",
       "releaseDate": "2006",
       "externalIds": {
-        "letterboxd": "private-fears-in-public-places"
+        "letterboxd": "private-fears-in-public-places",
+        "imdb": "tt0498120",
+        "tmdb": "24170"
       },
       "awardYear": 2006,
       "winner": "알랭 레네",
@@ -1934,7 +2218,9 @@
       "title": "Daratt",
       "releaseDate": "2006",
       "externalIds": {
-        "letterboxd": "daratt"
+        "letterboxd": "daratt",
+        "imdb": "tt0825241",
+        "tmdb": "24171"
       },
       "awardYear": 2006,
       "winner": "마하마트 살레 하룬",
@@ -1958,7 +2244,9 @@
       "title": "더 퀸",
       "releaseDate": "2006",
       "externalIds": {
-        "letterboxd": "the-queen"
+        "letterboxd": "the-queen",
+        "imdb": "tt0436697",
+        "tmdb": "1165"
       },
       "awardYear": 2006,
       "winner": "헬렌 미렌",
@@ -1971,7 +2259,9 @@
       "title": "브로크백 마운틴",
       "releaseDate": "2005",
       "externalIds": {
-        "letterboxd": "brokeback-mountain"
+        "letterboxd": "brokeback-mountain",
+        "imdb": "tt0388795",
+        "tmdb": "142"
       },
       "awardYear": 2005,
       "winner": "이안",
@@ -1984,7 +2274,9 @@
       "title": "Heading South",
       "releaseDate": "2005",
       "externalIds": {
-        "letterboxd": "heading-south"
+        "letterboxd": "heading-south",
+        "imdb": "tt0381690",
+        "tmdb": "1540"
       },
       "awardYear": 2005,
       "winner": "메노시 세자르",
@@ -2005,10 +2297,12 @@
     {
       "id": "venice-grand-jury-prize-2005-mary-45",
       "mediaType": "movie",
-      "title": "Mary",
+      "title": "마리아",
       "releaseDate": "2005",
       "externalIds": {
-        "letterboxd": "mary"
+        "letterboxd": "mary",
+        "imdb": "tt0425236",
+        "tmdb": "64942"
       },
       "awardYear": 2005,
       "winner": "에이블 페라라",
@@ -2020,7 +2314,9 @@
       "title": "굿 나잇 앤 굿 럭",
       "releaseDate": "2005",
       "externalIds": {
-        "letterboxd": "good-night-and-good-luck"
+        "letterboxd": "good-night-and-good-luck",
+        "imdb": "tt0433383",
+        "tmdb": "3291"
       },
       "awardYear": 2005,
       "winner": "데이비드 스트러select",
@@ -2033,7 +2329,9 @@
       "title": "돈 텔",
       "releaseDate": "2005",
       "externalIds": {
-        "letterboxd": "don-t-tell"
+        "letterboxd": "don-t-tell",
+        "imdb": "tt0443446",
+        "tmdb": "18219"
       },
       "awardYear": 2005,
       "winner": "조반나 메초조르노",
@@ -2046,7 +2344,9 @@
       "title": "베라 드레이크",
       "releaseDate": "2004",
       "externalIds": {
-        "letterboxd": "vera-drake"
+        "letterboxd": "vera-drake",
+        "imdb": "tt0383694",
+        "tmdb": "11109"
       },
       "awardYear": 2004,
       "winner": "마이크 리",
@@ -2059,7 +2359,9 @@
       "title": "Working Slowly (Radio Alice)",
       "releaseDate": "2004",
       "externalIds": {
-        "letterboxd": "working-slowly-radio-alice"
+        "letterboxd": "working-slowly-radio-alice",
+        "imdb": "tt0422621",
+        "tmdb": "57626"
       },
       "awardYear": 2004,
       "winner": "마르코 루이지 & 톰마소 라멘기",
@@ -2068,10 +2370,12 @@
     {
       "id": "venice-best-director-2004-3-iron-8",
       "mediaType": "movie",
-      "title": "빈집",
+      "title": "빈 집",
       "releaseDate": "2004",
       "externalIds": {
-        "letterboxd": "3-iron"
+        "letterboxd": "3-iron",
+        "imdb": "tt0423866",
+        "tmdb": "1280"
       },
       "awardYear": 2004,
       "winner": "김기덕",
@@ -2081,10 +2385,12 @@
     {
       "id": "venice-grand-jury-prize-2004-the-sea-inside-44",
       "mediaType": "movie",
-      "title": "The Sea Inside",
+      "title": "씨 인사이드",
       "releaseDate": "2004",
       "externalIds": {
-        "letterboxd": "the-sea-inside"
+        "letterboxd": "the-sea-inside",
+        "imdb": "tt0369702",
+        "tmdb": "1913"
       },
       "awardYear": 2004,
       "winner": "알레한드로 아메나바르",
@@ -2093,10 +2399,12 @@
     {
       "id": "venice-best-actor-2004-the-sea-inside-52",
       "mediaType": "movie",
-      "title": "The Sea Inside",
+      "title": "씨 인사이드",
       "releaseDate": "2004",
       "externalIds": {
-        "letterboxd": "the-sea-inside"
+        "letterboxd": "the-sea-inside",
+        "imdb": "tt0369702",
+        "tmdb": "1913"
       },
       "awardYear": 2004,
       "winner": "하비에르 바르뎀",
@@ -2108,7 +2416,9 @@
       "title": "베라 드레이크",
       "releaseDate": "2004",
       "externalIds": {
-        "letterboxd": "vera-drake"
+        "letterboxd": "vera-drake",
+        "imdb": "tt0383694",
+        "tmdb": "11109"
       },
       "awardYear": 2004,
       "winner": "이멜다 스턴턴",
@@ -2121,7 +2431,9 @@
       "title": "리턴",
       "releaseDate": "2003",
       "externalIds": {
-        "letterboxd": "the-return"
+        "letterboxd": "the-return",
+        "imdb": "tt0376968",
+        "tmdb": "11190"
       },
       "awardYear": 2003,
       "winner": "안드레이 즈비아긴체프",
@@ -2134,7 +2446,9 @@
       "title": "Raja",
       "releaseDate": "2003",
       "externalIds": {
-        "letterboxd": "raja"
+        "letterboxd": "raja",
+        "imdb": "tt0352757",
+        "tmdb": "69418"
       },
       "awardYear": 2003,
       "winner": "나자트 벤살렘",
@@ -2146,7 +2460,9 @@
       "title": "자토이치",
       "releaseDate": "2003",
       "externalIds": {
-        "letterboxd": "zatoichi"
+        "letterboxd": "zatoichi",
+        "imdb": "tt0363226",
+        "tmdb": "246"
       },
       "awardYear": 2003,
       "winner": "기타노 다케시",
@@ -2159,7 +2475,9 @@
       "title": "The Kite",
       "releaseDate": "2003",
       "externalIds": {
-        "letterboxd": "the-kite"
+        "letterboxd": "the-kite",
+        "imdb": "tt0334799",
+        "tmdb": "49912"
       },
       "awardYear": 2003,
       "winner": "란다 차할",
@@ -2171,7 +2489,9 @@
       "title": "21그램",
       "releaseDate": "2003",
       "externalIds": {
-        "letterboxd": "21-grams"
+        "letterboxd": "21-grams",
+        "imdb": "tt0315733",
+        "tmdb": "470"
       },
       "awardYear": 2003,
       "winner": "숀 펜",
@@ -2181,10 +2501,12 @@
     {
       "id": "venice-best-actress-2003-rosenstrasse-52",
       "mediaType": "movie",
-      "title": "Rosenstrasse",
+      "title": "로젠스트라시",
       "releaseDate": "2003",
       "externalIds": {
-        "letterboxd": "rosenstrasse"
+        "letterboxd": "rosenstrasse",
+        "imdb": "tt0298131",
+        "tmdb": "6317"
       },
       "awardYear": 2003,
       "winner": "카티아 리만",
@@ -2196,7 +2518,9 @@
       "title": "막달레나 시스터즈",
       "releaseDate": "2002",
       "externalIds": {
-        "letterboxd": "the-magdalene-sisters"
+        "letterboxd": "the-magdalene-sisters",
+        "imdb": "tt0318411",
+        "tmdb": "8094"
       },
       "awardYear": 2002,
       "winner": "피터 멀런",
@@ -2206,10 +2530,12 @@
     {
       "id": "venice-mastroianni-2002-oasis-4",
       "mediaType": "movie",
-      "title": "Oasis",
+      "title": "오아시스",
       "releaseDate": "2002",
       "externalIds": {
-        "letterboxd": "oasis"
+        "letterboxd": "oasis",
+        "imdb": "tt0320193",
+        "tmdb": "26955"
       },
       "awardYear": 2002,
       "winner": "문소리",
@@ -2218,10 +2544,12 @@
     {
       "id": "venice-best-director-2002-oasis-6",
       "mediaType": "movie",
-      "title": "Oasis",
+      "title": "오아시스",
       "releaseDate": "2002",
       "externalIds": {
-        "letterboxd": "oasis"
+        "letterboxd": "oasis",
+        "imdb": "tt0320193",
+        "tmdb": "26955"
       },
       "awardYear": 2002,
       "winner": "이창동",
@@ -2233,7 +2561,9 @@
       "title": "House of Fools",
       "releaseDate": "2002",
       "externalIds": {
-        "letterboxd": "house-of-fools"
+        "letterboxd": "house-of-fools",
+        "imdb": "tt0332605",
+        "tmdb": "72996"
       },
       "awardYear": 2002,
       "winner": "안드레이 콘찰롭스키",
@@ -2245,7 +2575,9 @@
       "title": "A Journey Called Love",
       "releaseDate": "2002",
       "externalIds": {
-        "letterboxd": "a-journey-called-love"
+        "letterboxd": "a-journey-called-love",
+        "imdb": "tt0296145",
+        "tmdb": "64389"
       },
       "awardYear": 2002,
       "winner": "스테파노 아코르시",
@@ -2257,7 +2589,9 @@
       "title": "파 프롬 헤븐",
       "releaseDate": "2002",
       "externalIds": {
-        "letterboxd": "far-from-heaven"
+        "letterboxd": "far-from-heaven",
+        "imdb": "tt0297884",
+        "tmdb": "10712"
       },
       "awardYear": 2002,
       "winner": "줄리앤 무어",
@@ -2270,7 +2604,9 @@
       "title": "이 투 마마",
       "releaseDate": "2001",
       "externalIds": {
-        "letterboxd": "y-tu-mama-tambien"
+        "letterboxd": "y-tu-mama-tambien",
+        "imdb": "tt0245574",
+        "tmdb": "1391"
       },
       "awardYear": 2001,
       "winner": "알폰소 쿠아론 & 카를로스 쿠아론",
@@ -2283,7 +2619,9 @@
       "title": "몬순 웨딩",
       "releaseDate": "2001",
       "externalIds": {
-        "letterboxd": "monsoon-wedding"
+        "letterboxd": "monsoon-wedding",
+        "imdb": "tt0265343",
+        "tmdb": "480"
       },
       "awardYear": 2001,
       "winner": "미라 네어",
@@ -2296,7 +2634,9 @@
       "title": "이 투 마마",
       "releaseDate": "2001",
       "externalIds": {
-        "letterboxd": "y-tu-mama-tambien"
+        "letterboxd": "y-tu-mama-tambien",
+        "imdb": "tt0245574",
+        "tmdb": "1391"
       },
       "awardYear": 2001,
       "winner": "가엘 가르시아 베르날 & 디에고 루나",
@@ -2309,7 +2649,9 @@
       "title": "The Navigators",
       "releaseDate": "2001",
       "externalIds": {
-        "letterboxd": "the-navigators"
+        "letterboxd": "the-navigators",
+        "imdb": "tt0279977",
+        "tmdb": "35824"
       },
       "awardYear": 2001,
       "winner": "켄 로치",
@@ -2321,7 +2663,9 @@
       "title": "Dog Days",
       "releaseDate": "2001",
       "externalIds": {
-        "letterboxd": "dog-days"
+        "letterboxd": "dog-days",
+        "imdb": "tt0290661",
+        "tmdb": "9025"
       },
       "awardYear": 2001,
       "winner": "울리히 자이들",
@@ -2333,7 +2677,9 @@
       "title": "Light of My Eyes",
       "releaseDate": "2001",
       "externalIds": {
-        "letterboxd": "light-of-my-eyes"
+        "letterboxd": "light-of-my-eyes",
+        "imdb": "tt0282701",
+        "tmdb": "46098"
       },
       "awardYear": 2001,
       "winner": "루이지 로 카시오",
@@ -2345,7 +2691,9 @@
       "title": "Light of My Eyes",
       "releaseDate": "2001",
       "externalIds": {
-        "letterboxd": "light-of-my-eyes"
+        "letterboxd": "light-of-my-eyes",
+        "imdb": "tt0282701",
+        "tmdb": "46098"
       },
       "awardYear": 2001,
       "winner": "산드라 체카렐리",
@@ -2354,10 +2702,12 @@
     {
       "id": "venice-best-screenplay-2000-one-hundred-steps-3",
       "mediaType": "movie",
-      "title": "One Hundred Steps",
+      "title": "백번의 걸음",
       "releaseDate": "2000",
       "externalIds": {
-        "letterboxd": "one-hundred-steps"
+        "letterboxd": "one-hundred-steps",
+        "imdb": "tt0238891",
+        "tmdb": "29458"
       },
       "awardYear": 2000,
       "winner": "클라우디오 파바, 마르코 툴리오 지오르다나 & 모니카 자펠리",
@@ -2369,7 +2719,9 @@
       "title": "써클",
       "releaseDate": "2000",
       "externalIds": {
-        "letterboxd": "the-circle"
+        "letterboxd": "the-circle",
+        "imdb": "tt0255094",
+        "tmdb": "13898"
       },
       "awardYear": 2000,
       "winner": "자파르 파나히",
@@ -2382,7 +2734,9 @@
       "title": "Liam",
       "releaseDate": "2000",
       "externalIds": {
-        "letterboxd": "liam"
+        "letterboxd": "liam",
+        "imdb": "tt0255321",
+        "tmdb": "48834"
       },
       "awardYear": 2000,
       "winner": "메간 번즈",
@@ -2406,7 +2760,9 @@
       "title": "비포 나잇 폴스",
       "releaseDate": "2000",
       "externalIds": {
-        "letterboxd": "before-night-falls"
+        "letterboxd": "before-night-falls",
+        "imdb": "tt0247196",
+        "tmdb": "5001"
       },
       "awardYear": 2000,
       "winner": "줄리언 슈나벨",
@@ -2419,7 +2775,9 @@
       "title": "비포 나잇 폴스",
       "releaseDate": "2000",
       "externalIds": {
-        "letterboxd": "before-night-falls"
+        "letterboxd": "before-night-falls",
+        "imdb": "tt0247196",
+        "tmdb": "5001"
       },
       "awardYear": 2000,
       "winner": "하비에르 바르뎀",
@@ -2432,7 +2790,9 @@
       "title": "The Goddess of 1967",
       "releaseDate": "2000",
       "externalIds": {
-        "letterboxd": "the-goddess-of-1967"
+        "letterboxd": "the-goddess-of-1967",
+        "imdb": "tt0255195",
+        "tmdb": "46226"
       },
       "awardYear": 2000,
       "winner": "로즈 번",
@@ -2444,7 +2804,9 @@
       "title": "책상 서랍 속의 동화",
       "releaseDate": "1999",
       "externalIds": {
-        "letterboxd": "not-one-less"
+        "letterboxd": "not-one-less",
+        "imdb": "tt0209189",
+        "tmdb": "36210"
       },
       "awardYear": 1999,
       "winner": "장이머우",
@@ -2454,10 +2816,12 @@
     {
       "id": "venice-best-director-1999-the-wind-will-carry-us-3",
       "mediaType": "movie",
-      "title": "The Wind Will Carry Us",
+      "title": "바람이 우리를 데려다 주리라",
       "releaseDate": "1999",
       "externalIds": {
-        "letterboxd": "the-wind-will-carry-us"
+        "letterboxd": "the-wind-will-carry-us",
+        "imdb": "tt0209463",
+        "tmdb": "43423"
       },
       "awardYear": 1999,
       "winner": "아바스 키아로스타미",
@@ -2466,10 +2830,12 @@
     {
       "id": "venice-grand-jury-prize-1999-the-wind-will-carry-us-39",
       "mediaType": "movie",
-      "title": "The Wind Will Carry Us",
+      "title": "바람이 우리를 데려다 주리라",
       "releaseDate": "1999",
       "externalIds": {
-        "letterboxd": "the-wind-will-carry-us"
+        "letterboxd": "the-wind-will-carry-us",
+        "imdb": "tt0209463",
+        "tmdb": "43423"
       },
       "awardYear": 1999,
       "winner": "아바스 키아로스타미",
@@ -2478,10 +2844,12 @@
     {
       "id": "venice-best-actor-1999-topsy-turvy-47",
       "mediaType": "movie",
-      "title": "Topsy-Turvy",
+      "title": "뒤죽박죽",
       "releaseDate": "1999",
       "externalIds": {
-        "letterboxd": "topsy-turvy"
+        "letterboxd": "topsy-turvy",
+        "imdb": "tt0151568",
+        "tmdb": "46435"
       },
       "awardYear": 1999,
       "winner": "짐 브로드벤트",
@@ -2490,10 +2858,12 @@
     {
       "id": "venice-best-actress-1999-an-affair-of-love-48",
       "mediaType": "movie",
-      "title": "An Affair of Love",
+      "title": "포르노그래픽 어페어",
       "releaseDate": "1999",
       "externalIds": {
-        "letterboxd": "an-affair-of-love"
+        "letterboxd": "an-affair-of-love",
+        "imdb": "tt0204709",
+        "tmdb": "46991"
       },
       "awardYear": 1999,
       "winner": "나탈리 바이",
@@ -2502,10 +2872,12 @@
     {
       "id": "venice-golden-lion-1998-the-way-we-laughed-42",
       "mediaType": "movie",
-      "title": "The Way We Laughed",
+      "title": "우리가 웃는 법",
       "releaseDate": "1998",
       "externalIds": {
-        "letterboxd": "the-way-we-laughed"
+        "letterboxd": "the-way-we-laughed",
+        "imdb": "tt0139951",
+        "tmdb": "58098"
       },
       "awardYear": 1998,
       "winner": "잔니 아멜리오",
@@ -2517,7 +2889,9 @@
       "title": "Siddhartha",
       "releaseDate": "1998",
       "externalIds": {
-        "letterboxd": "siddhartha"
+        "letterboxd": "siddhartha",
+        "imdb": "tt0070689",
+        "tmdb": "60595"
       },
       "awardYear": 1998,
       "winner": "니콜로 센니",
@@ -2529,7 +2903,9 @@
       "title": "The Pear Tree",
       "releaseDate": "1998",
       "externalIds": {
-        "letterboxd": "the-pear-tree"
+        "letterboxd": "the-pear-tree",
+        "imdb": "tt0187809",
+        "tmdb": "165911"
       },
       "awardYear": 1998,
       "winner": "다리우시 메흐르주이",
@@ -2541,7 +2917,8 @@
       "title": "Next Stop Paradise",
       "releaseDate": "1998",
       "externalIds": {
-        "letterboxd": "next-stop-paradise"
+        "letterboxd": "next-stop-paradise",
+        "imdb": "tt0151479"
       },
       "awardYear": 1998,
       "winner": "루치안 핀틸리에",
@@ -2553,7 +2930,9 @@
       "title": "Hurlyburly",
       "releaseDate": "1998",
       "externalIds": {
-        "letterboxd": "hurlyburly"
+        "letterboxd": "hurlyburly",
+        "imdb": "tt0119336",
+        "tmdb": "24525"
       },
       "awardYear": 1998,
       "winner": "숀 펜",
@@ -2565,7 +2944,9 @@
       "title": "방돔 광장",
       "releaseDate": "1998",
       "externalIds": {
-        "letterboxd": "place-vendome"
+        "letterboxd": "place-vendome",
+        "imdb": "tt0119901",
+        "tmdb": "33799"
       },
       "awardYear": 1998,
       "winner": "카트린 드뇌브",
@@ -2578,7 +2959,9 @@
       "title": "하나비",
       "releaseDate": "1997",
       "externalIds": {
-        "letterboxd": "hana-bi"
+        "letterboxd": "hana-bi",
+        "imdb": "tt0119250",
+        "tmdb": "5910"
       },
       "awardYear": 1997,
       "winner": "기타노 다케시",
@@ -2591,7 +2974,9 @@
       "title": "Ovosodo",
       "releaseDate": "1997",
       "externalIds": {
-        "letterboxd": "ovosodo"
+        "letterboxd": "ovosodo",
+        "imdb": "tt0122648",
+        "tmdb": "48254"
       },
       "awardYear": 1997,
       "winner": "파올로 비르치",
@@ -2600,10 +2985,12 @@
     {
       "id": "venice-best-actor-1997-one-night-stand-45",
       "mediaType": "movie",
-      "title": "One Night Stand",
+      "title": "원 나이트 스탠드",
       "releaseDate": "1997",
       "externalIds": {
-        "letterboxd": "one-night-stand"
+        "letterboxd": "one-night-stand",
+        "imdb": "tt0119832",
+        "tmdb": "12616"
       },
       "awardYear": 1997,
       "winner": "웨슬리 스나이프스",
@@ -2615,7 +3002,9 @@
       "title": "Niagara, Niagara",
       "releaseDate": "1997",
       "externalIds": {
-        "letterboxd": "niagara-niagara"
+        "letterboxd": "niagara-niagara",
+        "imdb": "tt0119780",
+        "tmdb": "53092"
       },
       "awardYear": 1997,
       "winner": "로빈 튜니",
@@ -2627,7 +3016,9 @@
       "title": "마이클 콜린스",
       "releaseDate": "1996",
       "externalIds": {
-        "letterboxd": "michael-collins"
+        "letterboxd": "michael-collins",
+        "imdb": "tt0117039",
+        "tmdb": "1770"
       },
       "awardYear": 1996,
       "winner": "닐 조던",
@@ -2640,7 +3031,9 @@
       "title": "Brigands",
       "releaseDate": "1996",
       "externalIds": {
-        "letterboxd": "brigands"
+        "letterboxd": "brigands",
+        "imdb": "tt0115755",
+        "tmdb": "48012"
       },
       "awardYear": 1996,
       "winner": "오타르 이오셀리아니",
@@ -2652,7 +3045,9 @@
       "title": "마이클 콜린스",
       "releaseDate": "1996",
       "externalIds": {
-        "letterboxd": "michael-collins"
+        "letterboxd": "michael-collins",
+        "imdb": "tt0117039",
+        "tmdb": "1770"
       },
       "awardYear": 1996,
       "winner": "리엄 니슨",
@@ -2662,10 +3057,12 @@
     {
       "id": "venice-best-actress-1996-ponette-45",
       "mediaType": "movie",
-      "title": "Ponette",
+      "title": "뽀네뜨",
       "releaseDate": "1996",
       "externalIds": {
-        "letterboxd": "ponette"
+        "letterboxd": "ponette",
+        "imdb": "tt0117359",
+        "tmdb": "38523"
       },
       "awardYear": 1996,
       "winner": "빅투아르 티비솔",
@@ -2677,7 +3074,9 @@
       "title": "씨클로",
       "releaseDate": "1995",
       "externalIds": {
-        "letterboxd": "cyclo"
+        "letterboxd": "cyclo",
+        "imdb": "tt0112767",
+        "tmdb": "36266"
       },
       "awardYear": 1995,
       "winner": "트란 안 훙",
@@ -2690,7 +3089,9 @@
       "title": "God's Comedy",
       "releaseDate": "1995",
       "externalIds": {
-        "letterboxd": "god-s-comedy"
+        "letterboxd": "god-s-comedy",
+        "imdb": "tt0112710",
+        "tmdb": "49974"
       },
       "awardYear": 1995,
       "winner": "주앙 세자르 몬테이루",
@@ -2699,10 +3100,12 @@
     {
       "id": "venice-grand-jury-prize-1995-the-star-maker-35",
       "mediaType": "movie",
-      "title": "The Star Maker",
+      "title": "스타 메이커",
       "releaseDate": "1995",
       "externalIds": {
-        "letterboxd": "the-star-maker"
+        "letterboxd": "the-star-maker",
+        "imdb": "tt0114808",
+        "tmdb": "37975"
       },
       "awardYear": 1995,
       "winner": "주세페 토르나토레",
@@ -2714,7 +3117,9 @@
       "title": "Deathmaker",
       "releaseDate": "1995",
       "externalIds": {
-        "letterboxd": "deathmaker"
+        "letterboxd": "deathmaker",
+        "imdb": "tt0114704",
+        "tmdb": "1484"
       },
       "awardYear": 1995,
       "winner": "괴츠 게오르게",
@@ -2723,10 +3128,12 @@
     {
       "id": "venice-best-actress-1995-la-ceremonie-44",
       "mediaType": "movie",
-      "title": "La Cérémonie",
+      "title": "의식",
       "releaseDate": "1995",
       "externalIds": {
-        "letterboxd": "la-ceremonie"
+        "letterboxd": "la-ceremonie",
+        "imdb": "tt0112769",
+        "tmdb": "1802"
       },
       "awardYear": 1995,
       "winner": "상드린 보네르 & 이자벨 위페르",
@@ -2738,7 +3145,9 @@
       "title": "비포 더 레인",
       "releaseDate": "1994",
       "externalIds": {
-        "letterboxd": "before-the-rain"
+        "letterboxd": "before-the-rain",
+        "imdb": "tt0110882",
+        "tmdb": "19155"
       },
       "awardYear": 1994,
       "winner": "밀초 만체프스키",
@@ -2751,7 +3160,9 @@
       "title": "애정만세",
       "releaseDate": "1994",
       "externalIds": {
-        "letterboxd": "vive-l-amour"
+        "letterboxd": "vive-l-amour",
+        "imdb": "tt0109066",
+        "tmdb": "11985"
       },
       "awardYear": 1994,
       "winner": "차이밍량",
@@ -2761,10 +3172,12 @@
     {
       "id": "venice-grand-jury-prize-1994-natural-born-killers-33",
       "mediaType": "movie",
-      "title": "Natural Born Killers",
+      "title": "올리버 스톤의 킬러",
       "releaseDate": "1994",
       "externalIds": {
-        "letterboxd": "natural-born-killers"
+        "letterboxd": "natural-born-killers",
+        "imdb": "tt0110632",
+        "tmdb": "241"
       },
       "awardYear": 1994,
       "winner": "올리버 스톤",
@@ -2773,10 +3186,12 @@
     {
       "id": "venice-best-actor-1994-in-the-heat-of-the-sun-42",
       "mediaType": "movie",
-      "title": "In the Heat of the Sun",
+      "title": "햇빛 쏟아지던 날들",
       "releaseDate": "1994",
       "externalIds": {
-        "letterboxd": "in-the-heat-of-the-sun"
+        "letterboxd": "in-the-heat-of-the-sun",
+        "imdb": "tt0111786",
+        "tmdb": "161285"
       },
       "awardYear": 1994,
       "winner": "샤위",
@@ -2798,10 +3213,12 @@
     {
       "id": "venice-golden-lion-1993-short-cuts-35",
       "mediaType": "movie",
-      "title": "숏 컷",
+      "title": "숏컷",
       "releaseDate": "1993",
       "externalIds": {
-        "letterboxd": "short-cuts"
+        "letterboxd": "short-cuts",
+        "imdb": "tt0108122",
+        "tmdb": "695"
       },
       "awardYear": 1993,
       "winner": "로버트 올트먼",
@@ -2814,7 +3231,9 @@
       "title": "세 가지 색: 블루",
       "releaseDate": "1993",
       "externalIds": {
-        "letterboxd": "three-colours-blue"
+        "letterboxd": "three-colours-blue",
+        "imdb": "tt0108394",
+        "tmdb": "108"
       },
       "awardYear": 1993,
       "winner": "크시슈토프 키에실로프스키",
@@ -2827,7 +3246,9 @@
       "title": "Bad Boy Bubby",
       "releaseDate": "1993",
       "externalIds": {
-        "letterboxd": "bad-boy-bubby"
+        "letterboxd": "bad-boy-bubby",
+        "imdb": "tt0106341",
+        "tmdb": "14135"
       },
       "awardYear": 1993,
       "winner": "롤프 드 히어",
@@ -2839,7 +3260,9 @@
       "title": "A Soul Split in Two",
       "releaseDate": "1993",
       "externalIds": {
-        "letterboxd": "a-soul-split-in-two"
+        "letterboxd": "a-soul-split-in-two",
+        "imdb": "tt0106286",
+        "tmdb": "203968"
       },
       "awardYear": 1993,
       "winner": "파브리치오 벤티볼리오",
@@ -2851,7 +3274,9 @@
       "title": "세 가지 색: 블루",
       "releaseDate": "1993",
       "externalIds": {
-        "letterboxd": "three-colours-blue"
+        "letterboxd": "three-colours-blue",
+        "imdb": "tt0108394",
+        "tmdb": "108"
       },
       "awardYear": 1993,
       "winner": "쥘리에트 비노슈",
@@ -2864,7 +3289,9 @@
       "title": "귀주 이야기",
       "releaseDate": "1992",
       "externalIds": {
-        "letterboxd": "the-story-of-qiu-ju"
+        "letterboxd": "the-story-of-qiu-ju",
+        "imdb": "tt0105197",
+        "tmdb": "38143"
       },
       "awardYear": 1992,
       "winner": "장이머우",
@@ -2877,7 +3304,9 @@
       "title": "Death of a Neapolitan Mathematician",
       "releaseDate": "1992",
       "externalIds": {
-        "letterboxd": "death-of-a-neapolitan-mathematician"
+        "letterboxd": "death-of-a-neapolitan-mathematician",
+        "imdb": "tt0104918",
+        "tmdb": "59577"
       },
       "awardYear": 1992,
       "winner": "마리오 마르토네",
@@ -2889,7 +3318,9 @@
       "title": "글렌게리 글렌 로스",
       "releaseDate": "1992",
       "externalIds": {
-        "letterboxd": "glengarry-glen-ross"
+        "letterboxd": "glengarry-glen-ross",
+        "imdb": "tt0104348",
+        "tmdb": "9504"
       },
       "awardYear": 1992,
       "winner": "잭 레먼",
@@ -2902,7 +3333,9 @@
       "title": "귀주 이야기",
       "releaseDate": "1992",
       "externalIds": {
-        "letterboxd": "the-story-of-qiu-ju"
+        "letterboxd": "the-story-of-qiu-ju",
+        "imdb": "tt0105197",
+        "tmdb": "38143"
       },
       "awardYear": 1992,
       "winner": "공리",
@@ -2912,10 +3345,12 @@
     {
       "id": "venice-golden-lion-1991-close-to-eden-33",
       "mediaType": "movie",
-      "title": "Close to Eden",
+      "title": "우르가",
       "releaseDate": "1991",
       "externalIds": {
-        "letterboxd": "close-to-eden"
+        "letterboxd": "close-to-eden",
+        "imdb": "tt0103176",
+        "tmdb": "36346"
       },
       "awardYear": 1991,
       "winner": "니키타 미할코프",
@@ -2927,7 +3362,9 @@
       "title": "The Divine Comedy",
       "releaseDate": "1991",
       "externalIds": {
-        "letterboxd": "the-divine-comedy"
+        "letterboxd": "the-divine-comedy",
+        "imdb": "tt0101739",
+        "tmdb": "104482"
       },
       "awardYear": 1991,
       "winner": "마노엘 드 올리베이라",
@@ -2939,7 +3376,9 @@
       "title": "아이다호",
       "releaseDate": "1991",
       "externalIds": {
-        "letterboxd": "my-own-private-idaho"
+        "letterboxd": "my-own-private-idaho",
+        "imdb": "tt0102494",
+        "tmdb": "468"
       },
       "awardYear": 1991,
       "winner": "리버 피닉스",
@@ -2952,7 +3391,9 @@
       "title": "에드워드 2세",
       "releaseDate": "1991",
       "externalIds": {
-        "letterboxd": "edward-ii"
+        "letterboxd": "edward-ii",
+        "imdb": "tt0101798",
+        "tmdb": "43654"
       },
       "awardYear": 1991,
       "winner": "틸다 스윈턴",
@@ -2962,10 +3403,12 @@
     {
       "id": "venice-golden-lion-1990-rosencrantz-guildenstern-are-dead-32",
       "mediaType": "movie",
-      "title": "Rosencrantz & Guildenstern Are Dead",
+      "title": "로젠크란츠와 길덴스턴은 죽었다",
       "releaseDate": "1990",
       "externalIds": {
-        "letterboxd": "rosencrantz-guildenstern-are-dead"
+        "letterboxd": "rosencrantz-guildenstern-are-dead",
+        "imdb": "tt0100519",
+        "tmdb": "18971"
       },
       "awardYear": 1990,
       "winner": "톰 스토파드",
@@ -2977,7 +3420,9 @@
       "title": "좋은 친구들",
       "releaseDate": "1990",
       "externalIds": {
-        "letterboxd": "goodfellas"
+        "letterboxd": "goodfellas",
+        "imdb": "tt0099685",
+        "tmdb": "769"
       },
       "awardYear": 1990,
       "winner": "마틴 스코세이지",
@@ -2987,10 +3432,12 @@
     {
       "id": "venice-grand-jury-prize-1990-an-angel-at-my-table-29",
       "mediaType": "movie",
-      "title": "An Angel at My Table",
+      "title": "내 책상 위의 천사",
       "releaseDate": "1990",
       "externalIds": {
-        "letterboxd": "an-angel-at-my-table"
+        "letterboxd": "an-angel-at-my-table",
+        "imdb": "tt0099040",
+        "tmdb": "2891"
       },
       "awardYear": 1990,
       "winner": "제인 캠피언",
@@ -3002,7 +3449,9 @@
       "title": "The Only Witness",
       "releaseDate": "1990",
       "externalIds": {
-        "letterboxd": "the-only-witness"
+        "letterboxd": "the-only-witness",
+        "imdb": "tt0389976",
+        "tmdb": "648877"
       },
       "awardYear": 1990,
       "winner": "올레크 보리소프",
@@ -3011,10 +3460,12 @@
     {
       "id": "venice-best-actress-1990-the-moon-in-the-mirror-39",
       "mediaType": "movie",
-      "title": "The Moon in the Mirror",
+      "title": "거울 속의 달",
       "releaseDate": "1990",
       "externalIds": {
-        "letterboxd": "the-moon-in-the-mirror"
+        "letterboxd": "the-moon-in-the-mirror",
+        "imdb": "tt0100075",
+        "tmdb": "110933"
       },
       "awardYear": 1990,
       "winner": "글로리아 뮌히마이어",
@@ -3026,7 +3477,9 @@
       "title": "비정성시",
       "releaseDate": "1989",
       "externalIds": {
-        "letterboxd": "a-city-of-sadness"
+        "letterboxd": "a-city-of-sadness",
+        "imdb": "tt0096908",
+        "tmdb": "49982"
       },
       "awardYear": 1989,
       "winner": "허우샤오셴",
@@ -3039,7 +3492,9 @@
       "title": "And Then There Was Light",
       "releaseDate": "1989",
       "externalIds": {
-        "letterboxd": "and-then-there-was-light"
+        "letterboxd": "and-then-there-was-light",
+        "imdb": "tt0097297",
+        "tmdb": "203986"
       },
       "awardYear": 1989,
       "winner": "오타르 이오셀리아니",
@@ -3051,7 +3506,9 @@
       "title": "What Time Is It?",
       "releaseDate": "1989",
       "externalIds": {
-        "letterboxd": "what-time-is-it"
+        "letterboxd": "what-time-is-it",
+        "imdb": "tt0097051",
+        "tmdb": "58187"
       },
       "awardYear": 1989,
       "winner": "마르첼로 마스트로얀니 & 마시모 트로이시",
@@ -3063,7 +3520,9 @@
       "title": "She's Been Away",
       "releaseDate": "1989",
       "externalIds": {
-        "letterboxd": "she-s-been-away"
+        "letterboxd": "she-s-been-away",
+        "imdb": "tt0098307",
+        "tmdb": "206364"
       },
       "awardYear": 1989,
       "winner": "페기 애슈크로프트 & 제럴딘 제임스",
@@ -3072,10 +3531,12 @@
     {
       "id": "venice-golden-lion-1988-the-legend-of-the-holy-drinker-30",
       "mediaType": "movie",
-      "title": "The Legend of the Holy Drinker",
+      "title": "영험한 애주가의 전설",
       "releaseDate": "1988",
       "externalIds": {
-        "letterboxd": "the-legend-of-the-holy-drinker"
+        "letterboxd": "the-legend-of-the-holy-drinker",
+        "imdb": "tt0095513",
+        "tmdb": "54990"
       },
       "awardYear": 1988,
       "winner": "에르만노 올미",
@@ -3087,7 +3548,9 @@
       "title": "Camp de Thiaroye",
       "releaseDate": "1988",
       "externalIds": {
-        "letterboxd": "camp-de-thiaroye"
+        "letterboxd": "camp-de-thiaroye",
+        "imdb": "tt0092716",
+        "tmdb": "103203"
       },
       "awardYear": 1988,
       "winner": "우스만 셈벤 & 티에르노 파티 소우",
@@ -3096,10 +3559,12 @@
     {
       "id": "venice-best-actor-1988-the-legend-of-the-holy-drinker-36",
       "mediaType": "movie",
-      "title": "The Legend of the Holy Drinker",
+      "title": "영험한 애주가의 전설",
       "releaseDate": "1988",
       "externalIds": {
-        "letterboxd": "the-legend-of-the-holy-drinker"
+        "letterboxd": "the-legend-of-the-holy-drinker",
+        "imdb": "tt0095513",
+        "tmdb": "54990"
       },
       "awardYear": 1988,
       "winner": "돈 아미치",
@@ -3124,7 +3589,9 @@
       "title": "굿바이 칠드런",
       "releaseDate": "1987",
       "externalIds": {
-        "letterboxd": "au-revoir-les-enfants"
+        "letterboxd": "au-revoir-les-enfants",
+        "imdb": "tt0092593",
+        "tmdb": "1786"
       },
       "awardYear": 1987,
       "winner": "루이 말",
@@ -3137,7 +3604,9 @@
       "title": "Hip Hip Hurrah!",
       "releaseDate": "1987",
       "externalIds": {
-        "letterboxd": "hip-hip-hurrah"
+        "letterboxd": "hip-hip-hurrah",
+        "imdb": "tt0093194",
+        "tmdb": "128900"
       },
       "awardYear": 1987,
       "winner": "셸 그레데",
@@ -3146,10 +3615,12 @@
     {
       "id": "venice-best-actor-1987-maurice-35",
       "mediaType": "movie",
-      "title": "Maurice",
+      "title": "모리스",
       "releaseDate": "1987",
       "externalIds": {
-        "letterboxd": "maurice"
+        "letterboxd": "maurice",
+        "imdb": "tt0093512",
+        "tmdb": "26371"
       },
       "awardYear": 1987,
       "winner": "휴 그랜트 & 제임스 윌비",
@@ -3158,10 +3629,12 @@
     {
       "id": "venice-best-actress-1987-the-surrogate-woman-36",
       "mediaType": "movie",
-      "title": "The Surrogate Woman",
+      "title": "씨받이",
       "releaseDate": "1987",
       "externalIds": {
-        "letterboxd": "the-surrogate-woman"
+        "letterboxd": "the-surrogate-woman",
+        "imdb": "tt0091953",
+        "tmdb": "204051"
       },
       "awardYear": 1987,
       "winner": "강수연",
@@ -3173,7 +3646,9 @@
       "title": "녹색 광선",
       "releaseDate": "1986",
       "externalIds": {
-        "letterboxd": "the-green-ray"
+        "letterboxd": "the-green-ray",
+        "imdb": "tt0091830",
+        "tmdb": "54898"
       },
       "awardYear": 1986,
       "winner": "에릭 로메르",
@@ -3186,7 +3661,9 @@
       "title": "A Tale of Love",
       "releaseDate": "1986",
       "externalIds": {
-        "letterboxd": "a-tale-of-love"
+        "letterboxd": "a-tale-of-love",
+        "imdb": "tt0092017",
+        "tmdb": "204130"
       },
       "awardYear": 1986,
       "winner": "프란체스코 마셀리",
@@ -3198,7 +3675,9 @@
       "title": "Wild Pigeon",
       "releaseDate": "1986",
       "externalIds": {
-        "letterboxd": "wild-pigeon"
+        "letterboxd": "wild-pigeon",
+        "imdb": "tt0090845",
+        "tmdb": "143119"
       },
       "awardYear": 1986,
       "winner": "세르게이 솔로비요프",
@@ -3210,7 +3689,9 @@
       "title": "Christmas Present",
       "releaseDate": "1986",
       "externalIds": {
-        "letterboxd": "christmas-present"
+        "letterboxd": "christmas-present",
+        "imdb": "tt0091837",
+        "tmdb": "61218"
       },
       "awardYear": 1986,
       "winner": "카를로 델레 피아네",
@@ -3222,7 +3703,9 @@
       "title": "A Tale of Love",
       "releaseDate": "1986",
       "externalIds": {
-        "letterboxd": "a-tale-of-love"
+        "letterboxd": "a-tale-of-love",
+        "imdb": "tt0092017",
+        "tmdb": "204130"
       },
       "awardYear": 1986,
       "winner": "발레리아 골리노",
@@ -3231,10 +3714,12 @@
     {
       "id": "venice-golden-lion-1985-vagabond-27",
       "mediaType": "movie",
-      "title": "Vagabond",
+      "title": "방랑자",
       "releaseDate": "1985",
       "externalIds": {
-        "letterboxd": "vagabond"
+        "letterboxd": "vagabond",
+        "imdb": "tt0089960",
+        "tmdb": "44018"
       },
       "awardYear": 1985,
       "winner": "아녜스 바르다",
@@ -3243,10 +3728,12 @@
     {
       "id": "venice-grand-jury-prize-1985-tangos-the-exile-of-gardel-23",
       "mediaType": "movie",
-      "title": "Tangos, the Exile of Gardel",
+      "title": "가르델의 망명",
       "releaseDate": "1985",
       "externalIds": {
-        "letterboxd": "tangos-the-exile-of-gardel"
+        "letterboxd": "tangos-the-exile-of-gardel",
+        "imdb": "tt0090125",
+        "tmdb": "182469"
       },
       "awardYear": 1985,
       "winner": "페르난도 솔라나스",
@@ -3270,7 +3757,9 @@
       "title": "A Year of the Quiet Sun",
       "releaseDate": "1984",
       "externalIds": {
-        "letterboxd": "a-year-of-the-quiet-sun"
+        "letterboxd": "a-year-of-the-quiet-sun",
+        "imdb": "tt0088009",
+        "tmdb": "42096"
       },
       "awardYear": 1984,
       "winner": "크시슈토프 자누시",
@@ -3282,7 +3771,9 @@
       "title": "Favorites of the Moon",
       "releaseDate": "1984",
       "externalIds": {
-        "letterboxd": "favorites-of-the-moon"
+        "letterboxd": "favorites-of-the-moon",
+        "imdb": "tt0087246",
+        "tmdb": "47450"
       },
       "awardYear": 1984,
       "winner": "오타르 이오셀리아니",
@@ -3294,7 +3785,9 @@
       "title": "Paar",
       "releaseDate": "1984",
       "externalIds": {
-        "letterboxd": "paar"
+        "letterboxd": "paar",
+        "imdb": "tt0087868",
+        "tmdb": "204146"
       },
       "awardYear": 1984,
       "winner": "나세루딘 샤",
@@ -3306,7 +3799,9 @@
       "title": "Full Moon in Paris",
       "releaseDate": "1984",
       "externalIds": {
-        "letterboxd": "full-moon-in-paris"
+        "letterboxd": "full-moon-in-paris",
+        "imdb": "tt0087821",
+        "tmdb": "27102"
       },
       "awardYear": 1984,
       "winner": "파스칼 오지에",
@@ -3315,10 +3810,12 @@
     {
       "id": "venice-golden-lion-1983-first-name-carmen-25",
       "mediaType": "movie",
-      "title": "First Name: Carmen",
+      "title": "미녀 갱 카르멘",
       "releaseDate": "1983",
       "externalIds": {
-        "letterboxd": "first-name-carmen"
+        "letterboxd": "first-name-carmen",
+        "imdb": "tt0086153",
+        "tmdb": "32689"
       },
       "awardYear": 1983,
       "winner": "장뤽 고다르",
@@ -3330,7 +3827,9 @@
       "title": "Biquefarre",
       "releaseDate": "1983",
       "externalIds": {
-        "letterboxd": "biquefarre"
+        "letterboxd": "biquefarre",
+        "imdb": "tt0086968",
+        "tmdb": "146398"
       },
       "awardYear": 1983,
       "winner": "조르주 루키에",
@@ -3342,7 +3841,9 @@
       "title": "Streamers",
       "releaseDate": "1983",
       "externalIds": {
-        "letterboxd": "streamers"
+        "letterboxd": "streamers",
+        "imdb": "tt0086377",
+        "tmdb": "66487"
       },
       "awardYear": 1983,
       "winner": "가이 보이드, 조지 준자, 데이비드 앨런 그리어, 미첼 리히텐슈타인, 매튜 모딘 & 마이클 라이트",
@@ -3354,7 +3855,9 @@
       "title": "A Flash of Green",
       "releaseDate": "1983",
       "externalIds": {
-        "letterboxd": "a-flash-of-green"
+        "letterboxd": "a-flash-of-green",
+        "imdb": "tt0087267",
+        "tmdb": "102172"
       },
       "awardYear": 1983,
       "winner": "달링 레지티무스",
@@ -3363,10 +3866,12 @@
     {
       "id": "venice-golden-lion-1982-the-state-of-things-24",
       "mediaType": "movie",
-      "title": "The State of Things",
+      "title": "사물의 상태",
       "releaseDate": "1982",
       "externalIds": {
-        "letterboxd": "the-state-of-things"
+        "letterboxd": "the-state-of-things",
+        "imdb": "tt0084725",
+        "tmdb": "30363"
       },
       "awardYear": 1982,
       "winner": "빔 벤더스",
@@ -3378,7 +3883,9 @@
       "title": "Imperative",
       "releaseDate": "1982",
       "externalIds": {
-        "letterboxd": "imperative"
+        "letterboxd": "imperative",
+        "imdb": "tt0084123",
+        "tmdb": "204164"
       },
       "awardYear": 1982,
       "winner": "크시슈토프 자누시",
@@ -3390,7 +3897,9 @@
       "title": "Tempest",
       "releaseDate": "1982",
       "externalIds": {
-        "letterboxd": "tempest"
+        "letterboxd": "tempest",
+        "imdb": "tt0084776",
+        "tmdb": "48249"
       },
       "awardYear": 1982,
       "winner": "수잔 서랜던",
@@ -3399,10 +3908,12 @@
     {
       "id": "venice-golden-lion-1981-marianne-and-juliane-23",
       "mediaType": "movie",
-      "title": "Marianne and Juliane",
+      "title": "독일 자매",
       "releaseDate": "1981",
       "externalIds": {
-        "letterboxd": "marianne-and-juliane"
+        "letterboxd": "marianne-and-juliane",
+        "imdb": "tt0082081",
+        "tmdb": "42142"
       },
       "awardYear": 1981,
       "winner": "마르가레테 폰 트로타",
@@ -3414,7 +3925,9 @@
       "title": "They Don't Wear Black Tie",
       "releaseDate": "1981",
       "externalIds": {
-        "letterboxd": "they-don-t-wear-black-tie"
+        "letterboxd": "they-don-t-wear-black-tie",
+        "imdb": "tt0082317",
+        "tmdb": "203158"
       },
       "awardYear": 1981,
       "winner": "레온 히르스만",
@@ -3426,7 +3939,9 @@
       "title": "The German Sisters",
       "releaseDate": "1981",
       "externalIds": {
-        "letterboxd": "the-german-sisters"
+        "letterboxd": "the-german-sisters",
+        "imdb": "tt0082081",
+        "tmdb": "42142"
       },
       "awardYear": 1981,
       "winner": "바바라 수코바",
@@ -3435,10 +3950,12 @@
     {
       "id": "venice-golden-lion-1980-atlantic-city-21",
       "mediaType": "movie",
-      "title": "애틀랜틱 시티",
+      "title": "아틀란틱 시티",
       "releaseDate": "1980",
       "externalIds": {
-        "letterboxd": "atlantic-city"
+        "letterboxd": "atlantic-city",
+        "imdb": "tt0080388",
+        "tmdb": "23954"
       },
       "awardYear": 1980,
       "winner": "루이 말",
@@ -3451,7 +3968,9 @@
       "title": "글로리아",
       "releaseDate": "1980",
       "externalIds": {
-        "letterboxd": "gloria"
+        "letterboxd": "gloria",
+        "imdb": "tt0080798",
+        "tmdb": "10889"
       },
       "awardYear": 1980,
       "winner": "존 카사베츠",
@@ -3473,10 +3992,12 @@
     {
       "id": "venice-golden-lion-1968-artists-under-the-big-top-perplexed-20",
       "mediaType": "movie",
-      "title": "Artists Under the Big Top: Perplexed",
+      "title": "서커스단의 예술가들",
       "releaseDate": "1968",
       "externalIds": {
-        "letterboxd": "artists-under-the-big-top-perplexed"
+        "letterboxd": "artists-under-the-big-top-perplexed",
+        "imdb": "tt0062679",
+        "tmdb": "154582"
       },
       "awardYear": 1968,
       "winner": "알렉산더 클루게",
@@ -3488,7 +4009,9 @@
       "title": "Our Lady of the Turks",
       "releaseDate": "1968",
       "externalIds": {
-        "letterboxd": "our-lady-of-the-turks"
+        "letterboxd": "our-lady-of-the-turks",
+        "imdb": "tt0063366",
+        "tmdb": "59048"
       },
       "awardYear": 1968,
       "winner": "카르멜로 베네",
@@ -3500,7 +4023,9 @@
       "title": "Faces",
       "releaseDate": "1968",
       "externalIds": {
-        "letterboxd": "faces"
+        "letterboxd": "faces",
+        "imdb": "tt0062952",
+        "tmdb": "753"
       },
       "awardYear": 1968,
       "winner": "존 말리",
@@ -3512,7 +4037,9 @@
       "title": "테오레마",
       "releaseDate": "1968",
       "externalIds": {
-        "letterboxd": "teorema"
+        "letterboxd": "teorema",
+        "imdb": "tt0063678",
+        "tmdb": "5335"
       },
       "awardYear": 1968,
       "winner": "라우라 베티",
@@ -3525,7 +4052,9 @@
       "title": "세브린느",
       "releaseDate": "1967",
       "externalIds": {
-        "letterboxd": "belle-de-jour"
+        "letterboxd": "belle-de-jour",
+        "imdb": "tt0061395",
+        "tmdb": "649"
       },
       "awardYear": 1967,
       "winner": "루이스 부뉴엘",
@@ -3538,7 +4067,9 @@
       "title": "China Is Near",
       "releaseDate": "1967",
       "externalIds": {
-        "letterboxd": "china-is-near"
+        "letterboxd": "china-is-near",
+        "imdb": "tt0061483",
+        "tmdb": "49783"
       },
       "awardYear": 1967,
       "winner": "마르코 벨로키오",
@@ -3550,7 +4081,9 @@
       "title": "The Morning",
       "releaseDate": "1967",
       "externalIds": {
-        "letterboxd": "the-morning"
+        "letterboxd": "the-morning",
+        "imdb": "tt0061854",
+        "tmdb": "204175"
       },
       "awardYear": 1967,
       "winner": "류비샤 사마르지치",
@@ -3562,7 +4095,9 @@
       "title": "Dutchman",
       "releaseDate": "1967",
       "externalIds": {
-        "letterboxd": "dutchman"
+        "letterboxd": "dutchman",
+        "imdb": "tt0060358",
+        "tmdb": "66770"
       },
       "awardYear": 1967,
       "winner": "셜리 나이트",
@@ -3574,7 +4109,9 @@
       "title": "알제리 전투",
       "releaseDate": "1966",
       "externalIds": {
-        "letterboxd": "the-battle-of-algiers"
+        "letterboxd": "the-battle-of-algiers",
+        "imdb": "tt0058946",
+        "tmdb": "17295"
       },
       "awardYear": 1966,
       "winner": "질로 폰테코르보",
@@ -3587,7 +4124,9 @@
       "title": "Chappaqua",
       "releaseDate": "1966",
       "externalIds": {
-        "letterboxd": "chappaqua"
+        "letterboxd": "chappaqua",
+        "imdb": "tt0059025",
+        "tmdb": "33382"
       },
       "awardYear": 1966,
       "winner": "콘래드 룩스",
@@ -3599,7 +4138,9 @@
       "title": "Almost a Man",
       "releaseDate": "1966",
       "externalIds": {
-        "letterboxd": "almost-a-man"
+        "letterboxd": "almost-a-man",
+        "imdb": "tt0059850",
+        "tmdb": "204179"
       },
       "awardYear": 1966,
       "winner": "자크 페랭",
@@ -3608,10 +4149,12 @@
     {
       "id": "venice-best-actress-1966-the-first-teacher-28",
       "mediaType": "movie",
-      "title": "The First Teacher",
+      "title": "첫 번째 선생",
       "releaseDate": "1966",
       "externalIds": {
-        "letterboxd": "the-first-teacher"
+        "letterboxd": "the-first-teacher",
+        "imdb": "tt0059585",
+        "tmdb": "48676"
       },
       "awardYear": 1966,
       "winner": "나탈리야 아린바사로바",
@@ -3620,10 +4163,12 @@
     {
       "id": "venice-golden-lion-1965-sandra-17",
       "mediaType": "movie",
-      "title": "Sandra",
+      "title": "희미한 곰별자리",
       "releaseDate": "1965",
       "externalIds": {
-        "letterboxd": "sandra"
+        "letterboxd": "sandra",
+        "imdb": "tt0059856",
+        "tmdb": "92432"
       },
       "awardYear": 1965,
       "winner": "루키노 비스콘티",
@@ -3632,10 +4177,12 @@
     {
       "id": "venice-grand-jury-prize-1965-simon-of-the-desert-14",
       "mediaType": "movie",
-      "title": "Simon of the Desert",
+      "title": "시몬 오브 더 데저트",
       "releaseDate": "1965",
       "externalIds": {
-        "letterboxd": "simon-of-the-desert"
+        "letterboxd": "simon-of-the-desert",
+        "imdb": "tt0059719",
+        "tmdb": "36265"
       },
       "awardYear": 1965,
       "winner": "루이스 부뉴엘",
@@ -3644,10 +4191,12 @@
     {
       "id": "venice-best-actor-1965-red-beard-27",
       "mediaType": "movie",
-      "title": "Red Beard",
+      "title": "붉은 수염",
       "releaseDate": "1965",
       "externalIds": {
-        "letterboxd": "red-beard"
+        "letterboxd": "red-beard",
+        "imdb": "tt0058888",
+        "tmdb": "3780"
       },
       "awardYear": 1965,
       "winner": "미후네 도시로",
@@ -3659,7 +4208,9 @@
       "title": "Three Rooms in Manhattan",
       "releaseDate": "1965",
       "externalIds": {
-        "letterboxd": "three-rooms-in-manhattan"
+        "letterboxd": "three-rooms-in-manhattan",
+        "imdb": "tt0179492",
+        "tmdb": "147581"
       },
       "awardYear": 1965,
       "winner": "아니 지라르도",
@@ -3671,7 +4222,9 @@
       "title": "붉은 사막",
       "releaseDate": "1964",
       "externalIds": {
-        "letterboxd": "red-desert"
+        "letterboxd": "red-desert",
+        "imdb": "tt0058003",
+        "tmdb": "26638"
       },
       "awardYear": 1964,
       "winner": "미켈란젤로 안토니오니",
@@ -3681,10 +4234,12 @@
     {
       "id": "venice-grand-jury-prize-1964-the-gospel-according-to-st-matthew-13",
       "mediaType": "movie",
-      "title": "The Gospel According to St. Matthew",
+      "title": "마태복음",
       "releaseDate": "1964",
       "externalIds": {
-        "letterboxd": "the-gospel-according-to-st-matthew"
+        "letterboxd": "the-gospel-according-to-st-matthew",
+        "imdb": "tt0058715",
+        "tmdb": "24192"
       },
       "awardYear": 1964,
       "winner": "피에르 파올로 파솔리니",
@@ -3696,7 +4251,9 @@
       "title": "King and Country",
       "releaseDate": "1964",
       "externalIds": {
-        "letterboxd": "king-and-country"
+        "letterboxd": "king-and-country",
+        "imdb": "tt0058263",
+        "tmdb": "96394"
       },
       "awardYear": 1964,
       "winner": "톰 커트니",
@@ -3708,7 +4265,9 @@
       "title": "To Love",
       "releaseDate": "1964",
       "externalIds": {
-        "letterboxd": "to-love"
+        "letterboxd": "to-love",
+        "imdb": "tt0057861",
+        "tmdb": "204185"
       },
       "awardYear": 1964,
       "winner": "하리에트 안데르손",
@@ -3717,10 +4276,12 @@
     {
       "id": "venice-golden-lion-1963-hands-over-the-city-15",
       "mediaType": "movie",
-      "title": "Hands over the City",
+      "title": "도시 위에 군림하는 손",
       "releaseDate": "1963",
       "externalIds": {
-        "letterboxd": "hands-over-the-city"
+        "letterboxd": "hands-over-the-city",
+        "imdb": "tt0057286",
+        "tmdb": "58383"
       },
       "awardYear": 1963,
       "winner": "프란체스코 로시",
@@ -3729,10 +4290,12 @@
     {
       "id": "venice-grand-jury-prize-1963-the-fire-within-12",
       "mediaType": "movie",
-      "title": "The Fire Within",
+      "title": "도깨비불",
       "releaseDate": "1963",
       "externalIds": {
-        "letterboxd": "the-fire-within"
+        "letterboxd": "the-fire-within",
+        "imdb": "tt0057058",
+        "tmdb": "2593"
       },
       "awardYear": 1963,
       "winner": "루이 말",
@@ -3744,7 +4307,9 @@
       "title": "톰 존스의 화려한 모험",
       "releaseDate": "1963",
       "externalIds": {
-        "letterboxd": "tom-jones"
+        "letterboxd": "tom-jones",
+        "imdb": "tt0057590",
+        "tmdb": "5769"
       },
       "awardYear": 1963,
       "winner": "앨버트 피니",
@@ -3757,7 +4322,9 @@
       "title": "Muriel",
       "releaseDate": "1963",
       "externalIds": {
-        "letterboxd": "muriel"
+        "letterboxd": "muriel",
+        "imdb": "tt0057336",
+        "tmdb": "54563"
       },
       "awardYear": 1963,
       "winner": "델핀 세이리그",
@@ -3766,10 +4333,12 @@
     {
       "id": "venice-golden-lion-1962-family-diary-13",
       "mediaType": "movie",
-      "title": "Family Diary",
+      "title": "패밀리 다이어리",
       "releaseDate": "1962",
       "externalIds": {
-        "letterboxd": "family-diary"
+        "letterboxd": "family-diary",
+        "imdb": "tt0056966",
+        "tmdb": "80557"
       },
       "awardYear": 1962,
       "winner": "발레리오 추를리니",
@@ -3781,7 +4350,9 @@
       "title": "이반의 어린 시절",
       "releaseDate": "1962",
       "externalIds": {
-        "letterboxd": "ivan-s-childhood"
+        "letterboxd": "ivan-s-childhood",
+        "imdb": "tt0056111",
+        "tmdb": "31442"
       },
       "awardYear": 1962,
       "winner": "안드레이 타르코프스키",
@@ -3791,10 +4362,12 @@
     {
       "id": "venice-grand-jury-prize-1962-the-trial-of-joan-of-arc-11",
       "mediaType": "movie",
-      "title": "The Trial of Joan of Arc",
+      "title": "잔 다르크의 재판",
       "releaseDate": "1962",
       "externalIds": {
-        "letterboxd": "the-trial-of-joan-of-arc"
+        "letterboxd": "the-trial-of-joan-of-arc",
+        "imdb": "tt0059616",
+        "tmdb": "48764"
       },
       "awardYear": 1962,
       "winner": "로베르 브레송",
@@ -3803,10 +4376,12 @@
     {
       "id": "venice-best-actor-1962-birdman-of-alcatraz-24",
       "mediaType": "movie",
-      "title": "Birdman of Alcatraz",
+      "title": "버드맨 오브 알카트라즈",
       "releaseDate": "1962",
       "externalIds": {
-        "letterboxd": "birdman-of-alcatraz"
+        "letterboxd": "birdman-of-alcatraz",
+        "imdb": "tt0055798",
+        "tmdb": "898"
       },
       "awardYear": 1962,
       "winner": "버트 랭커스터",
@@ -3818,7 +4393,9 @@
       "title": "Thérèse Desqueyroux",
       "releaseDate": "1962",
       "externalIds": {
-        "letterboxd": "therese-desqueyroux"
+        "letterboxd": "therese-desqueyroux",
+        "imdb": "tt0056581",
+        "tmdb": "80476"
       },
       "awardYear": 1962,
       "winner": "에마뉘엘 리바",
@@ -3827,10 +4404,12 @@
     {
       "id": "venice-golden-lion-1961-last-year-at-marienbad-12",
       "mediaType": "movie",
-      "title": "지난해 마리앙바드에서",
+      "title": "지난 해 마리앙바드에서",
       "releaseDate": "1961",
       "externalIds": {
-        "letterboxd": "last-year-at-marienbad"
+        "letterboxd": "last-year-at-marienbad",
+        "imdb": "tt0054632",
+        "tmdb": "4024"
       },
       "awardYear": 1961,
       "winner": "알랭 레네",
@@ -3843,7 +4422,9 @@
       "title": "Peace to Him Who Enters",
       "releaseDate": "1961",
       "externalIds": {
-        "letterboxd": "peace-to-him-who-enters"
+        "letterboxd": "peace-to-him-who-enters",
+        "imdb": "tt0055181",
+        "tmdb": "204194"
       },
       "awardYear": 1961,
       "winner": "알렉산드르 알로프 & 블라디미르 나우모프",
@@ -3855,7 +4436,9 @@
       "title": "요짐보",
       "releaseDate": "1961",
       "externalIds": {
-        "letterboxd": "yojimbo"
+        "letterboxd": "yojimbo",
+        "imdb": "tt0055630",
+        "tmdb": "11878"
       },
       "awardYear": 1961,
       "winner": "미후네 도시로",
@@ -3868,7 +4451,9 @@
       "title": "Thou Shalt Not Kill",
       "releaseDate": "1961",
       "externalIds": {
-        "letterboxd": "thou-shalt-not-kill"
+        "letterboxd": "thou-shalt-not-kill",
+        "imdb": "tt0055244",
+        "tmdb": "204198"
       },
       "awardYear": 1961,
       "winner": "쉬잔 플롱",
@@ -3880,7 +4465,9 @@
       "title": "Tomorrow Is My Turn",
       "releaseDate": "1960",
       "externalIds": {
-        "letterboxd": "tomorrow-is-my-turn"
+        "letterboxd": "tomorrow-is-my-turn",
+        "imdb": "tt0054161",
+        "tmdb": "154578"
       },
       "awardYear": 1960,
       "winner": "앙드레 카야트",
@@ -3889,10 +4476,12 @@
     {
       "id": "venice-grand-jury-prize-1960-rocco-and-his-brothers-9",
       "mediaType": "movie",
-      "title": "Rocco and His Brothers",
+      "title": "로코와 그 형제들",
       "releaseDate": "1960",
       "externalIds": {
-        "letterboxd": "rocco-and-his-brothers"
+        "letterboxd": "rocco-and-his-brothers",
+        "imdb": "tt0054248",
+        "tmdb": "8422"
       },
       "awardYear": 1960,
       "winner": "루키노 비스콘티",
@@ -3904,7 +4493,9 @@
       "title": "Tunes of Glory",
       "releaseDate": "1960",
       "externalIds": {
-        "letterboxd": "tunes-of-glory"
+        "letterboxd": "tunes-of-glory",
+        "imdb": "tt0054412",
+        "tmdb": "43048"
       },
       "awardYear": 1960,
       "winner": "존 밀스",
@@ -3916,7 +4507,9 @@
       "title": "아파트 열쇠를 빌려드립니다",
       "releaseDate": "1960",
       "externalIds": {
-        "letterboxd": "the-apartment"
+        "letterboxd": "the-apartment",
+        "imdb": "tt0053604",
+        "tmdb": "284"
       },
       "awardYear": 1960,
       "winner": "셜리 맥클레인",
@@ -3926,10 +4519,12 @@
     {
       "id": "venice-golden-lion-1959-general-della-rovere-9",
       "mediaType": "movie",
-      "title": "General Della Rovere",
+      "title": "로베레의 장군",
       "releaseDate": "1959",
       "externalIds": {
-        "letterboxd": "general-della-rovere"
+        "letterboxd": "general-della-rovere",
+        "imdb": "tt0053856",
+        "tmdb": "43100"
       },
       "awardYear": 1959,
       "winner": "로베르토 로셀리니",
@@ -3938,10 +4533,12 @@
     {
       "id": "venice-golden-lion-1959-the-great-war-10",
       "mediaType": "movie",
-      "title": "대전쟁",
+      "title": "더 그레이트 워",
       "releaseDate": "1959",
       "externalIds": {
-        "letterboxd": "the-great-war"
+        "letterboxd": "the-great-war",
+        "imdb": "tt0052861",
+        "tmdb": "55823"
       },
       "awardYear": 1959,
       "winner": "마리오 모니첼리",
@@ -3966,7 +4563,9 @@
       "title": "살인의 해부",
       "releaseDate": "1959",
       "externalIds": {
-        "letterboxd": "anatomy-of-a-murder"
+        "letterboxd": "anatomy-of-a-murder",
+        "imdb": "tt0052561",
+        "tmdb": "93"
       },
       "awardYear": 1959,
       "winner": "제임스 스튜어트",
@@ -3979,7 +4578,9 @@
       "title": "Web of Passion",
       "releaseDate": "1959",
       "externalIds": {
-        "letterboxd": "web-of-passion"
+        "letterboxd": "web-of-passion",
+        "imdb": "tt0053473",
+        "tmdb": "45348"
       },
       "awardYear": 1959,
       "winner": "마들렌 로뱅송",
@@ -3991,7 +4592,9 @@
       "title": "Rickshaw Man",
       "releaseDate": "1958",
       "externalIds": {
-        "letterboxd": "rickshaw-man"
+        "letterboxd": "rickshaw-man",
+        "imdb": "tt0051955",
+        "tmdb": "43121"
       },
       "awardYear": 1958,
       "winner": "이나가키 히로시",
@@ -4000,10 +4603,12 @@
     {
       "id": "venice-grand-jury-prize-1958-the-lovers-7",
       "mediaType": "movie",
-      "title": "The Lovers",
+      "title": "연인들",
       "releaseDate": "1958",
       "externalIds": {
-        "letterboxd": "the-lovers"
+        "letterboxd": "the-lovers",
+        "imdb": "tt0052556",
+        "tmdb": "2574"
       },
       "awardYear": 1958,
       "winner": "루이 말",
@@ -4015,7 +4620,9 @@
       "title": "The Horse's Mouth",
       "releaseDate": "1958",
       "externalIds": {
-        "letterboxd": "the-horse-s-mouth"
+        "letterboxd": "the-horse-s-mouth",
+        "imdb": "tt0051739",
+        "tmdb": "43139"
       },
       "awardYear": 1958,
       "winner": "알렉 기네스",
@@ -4027,7 +4634,9 @@
       "title": "The Black Orchid",
       "releaseDate": "1958",
       "externalIds": {
-        "letterboxd": "the-black-orchid"
+        "letterboxd": "the-black-orchid",
+        "imdb": "tt0052631",
+        "tmdb": "84655"
       },
       "awardYear": 1958,
       "winner": "소피아 로렌",
@@ -4036,10 +4645,12 @@
     {
       "id": "venice-golden-lion-1957-aparajito-7",
       "mediaType": "movie",
-      "title": "아파라지토",
+      "title": "불굴의 인간",
       "releaseDate": "1957",
       "externalIds": {
-        "letterboxd": "aparajito"
+        "letterboxd": "aparajito",
+        "imdb": "tt0048956",
+        "tmdb": "897"
       },
       "awardYear": 1957,
       "winner": "사티야지트 레이",
@@ -4052,7 +4663,9 @@
       "title": "White Nights",
       "releaseDate": "1957",
       "externalIds": {
-        "letterboxd": "white-nights"
+        "letterboxd": "white-nights",
+        "imdb": "tt0050782",
+        "tmdb": "43231"
       },
       "awardYear": 1957,
       "winner": "루키노 비스콘티",
@@ -4061,10 +4674,12 @@
     {
       "id": "venice-best-actor-1957-a-hatful-of-rain-19",
       "mediaType": "movie",
-      "title": "A Hatful of Rain",
+      "title": "빗물 가득",
       "releaseDate": "1957",
       "externalIds": {
-        "letterboxd": "a-hatful-of-rain"
+        "letterboxd": "a-hatful-of-rain",
+        "imdb": "tt0050487",
+        "tmdb": "37086"
       },
       "awardYear": 1957,
       "winner": "앤서니 프란시오사",
@@ -4076,7 +4691,9 @@
       "title": "Malva",
       "releaseDate": "1957",
       "externalIds": {
-        "letterboxd": "malva"
+        "letterboxd": "malva",
+        "imdb": "tt0049466",
+        "tmdb": "204216"
       },
       "awardYear": 1957,
       "winner": "드지드라 리텐베르가",
@@ -4085,10 +4702,12 @@
     {
       "id": "venice-best-actor-1956-la-traversee-de-paris-18",
       "mediaType": "movie",
-      "title": "La Traversée de Paris",
+      "title": "더 트립 어크로스 파리",
       "releaseDate": "1956",
       "externalIds": {
-        "letterboxd": "la-traversee-de-paris"
+        "letterboxd": "la-traversee-de-paris",
+        "imdb": "tt0049877",
+        "tmdb": "19178"
       },
       "awardYear": 1956,
       "winner": "부르빌",
@@ -4097,10 +4716,12 @@
     {
       "id": "venice-best-actress-1956-gervaise-18",
       "mediaType": "movie",
-      "title": "Gervaise",
+      "title": "목로주점",
       "releaseDate": "1956",
       "externalIds": {
-        "letterboxd": "gervaise"
+        "letterboxd": "gervaise",
+        "imdb": "tt0049259",
+        "tmdb": "52726"
       },
       "awardYear": 1956,
       "winner": "마리아 셸",
@@ -4112,7 +4733,9 @@
       "title": "오데트",
       "releaseDate": "1955",
       "externalIds": {
-        "letterboxd": "ordet"
+        "letterboxd": "ordet",
+        "imdb": "tt0048452",
+        "tmdb": "48035"
       },
       "awardYear": 1955,
       "winner": "칼 테오도르 드레이어",
@@ -4122,10 +4745,12 @@
     {
       "id": "venice-grand-jury-prize-1955-the-big-knife-5",
       "mediaType": "movie",
-      "title": "The Big Knife",
+      "title": "빅 나이프",
       "releaseDate": "1955",
       "externalIds": {
-        "letterboxd": "the-big-knife"
+        "letterboxd": "the-big-knife",
+        "imdb": "tt0047880",
+        "tmdb": "48155"
       },
       "awardYear": 1955,
       "winner": "로버트 올드리치",
@@ -4150,7 +4775,9 @@
       "title": "장미 문신",
       "releaseDate": "1955",
       "externalIds": {
-        "letterboxd": "the-rose-tattoo"
+        "letterboxd": "the-rose-tattoo",
+        "imdb": "tt0048563",
+        "tmdb": "65550"
       },
       "awardYear": 1955,
       "winner": "안나 마냐니",
@@ -4163,7 +4790,9 @@
       "title": "Romeo and Juliet",
       "releaseDate": "1954",
       "externalIds": {
-        "letterboxd": "romeo-and-juliet"
+        "letterboxd": "romeo-and-juliet",
+        "imdb": "tt0047029",
+        "tmdb": "92784"
       },
       "awardYear": 1954,
       "winner": "레나토 카스텔라니",
@@ -4172,10 +4801,12 @@
     {
       "id": "venice-grand-jury-prize-1954-la-strada-4",
       "mediaType": "movie",
-      "title": "La Strada",
+      "title": "길",
       "releaseDate": "1954",
       "externalIds": {
-        "letterboxd": "la-strada"
+        "letterboxd": "la-strada",
+        "imdb": "tt0047528",
+        "tmdb": "405"
       },
       "awardYear": 1954,
       "winner": "페데리코 펠리니",
@@ -4197,10 +4828,12 @@
     {
       "id": "venice-best-actress-1954-the-gold-of-naples-16",
       "mediaType": "movie",
-      "title": "The Gold of Naples",
+      "title": "나폴리의 황금",
       "releaseDate": "1954",
       "externalIds": {
-        "letterboxd": "the-gold-of-naples"
+        "letterboxd": "the-gold-of-naples",
+        "imdb": "tt0047313",
+        "tmdb": "56122"
       },
       "awardYear": 1954,
       "winner": "소피아 로렌",
@@ -4209,10 +4842,12 @@
     {
       "id": "venice-grand-jury-prize-1953-i-vitelloni-3",
       "mediaType": "movie",
-      "title": "I Vitelloni",
+      "title": "비텔로니",
       "releaseDate": "1953",
       "externalIds": {
-        "letterboxd": "i-vitelloni"
+        "letterboxd": "i-vitelloni",
+        "imdb": "tt0046521",
+        "tmdb": "12548"
       },
       "awardYear": 1953,
       "winner": "페데리코 펠리니",
@@ -4224,7 +4859,9 @@
       "title": "Good Lord Without Confession",
       "releaseDate": "1953",
       "externalIds": {
-        "letterboxd": "good-lord-without-confession"
+        "letterboxd": "good-lord-without-confession",
+        "imdb": "tt0045569",
+        "tmdb": "63223"
       },
       "awardYear": 1953,
       "winner": "앙리 빌베르",
@@ -4236,7 +4873,9 @@
       "title": "Therese Raquin",
       "releaseDate": "1953",
       "externalIds": {
-        "letterboxd": "therese-raquin"
+        "letterboxd": "therese-raquin",
+        "imdb": "tt0046429",
+        "tmdb": "67736"
       },
       "awardYear": 1953,
       "winner": "릴리 팔머",
@@ -4248,7 +4887,9 @@
       "title": "금지된 장난",
       "releaseDate": "1952",
       "externalIds": {
-        "letterboxd": "forbidden-games"
+        "letterboxd": "forbidden-games",
+        "imdb": "tt0043686",
+        "tmdb": "5000"
       },
       "awardYear": 1952,
       "winner": "르네 클레망",
@@ -4261,7 +4902,9 @@
       "title": "The Overcoat",
       "releaseDate": "1952",
       "externalIds": {
-        "letterboxd": "the-overcoat"
+        "letterboxd": "the-overcoat",
+        "imdb": "tt0044474",
+        "tmdb": "93834"
       },
       "awardYear": 1952,
       "winner": "알베르토 라투아다",
@@ -4273,7 +4916,9 @@
       "title": "Death of a Salesman",
       "releaseDate": "1952",
       "externalIds": {
-        "letterboxd": "death-of-a-salesman"
+        "letterboxd": "death-of-a-salesman",
+        "imdb": "tt0043458",
+        "tmdb": "104394"
       },
       "awardYear": 1952,
       "winner": "프레드릭 마치",
@@ -4282,10 +4927,12 @@
     {
       "id": "venice-best-actress-1952-europe-51-14",
       "mediaType": "movie",
-      "title": "Europe '51",
+      "title": "유로파",
       "releaseDate": "1952",
       "externalIds": {
-        "letterboxd": "europe-51"
+        "letterboxd": "europe-51",
+        "imdb": "tt0043511",
+        "tmdb": "41464"
       },
       "awardYear": 1952,
       "winner": "잉그리드 버그만",
@@ -4297,7 +4944,9 @@
       "title": "라쇼몽",
       "releaseDate": "1951",
       "externalIds": {
-        "letterboxd": "rashomon"
+        "letterboxd": "rashomon",
+        "imdb": "tt0042876",
+        "tmdb": "548"
       },
       "awardYear": 1951,
       "winner": "구로사와 아키라",
@@ -4307,10 +4956,12 @@
     {
       "id": "venice-grand-jury-prize-1951-the-river-1",
       "mediaType": "movie",
-      "title": "The River",
+      "title": "강",
       "releaseDate": "1951",
       "externalIds": {
-        "letterboxd": "the-river"
+        "letterboxd": "the-river",
+        "imdb": "tt0043972",
+        "tmdb": "45218"
       },
       "awardYear": 1951,
       "winner": "장 르누아르",
@@ -4322,7 +4973,9 @@
       "title": "The Night Is My Kingdom",
       "releaseDate": "1951",
       "externalIds": {
-        "letterboxd": "the-night-is-my-kingdom"
+        "letterboxd": "the-night-is-my-kingdom",
+        "imdb": "tt0151785",
+        "tmdb": "78515"
       },
       "awardYear": 1951,
       "winner": "장 가뱅",
@@ -4334,7 +4987,9 @@
       "title": "젊은이의 양지",
       "releaseDate": "1951",
       "externalIds": {
-        "letterboxd": "a-place-in-the-sun"
+        "letterboxd": "a-place-in-the-sun",
+        "imdb": "tt0043924",
+        "tmdb": "25673"
       },
       "awardYear": 1951,
       "winner": "비비언 리",
@@ -4344,10 +4999,12 @@
     {
       "id": "venice-golden-lion-1950-justice-is-done-2",
       "mediaType": "movie",
-      "title": "Justice Is Done",
+      "title": "재판은 끝나다",
       "releaseDate": "1950",
       "externalIds": {
-        "letterboxd": "justice-is-done"
+        "letterboxd": "justice-is-done",
+        "imdb": "tt0042625",
+        "tmdb": "67731"
       },
       "awardYear": 1950,
       "winner": "앙드레 카야트",
@@ -4359,7 +5016,9 @@
       "title": "아스팔트 정글",
       "releaseDate": "1950",
       "externalIds": {
-        "letterboxd": "the-asphalt-jungle"
+        "letterboxd": "the-asphalt-jungle",
+        "imdb": "tt0042208",
+        "tmdb": "16958"
       },
       "awardYear": 1950,
       "winner": "샘 자피",
@@ -4372,7 +5031,9 @@
       "title": "The Glass Menagerie",
       "releaseDate": "1950",
       "externalIds": {
-        "letterboxd": "the-glass-menagerie"
+        "letterboxd": "the-glass-menagerie",
+        "imdb": "tt0042509",
+        "tmdb": "68443"
       },
       "awardYear": 1950,
       "winner": "엘리너 파커",
@@ -4381,10 +5042,12 @@
     {
       "id": "venice-golden-lion-1949-manon-1",
       "mediaType": "movie",
-      "title": "Manon",
+      "title": "정부 마농",
       "releaseDate": "1949",
       "externalIds": {
-        "letterboxd": "manon"
+        "letterboxd": "manon",
+        "imdb": "tt0041634",
+        "tmdb": "132332"
       },
       "awardYear": 1949,
       "winner": "앙리조르주 클루조",
@@ -4393,10 +5056,12 @@
     {
       "id": "venice-best-actor-1949-portrait-of-jennie-11",
       "mediaType": "movie",
-      "title": "Portrait of Jennie",
+      "title": "제니의 초상",
       "releaseDate": "1949",
       "externalIds": {
-        "letterboxd": "portrait-of-jennie"
+        "letterboxd": "portrait-of-jennie",
+        "imdb": "tt0040705",
+        "tmdb": "32558"
       },
       "awardYear": 1949,
       "winner": "조지프 코튼",
@@ -4408,7 +5073,9 @@
       "title": "사랑아 나는 통곡한다",
       "releaseDate": "1949",
       "externalIds": {
-        "letterboxd": "the-heiress"
+        "letterboxd": "the-heiress",
+        "imdb": "tt0041452",
+        "tmdb": "28571"
       },
       "awardYear": 1949,
       "winner": "올리비아 드 하빌랜드",
@@ -4421,7 +5088,9 @@
       "title": "The Trial",
       "releaseDate": "1948",
       "externalIds": {
-        "letterboxd": "the-trial"
+        "letterboxd": "the-trial",
+        "imdb": "tt0040714",
+        "tmdb": "204625"
       },
       "awardYear": 1948,
       "winner": "에른스트 도이치",
@@ -4433,7 +5102,9 @@
       "title": "스네이크 핏",
       "releaseDate": "1948",
       "externalIds": {
-        "letterboxd": "the-snake-pit"
+        "letterboxd": "the-snake-pit",
+        "imdb": "tt0040806",
+        "tmdb": "62694"
       },
       "awardYear": 1948,
       "winner": "올리비아 드 하빌랜드",
@@ -4455,10 +5126,12 @@
     {
       "id": "venice-best-actor-1947-monsieur-vincent-9",
       "mediaType": "movie",
-      "title": "Monsieur Vincent",
+      "title": "메시어 빈센트",
       "releaseDate": "1947",
       "externalIds": {
-        "letterboxd": "monsieur-vincent"
+        "letterboxd": "monsieur-vincent",
+        "imdb": "tt0039632",
+        "tmdb": "43460"
       },
       "awardYear": 1947,
       "winner": "피에르 프레네",
@@ -4470,7 +5143,9 @@
       "title": "Angelina",
       "releaseDate": "1947",
       "externalIds": {
-        "letterboxd": "angelina"
+        "letterboxd": "angelina",
+        "imdb": "tt0039682",
+        "tmdb": "105509"
       },
       "awardYear": 1947,
       "winner": "안나 마냐니",
@@ -4479,10 +5154,12 @@
     {
       "id": "venice-best-actor-1942-bengasi-8",
       "mediaType": "movie",
-      "title": "Bengasi",
+      "title": "벵가지",
       "releaseDate": "1942",
       "externalIds": {
-        "letterboxd": "bengasi"
+        "letterboxd": "bengasi",
+        "imdb": "tt0034506",
+        "tmdb": "317022"
       },
       "awardYear": 1942,
       "winner": "포스코 지아케티",
@@ -4494,7 +5171,9 @@
       "title": "The Golden City",
       "releaseDate": "1942",
       "externalIds": {
-        "letterboxd": "the-golden-city"
+        "letterboxd": "the-golden-city",
+        "imdb": "tt0034800",
+        "tmdb": "265025"
       },
       "awardYear": 1942,
       "winner": "크리스티나 쇠데르바움",
@@ -4506,7 +5185,9 @@
       "title": "Don Buonaparte",
       "releaseDate": "1941",
       "externalIds": {
-        "letterboxd": "don-buonaparte"
+        "letterboxd": "don-buonaparte",
+        "imdb": "tt0033541",
+        "tmdb": "317005"
       },
       "awardYear": 1941,
       "winner": "에르메테 자코니",
@@ -4518,7 +5199,9 @@
       "title": "Annelie",
       "releaseDate": "1941",
       "externalIds": {
-        "letterboxd": "annelie"
+        "letterboxd": "annelie",
+        "imdb": "tt0033345",
+        "tmdb": "302268"
       },
       "awardYear": 1941,
       "winner": "루이제 울리히",
@@ -4527,10 +5210,12 @@
     {
       "id": "venice-best-actor-1938-pygmalion-6",
       "mediaType": "movie",
-      "title": "Pygmalion",
+      "title": "피그말리온",
       "releaseDate": "1938",
       "externalIds": {
-        "letterboxd": "pygmalion"
+        "letterboxd": "pygmalion",
+        "imdb": "tt0030637",
+        "tmdb": "25016"
       },
       "awardYear": 1938,
       "winner": "레스리 하워드",
@@ -4542,7 +5227,9 @@
       "title": "마리 앙투아네트",
       "releaseDate": "1938",
       "externalIds": {
-        "letterboxd": "marie-antoinette"
+        "letterboxd": "marie-antoinette",
+        "imdb": "tt0030418",
+        "tmdb": "43847"
       },
       "awardYear": 1938,
       "winner": "노마 시어러",
@@ -4555,7 +5242,9 @@
       "title": "The Pearls of the Crown",
       "releaseDate": "1937",
       "externalIds": {
-        "letterboxd": "the-pearls-of-the-crown"
+        "letterboxd": "the-pearls-of-the-crown",
+        "imdb": "tt0029394",
+        "tmdb": "70090"
       },
       "awardYear": 1937,
       "winner": "사샤 기트리 & 크리스티앙자크",
@@ -4589,10 +5278,12 @@
     {
       "id": "venice-best-actor-1936-the-story-of-louis-pasteur-4",
       "mediaType": "movie",
-      "title": "The Story of Louis Pasteur",
+      "title": "과학자의 길",
       "releaseDate": "1936",
       "externalIds": {
-        "letterboxd": "the-story-of-louis-pasteur"
+        "letterboxd": "the-story-of-louis-pasteur",
+        "imdb": "tt0028313",
+        "tmdb": "74469"
       },
       "awardYear": 1936,
       "winner": "폴 무니",
@@ -4604,7 +5295,9 @@
       "title": "Veille d'armes",
       "releaseDate": "1936",
       "externalIds": {
-        "letterboxd": "veille-d-armes"
+        "letterboxd": "veille-d-armes",
+        "imdb": "tt0134075",
+        "tmdb": "315667"
       },
       "awardYear": 1936,
       "winner": "아나벨라",
@@ -4616,7 +5309,9 @@
       "title": "Crime and Punishment",
       "releaseDate": "1935",
       "externalIds": {
-        "letterboxd": "crime-and-punishment"
+        "letterboxd": "crime-and-punishment",
+        "imdb": "tt0026246",
+        "tmdb": "43891"
       },
       "awardYear": 1935,
       "winner": "피에르 블랑샤르",
@@ -4628,7 +5323,9 @@
       "title": "Episode",
       "releaseDate": "1935",
       "externalIds": {
-        "letterboxd": "episode"
+        "letterboxd": "episode",
+        "imdb": "tt0026316",
+        "tmdb": "238027"
       },
       "awardYear": 1935,
       "winner": "파울라 베셀리",
@@ -4637,10 +5334,12 @@
     {
       "id": "venice-best-actor-1934-viva-villa-2",
       "mediaType": "movie",
-      "title": "Viva Villa!",
+      "title": "비바 빌라!",
       "releaseDate": "1934",
       "externalIds": {
-        "letterboxd": "viva-villa"
+        "letterboxd": "viva-villa",
+        "imdb": "tt0025948",
+        "tmdb": "43604"
       },
       "awardYear": 1934,
       "winner": "월러스 비어리",
@@ -4652,7 +5351,9 @@
       "title": "작은 아씨들",
       "releaseDate": "1934",
       "externalIds": {
-        "letterboxd": "little-women"
+        "letterboxd": "little-women",
+        "imdb": "tt0024264",
+        "tmdb": "39938"
       },
       "awardYear": 1934,
       "winner": "캐서린 헵번",
@@ -4665,7 +5366,9 @@
       "title": "지킬 박사와 하이드",
       "releaseDate": "1932",
       "externalIds": {
-        "letterboxd": "dr-jekyll-and-mr-hyde"
+        "letterboxd": "dr-jekyll-and-mr-hyde",
+        "imdb": "tt0022835",
+        "tmdb": "3019"
       },
       "awardYear": 1932,
       "winner": "프레드릭 마치",
@@ -4675,10 +5378,12 @@
     {
       "id": "venice-best-actress-1932-the-sin-of-madelon-claudet-1",
       "mediaType": "movie",
-      "title": "The Sin of Madelon Claudet",
+      "title": "마델론의 비극",
       "releaseDate": "1932",
       "externalIds": {
-        "letterboxd": "the-sin-of-madelon-claudet"
+        "letterboxd": "the-sin-of-madelon-claudet",
+        "imdb": "tt0022386",
+        "tmdb": "85504"
       },
       "awardYear": 1932,
       "winner": "헬렌 헤이스",

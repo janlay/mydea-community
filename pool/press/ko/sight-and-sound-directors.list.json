@@ -1,0 +1,735 @@
+{
+  "schemaVersion": 1,
+  "kind": "list",
+  "author": "Mydea",
+  "license": "CC-BY-NC-SA-4.0",
+  "homepage": "https://github.com/janlay/mydea-community",
+  "updatedAt": "2026-11-27T00:00:00Z",
+  "title": "Sight & Sound Greatest Films — Directors’ Poll",
+  "description": "Sight & Sound greatest films of all time, directors’ poll, editions 1992–2022 (2022 ranks per BFI); ties share a rank.",
+  "tags": [
+    "press",
+    "movie",
+    "sight-and-sound"
+  ],
+  "items": [
+    {
+      "id": "ss-directors-1992-01",
+      "mediaType": "movie",
+      "title": "시민 케인",
+      "listYear": 1992,
+      "rank": 1,
+      "ranking": "#1",
+      "englishTitle": "Citizen Kane",
+      "releaseYear": 1941,
+      "releaseDate": "1941",
+      "externalIds": {
+        "imdb": "tt0033467",
+        "tmdb": "15",
+        "letterboxd": "citizen-kane"
+      }
+    },
+    {
+      "id": "ss-directors-1992-02",
+      "mediaType": "movie",
+      "title": "2",
+      "listYear": 1992,
+      "rank": 2,
+      "ranking": "=2",
+      "englishTitle": "8½",
+      "releaseYear": 1963,
+      "releaseDate": "1963",
+      "externalIds": {
+        "imdb": "tt0056801",
+        "tmdb": "422",
+        "letterboxd": "8-half"
+      }
+    },
+    {
+      "id": "ss-directors-1992-03",
+      "mediaType": "movie",
+      "title": "성난 황소",
+      "listYear": 1992,
+      "rank": 2,
+      "ranking": "=2",
+      "englishTitle": "Raging Bull",
+      "releaseYear": 1980,
+      "releaseDate": "1980",
+      "externalIds": {
+        "imdb": "tt0081398",
+        "tmdb": "1578",
+        "letterboxd": "raging-bull"
+      }
+    },
+    {
+      "id": "ss-directors-1992-04",
+      "mediaType": "movie",
+      "title": "길",
+      "listYear": 1992,
+      "rank": 3,
+      "ranking": "#3",
+      "englishTitle": "La Strada",
+      "releaseYear": 1954,
+      "releaseDate": "1954",
+      "externalIds": {
+        "imdb": "tt0047528",
+        "tmdb": "405",
+        "letterboxd": "la-strada"
+      }
+    },
+    {
+      "id": "ss-directors-1992-05",
+      "mediaType": "movie",
+      "title": "라탈랑트",
+      "listYear": 1992,
+      "rank": 4,
+      "ranking": "#4",
+      "englishTitle": "L'Atalante",
+      "releaseYear": 1934,
+      "releaseDate": "1934",
+      "externalIds": {
+        "imdb": "tt0024844",
+        "tmdb": "43904",
+        "letterboxd": "latalante"
+      }
+    },
+    {
+      "id": "ss-directors-1992-06",
+      "mediaType": "movie",
+      "title": "대부",
+      "listYear": 1992,
+      "rank": 5,
+      "ranking": "=5",
+      "englishTitle": "The Godfather",
+      "releaseYear": 1972,
+      "releaseDate": "1972",
+      "externalIds": {
+        "imdb": "tt0068646",
+        "tmdb": "238",
+        "letterboxd": "the-godfather"
+      }
+    },
+    {
+      "id": "ss-directors-1992-07",
+      "mediaType": "movie",
+      "title": "모던 타임스",
+      "listYear": 1992,
+      "rank": 5,
+      "ranking": "=5",
+      "englishTitle": "Modern Times",
+      "releaseYear": 1936,
+      "releaseDate": "1936",
+      "externalIds": {
+        "imdb": "tt0027977",
+        "tmdb": "3082",
+        "letterboxd": "modern-times"
+      }
+    },
+    {
+      "id": "ss-directors-1992-08",
+      "mediaType": "movie",
+      "title": "현기증",
+      "listYear": 1992,
+      "rank": 5,
+      "ranking": "=5",
+      "englishTitle": "Vertigo",
+      "releaseYear": 1958,
+      "releaseDate": "1958",
+      "externalIds": {
+        "imdb": "tt0052357",
+        "tmdb": "426",
+        "letterboxd": "vertigo"
+      }
+    },
+    {
+      "id": "ss-directors-1992-09",
+      "mediaType": "movie",
+      "title": "대부 2",
+      "listYear": 1992,
+      "rank": 6,
+      "ranking": "=6",
+      "englishTitle": "The Godfather Part II",
+      "releaseYear": 1974,
+      "releaseDate": "1974",
+      "externalIds": {
+        "imdb": "tt0071562",
+        "tmdb": "240",
+        "letterboxd": "the-godfather-part-ii"
+      }
+    },
+    {
+      "id": "ss-directors-1992-10",
+      "mediaType": "movie",
+      "title": "잔 다르크의 수난",
+      "listYear": 1992,
+      "rank": 6,
+      "ranking": "=6",
+      "englishTitle": "The Passion of Joan of Arc",
+      "releaseYear": 1928,
+      "releaseDate": "1928",
+      "externalIds": {
+        "imdb": "tt0019254",
+        "tmdb": "780",
+        "letterboxd": "the-passion-of-joan-of-arc"
+      }
+    },
+    {
+      "id": "ss-directors-1992-11",
+      "mediaType": "movie",
+      "title": "라쇼몽",
+      "listYear": 1992,
+      "rank": 6,
+      "ranking": "=6",
+      "englishTitle": "Rashomon",
+      "releaseYear": 1950,
+      "releaseDate": "1950",
+      "externalIds": {
+        "imdb": "tt0042876",
+        "tmdb": "548",
+        "letterboxd": "rashomon"
+      }
+    },
+    {
+      "id": "ss-directors-1992-12",
+      "mediaType": "movie",
+      "title": "7인의 사무라이",
+      "listYear": 1992,
+      "rank": 6,
+      "ranking": "=6",
+      "englishTitle": "Seven Samurai",
+      "releaseYear": 1954,
+      "releaseDate": "1954",
+      "externalIds": {
+        "imdb": "tt0047478",
+        "tmdb": "346",
+        "letterboxd": "seven-samurai"
+      }
+    },
+    {
+      "id": "ss-directors-2002-01",
+      "mediaType": "movie",
+      "title": "시민 케인",
+      "listYear": 2002,
+      "rank": 1,
+      "ranking": "#1",
+      "englishTitle": "Citizen Kane",
+      "releaseYear": 1941,
+      "releaseDate": "1941",
+      "externalIds": {
+        "imdb": "tt0033467",
+        "tmdb": "15",
+        "letterboxd": "citizen-kane"
+      }
+    },
+    {
+      "id": "ss-directors-2002-02",
+      "mediaType": "movie",
+      "title": "대부",
+      "listYear": 2002,
+      "rank": 2,
+      "ranking": "=2",
+      "englishTitle": "The Godfather",
+      "releaseYear": 1972,
+      "releaseDate": "1972",
+      "externalIds": {
+        "imdb": "tt0068646",
+        "tmdb": "238",
+        "letterboxd": "the-godfather"
+      }
+    },
+    {
+      "id": "ss-directors-2002-03",
+      "mediaType": "movie",
+      "title": "대부 2",
+      "listYear": 2002,
+      "rank": 2,
+      "ranking": "=2",
+      "englishTitle": "The Godfather Part II",
+      "releaseYear": 1974,
+      "releaseDate": "1974",
+      "externalIds": {
+        "imdb": "tt0071562",
+        "tmdb": "240",
+        "letterboxd": "the-godfather-part-ii"
+      }
+    },
+    {
+      "id": "ss-directors-2002-04",
+      "mediaType": "movie",
+      "title": "2",
+      "listYear": 2002,
+      "rank": 3,
+      "ranking": "#3",
+      "englishTitle": "8½",
+      "releaseYear": 1963,
+      "releaseDate": "1963",
+      "externalIds": {
+        "imdb": "tt0056801",
+        "tmdb": "422",
+        "letterboxd": "8-half"
+      }
+    },
+    {
+      "id": "ss-directors-2002-05",
+      "mediaType": "movie",
+      "title": "아라비아의 로렌스",
+      "listYear": 2002,
+      "rank": 4,
+      "ranking": "#4",
+      "englishTitle": "Lawrence of Arabia",
+      "releaseYear": 1962,
+      "releaseDate": "1962",
+      "externalIds": {
+        "imdb": "tt0056172",
+        "tmdb": "947",
+        "letterboxd": "lawrence-of-arabia"
+      }
+    },
+    {
+      "id": "ss-directors-2002-06",
+      "mediaType": "movie",
+      "title": "닥터 스트레인지러브",
+      "listYear": 2002,
+      "rank": 5,
+      "ranking": "#5",
+      "englishTitle": "Dr. Strangelove",
+      "releaseYear": 1964,
+      "releaseDate": "1964",
+      "externalIds": {
+        "imdb": "tt0057012",
+        "tmdb": "935",
+        "letterboxd": "dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb"
+      }
+    },
+    {
+      "id": "ss-directors-2002-07",
+      "mediaType": "movie",
+      "title": "자전거 도둑",
+      "listYear": 2002,
+      "rank": 6,
+      "ranking": "=6",
+      "englishTitle": "Bicycle Thieves",
+      "releaseYear": 1948,
+      "releaseDate": "1948",
+      "externalIds": {
+        "imdb": "tt0040522",
+        "tmdb": "5156",
+        "letterboxd": "bicycle-thieves"
+      }
+    },
+    {
+      "id": "ss-directors-2002-08",
+      "mediaType": "movie",
+      "title": "성난 황소",
+      "listYear": 2002,
+      "rank": 6,
+      "ranking": "=6",
+      "englishTitle": "Raging Bull",
+      "releaseYear": 1980,
+      "releaseDate": "1980",
+      "externalIds": {
+        "imdb": "tt0081398",
+        "tmdb": "1578",
+        "letterboxd": "raging-bull"
+      }
+    },
+    {
+      "id": "ss-directors-2002-09",
+      "mediaType": "movie",
+      "title": "현기증",
+      "listYear": 2002,
+      "rank": 6,
+      "ranking": "=6",
+      "englishTitle": "Vertigo",
+      "releaseYear": 1958,
+      "releaseDate": "1958",
+      "externalIds": {
+        "imdb": "tt0052357",
+        "tmdb": "426",
+        "letterboxd": "vertigo"
+      }
+    },
+    {
+      "id": "ss-directors-2002-10",
+      "mediaType": "movie",
+      "title": "라쇼몽",
+      "listYear": 2002,
+      "rank": 7,
+      "ranking": "=7",
+      "englishTitle": "Rashomon",
+      "releaseYear": 1950,
+      "releaseDate": "1950",
+      "externalIds": {
+        "imdb": "tt0042876",
+        "tmdb": "548",
+        "letterboxd": "rashomon"
+      }
+    },
+    {
+      "id": "ss-directors-2002-11",
+      "mediaType": "movie",
+      "title": "게임의 규칙",
+      "listYear": 2002,
+      "rank": 7,
+      "ranking": "=7",
+      "englishTitle": "The Rules of the Game",
+      "releaseYear": 1939,
+      "releaseDate": "1939",
+      "externalIds": {
+        "imdb": "tt0031885",
+        "tmdb": "776",
+        "letterboxd": "the-rules-of-the-game"
+      }
+    },
+    {
+      "id": "ss-directors-2002-12",
+      "mediaType": "movie",
+      "title": "7인의 사무라이",
+      "listYear": 2002,
+      "rank": 7,
+      "ranking": "=7",
+      "englishTitle": "Seven Samurai",
+      "releaseYear": 1954,
+      "releaseDate": "1954",
+      "externalIds": {
+        "imdb": "tt0047478",
+        "tmdb": "346",
+        "letterboxd": "seven-samurai"
+      }
+    },
+    {
+      "id": "ss-directors-2012-01",
+      "mediaType": "movie",
+      "title": "동경 이야기",
+      "listYear": 2012,
+      "rank": 1,
+      "ranking": "#1",
+      "englishTitle": "Tokyo Story",
+      "releaseYear": 1953,
+      "releaseDate": "1953",
+      "externalIds": {
+        "imdb": "tt0046438",
+        "tmdb": "18148",
+        "letterboxd": "tokyo-story"
+      }
+    },
+    {
+      "id": "ss-directors-2012-02",
+      "mediaType": "movie",
+      "title": "2001: 스페이스 오디세이",
+      "listYear": 2012,
+      "rank": 2,
+      "ranking": "#2",
+      "englishTitle": "2001: A Space Odyssey",
+      "releaseYear": 1968,
+      "releaseDate": "1968",
+      "externalIds": {
+        "imdb": "tt0062622",
+        "tmdb": "62",
+        "letterboxd": "2001-a-space-odyssey"
+      }
+    },
+    {
+      "id": "ss-directors-2012-03",
+      "mediaType": "movie",
+      "title": "시민 케인",
+      "listYear": 2012,
+      "rank": 3,
+      "ranking": "#3",
+      "englishTitle": "Citizen Kane",
+      "releaseYear": 1941,
+      "releaseDate": "1941",
+      "externalIds": {
+        "imdb": "tt0033467",
+        "tmdb": "15",
+        "letterboxd": "citizen-kane"
+      }
+    },
+    {
+      "id": "ss-directors-2012-04",
+      "mediaType": "movie",
+      "title": "2",
+      "listYear": 2012,
+      "rank": 4,
+      "ranking": "#4",
+      "englishTitle": "8½",
+      "releaseYear": 1963,
+      "releaseDate": "1963",
+      "externalIds": {
+        "imdb": "tt0056801",
+        "tmdb": "422",
+        "letterboxd": "8-half"
+      }
+    },
+    {
+      "id": "ss-directors-2012-05",
+      "mediaType": "movie",
+      "title": "택시 드라이버",
+      "listYear": 2012,
+      "rank": 5,
+      "ranking": "#5",
+      "englishTitle": "Taxi Driver",
+      "releaseYear": 1976,
+      "releaseDate": "1976",
+      "externalIds": {
+        "imdb": "tt0075314"
+      }
+    },
+    {
+      "id": "ss-directors-2012-06",
+      "mediaType": "movie",
+      "title": "지옥의 묵시록",
+      "listYear": 2012,
+      "rank": 6,
+      "ranking": "#6",
+      "englishTitle": "Apocalypse Now",
+      "releaseYear": 1979,
+      "releaseDate": "1979",
+      "externalIds": {
+        "imdb": "tt0078788",
+        "tmdb": "28",
+        "letterboxd": "apocalypse-now"
+      }
+    },
+    {
+      "id": "ss-directors-2012-07",
+      "mediaType": "movie",
+      "title": "대부",
+      "listYear": 2012,
+      "rank": 7,
+      "ranking": "=7",
+      "englishTitle": "The Godfather",
+      "releaseYear": 1972,
+      "releaseDate": "1972",
+      "externalIds": {
+        "imdb": "tt0068646",
+        "tmdb": "238",
+        "letterboxd": "the-godfather"
+      }
+    },
+    {
+      "id": "ss-directors-2012-08",
+      "mediaType": "movie",
+      "title": "현기증",
+      "listYear": 2012,
+      "rank": 7,
+      "ranking": "=7",
+      "englishTitle": "Vertigo",
+      "releaseYear": 1958,
+      "releaseDate": "1958",
+      "externalIds": {
+        "imdb": "tt0052357",
+        "tmdb": "426",
+        "letterboxd": "vertigo"
+      }
+    },
+    {
+      "id": "ss-directors-2012-09",
+      "mediaType": "movie",
+      "title": "거울",
+      "listYear": 2012,
+      "rank": 8,
+      "ranking": "#8",
+      "englishTitle": "Mirror",
+      "releaseYear": 1975,
+      "releaseDate": "1975",
+      "externalIds": {
+        "imdb": "tt0072443",
+        "tmdb": "1396",
+        "letterboxd": "mirror"
+      }
+    },
+    {
+      "id": "ss-directors-2012-10",
+      "mediaType": "movie",
+      "title": "자전거 도둑",
+      "listYear": 2012,
+      "rank": 9,
+      "ranking": "#9",
+      "englishTitle": "Bicycle Thieves",
+      "releaseYear": 1948,
+      "releaseDate": "1948",
+      "externalIds": {
+        "imdb": "tt0040522",
+        "tmdb": "5156",
+        "letterboxd": "bicycle-thieves"
+      }
+    },
+    {
+      "id": "ss-directors-2022-01",
+      "mediaType": "movie",
+      "title": "2001: 스페이스 오디세이",
+      "listYear": 2022,
+      "rank": 1,
+      "ranking": "#1",
+      "englishTitle": "2001: A Space Odyssey",
+      "releaseYear": 1968,
+      "releaseDate": "1968",
+      "externalIds": {
+        "imdb": "tt0062622",
+        "tmdb": "62",
+        "letterboxd": "2001-a-space-odyssey"
+      }
+    },
+    {
+      "id": "ss-directors-2022-02",
+      "mediaType": "movie",
+      "title": "시민 케인",
+      "listYear": 2022,
+      "rank": 2,
+      "ranking": "#2",
+      "englishTitle": "Citizen Kane",
+      "releaseYear": 1941,
+      "releaseDate": "1941",
+      "externalIds": {
+        "imdb": "tt0033467",
+        "tmdb": "15",
+        "letterboxd": "citizen-kane"
+      }
+    },
+    {
+      "id": "ss-directors-2022-03",
+      "mediaType": "movie",
+      "title": "대부",
+      "listYear": 2022,
+      "rank": 3,
+      "ranking": "#3",
+      "englishTitle": "The Godfather",
+      "releaseYear": 1972,
+      "releaseDate": "1972",
+      "externalIds": {
+        "imdb": "tt0068646",
+        "tmdb": "238",
+        "letterboxd": "the-godfather"
+      }
+    },
+    {
+      "id": "ss-directors-2022-04",
+      "mediaType": "movie",
+      "title": "동경 이야기",
+      "listYear": 2022,
+      "rank": 4,
+      "ranking": "=4",
+      "englishTitle": "Tokyo Story",
+      "releaseYear": 1953,
+      "releaseDate": "1953",
+      "externalIds": {
+        "imdb": "tt0046438",
+        "tmdb": "18148",
+        "letterboxd": "tokyo-story"
+      }
+    },
+    {
+      "id": "ss-directors-2022-05",
+      "mediaType": "movie",
+      "title": "잔느 딜망",
+      "listYear": 2022,
+      "rank": 4,
+      "ranking": "=4",
+      "englishTitle": "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles",
+      "releaseYear": 1975,
+      "releaseDate": "1975",
+      "externalIds": {
+        "imdb": "tt0073198",
+        "tmdb": "44012",
+        "letterboxd": "jeanne-dielman-23-quai-du-commerce-1080-bruxelles"
+      }
+    },
+    {
+      "id": "ss-directors-2022-06",
+      "mediaType": "movie",
+      "title": "2",
+      "listYear": 2022,
+      "rank": 6,
+      "ranking": "=6",
+      "englishTitle": "8½",
+      "releaseYear": 1963,
+      "releaseDate": "1963",
+      "externalIds": {
+        "imdb": "tt0056801",
+        "tmdb": "422",
+        "letterboxd": "8-half"
+      }
+    },
+    {
+      "id": "ss-directors-2022-07",
+      "mediaType": "movie",
+      "title": "현기증",
+      "listYear": 2022,
+      "rank": 6,
+      "ranking": "=6",
+      "englishTitle": "Vertigo",
+      "releaseYear": 1958,
+      "releaseDate": "1958",
+      "externalIds": {
+        "imdb": "tt0052357",
+        "tmdb": "426",
+        "letterboxd": "vertigo"
+      }
+    },
+    {
+      "id": "ss-directors-2022-08",
+      "mediaType": "movie",
+      "title": "거울",
+      "listYear": 2022,
+      "rank": 8,
+      "ranking": "#8",
+      "englishTitle": "Mirror",
+      "releaseYear": 1975,
+      "releaseDate": "1975",
+      "externalIds": {
+        "imdb": "tt0072443",
+        "tmdb": "1396",
+        "letterboxd": "mirror"
+      }
+    },
+    {
+      "id": "ss-directors-2022-09",
+      "mediaType": "movie",
+      "title": "페르소나",
+      "listYear": 2022,
+      "rank": 9,
+      "ranking": "=9",
+      "englishTitle": "Persona",
+      "releaseYear": 1966,
+      "releaseDate": "1966",
+      "externalIds": {
+        "imdb": "tt0060827",
+        "tmdb": "797",
+        "letterboxd": "persona"
+      }
+    },
+    {
+      "id": "ss-directors-2022-10",
+      "mediaType": "movie",
+      "title": "화양연화",
+      "listYear": 2022,
+      "rank": 9,
+      "ranking": "=9",
+      "englishTitle": "In the Mood for Love",
+      "releaseYear": 2000,
+      "releaseDate": "2000",
+      "externalIds": {
+        "imdb": "tt0118694",
+        "tmdb": "843",
+        "letterboxd": "in-the-mood-for-love"
+      }
+    },
+    {
+      "id": "ss-directors-2022-11",
+      "mediaType": "movie",
+      "title": "클로즈업",
+      "listYear": 2022,
+      "rank": 9,
+      "ranking": "=9",
+      "englishTitle": "Close-Up",
+      "releaseYear": 1990,
+      "releaseDate": "1990",
+      "externalIds": {
+        "imdb": "tt0100234",
+        "tmdb": "30017",
+        "letterboxd": "close-up"
+      }
+    }
+  ]
+}

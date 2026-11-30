@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "kind": "page",
+  "author": "Mydea",
+  "updatedAt": "2026-11-26T00:00:00Z",
+  "title": "Sight & Sound — 史上最高の映画",
+  "description": "2022年『Sight & Sound』の史上最高の映画投票に基づく。批評家とディレクターのトップ10をそれぞれ表示。同順位は同じ順位を共有。",
+  "tags": [
+    "press",
+    "movie",
+    "sight-and-sound"
+  ],
+  "icon": "film",
+  "collections": [
+    {
+      "title": "批評家トップ10（2022）",
+      "layout": "carousel",
+      "limit": 10,
+      "filters": [
+        {
+          "id": "ss-critics-2022-top10",
+          "targetType": "movie",
+          "field": "listYear",
+          "fieldType": "number",
+          "operator": "equals",
+          "value": "2022",
+          "isNegated": false
+        },
+        {
+          "id": "ss-critics-top10",
+          "targetType": "movie",
+          "field": "rank",
+          "fieldType": "number",
+          "operator": "lessThan",
+          "value": "11",
+          "isNegated": false
+        }
+      ],
+      "sortBy": [
+        [
+          "rank",
+          "asc"
+        ]
+      ],
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/press/ja/sight-and-sound-critics.list.json"
+        }
+      ],
+      "bindings": [
+        "Title with Year",
+        "ranking"
+      ]
+    },
+    {
+      "title": "監督トップ10（2022）",
+      "layout": "carousel",
+      "limit": 10,
+      "filters": [
+        {
+          "id": "ss-directors-2022-top10",
+          "targetType": "movie",
+          "field": "listYear",
+          "fieldType": "number",
+          "operator": "equals",
+          "value": "2022",
+          "isNegated": false
+        },
+        {
+          "id": "ss-directors-top10",
+          "targetType": "movie",
+          "field": "rank",
+          "fieldType": "number",
+          "operator": "lessThan",
+          "value": "11",
+          "isNegated": false
+        }
+      ],
+      "sortBy": [
+        [
+          "rank",
+          "asc"
+        ]
+      ],
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/press/ja/sight-and-sound-directors.list.json"
+        }
+      ],
+      "bindings": [
+        "Title with Year",
+        "ranking"
+      ]
+    }
+  ]
+}

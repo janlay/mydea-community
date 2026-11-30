@@ -40,7 +40,12 @@
       "title": "还有明天",
       "awardYear": 2025,
       "awardOrder": 15,
-      "award": "最佳外语片"
+      "award": "最佳外语片",
+      "externalIds": {
+        "imdb": "tt21800162",
+        "tmdb": "1026227",
+        "letterboxd": "theres-still-tomorrow"
+      }
     },
     {
       "id": "golden-rooster-2025-best-actress-36697945",
@@ -49,7 +54,9 @@
       "releaseDate": "2024",
       "externalIds": {
         "imdb": "tt31807233",
-        "douban": "36154853"
+        "douban": "36154853",
+        "tmdb": "1260951",
+        "letterboxd": "her-story-2024"
       },
       "awardYear": 2025,
       "winner": "宋佳",
@@ -63,7 +70,9 @@
       "releaseDate": "2024",
       "externalIds": {
         "imdb": "tt31807233",
-        "douban": "36154853"
+        "douban": "36154853",
+        "tmdb": "1260951",
+        "letterboxd": "her-story-2024"
       },
       "awardYear": 2025,
       "winner": "钟楚曦",
@@ -76,7 +85,9 @@
       "title": "唐探1900",
       "releaseDate": "2025",
       "externalIds": {
-        "tmdb": "1357305"
+        "tmdb": "1357305",
+        "imdb": "tt34463310",
+        "letterboxd": "detective-chinatown-1900"
       },
       "awardYear": 2025,
       "winner": "陈思诚、戴墨",
@@ -100,7 +111,12 @@
       "awardYear": 2025,
       "awardOrder": 17,
       "award": "最佳录音",
-      "winner": "王丹戎"
+      "winner": "王丹戎",
+      "externalIds": {
+        "imdb": "tt32843258",
+        "tmdb": "1298727",
+        "letterboxd": "the-volunteers-the-battle-of-life-and-death"
+      }
     },
     {
       "id": "golden-rooster-2025-best-opera-film-84317226",
@@ -117,7 +133,12 @@
       "awardYear": 2025,
       "awardOrder": 16,
       "award": "最佳摄影",
-      "winner": "赵非"
+      "winner": "赵非",
+      "externalIds": {
+        "imdb": "tt32843258",
+        "tmdb": "1298727",
+        "letterboxd": "the-volunteers-the-battle-of-life-and-death"
+      }
     },
     {
       "id": "golden-rooster-2025-best-feature-film-58770383",
@@ -126,7 +147,9 @@
       "releaseDate": "2024",
       "externalIds": {
         "imdb": "tt31807233",
-        "douban": "36154853"
+        "douban": "36154853",
+        "tmdb": "1260951",
+        "letterboxd": "her-story-2024"
       },
       "awardYear": 2025,
       "winner": "邵艺辉",
@@ -139,7 +162,9 @@
       "title": "小小的我",
       "releaseDate": "2024",
       "externalIds": {
-        "tmdb": "1278101"
+        "tmdb": "1278101",
+        "imdb": "tt30476518",
+        "letterboxd": "big-world-2024"
       },
       "awardYear": 2025,
       "winner": "易烊千玺",
@@ -153,7 +178,12 @@
       "awardYear": 2025,
       "winner": "袁富华",
       "award": "最佳男配角",
-      "awardOrder": 8
+      "awardOrder": 8,
+      "externalIds": {
+        "imdb": "tt29429728",
+        "tmdb": "1241924",
+        "letterboxd": "the-dumpling-queen"
+      }
     },
     {
       "id": "golden-rooster-2025-best-documentary-science-48547933",
@@ -179,7 +209,12 @@
       "awardYear": 2025,
       "awardOrder": 18,
       "award": "最佳美术",
-      "winner": "韩忠、马晓飞"
+      "winner": "韩忠、马晓飞",
+      "externalIds": {
+        "imdb": "tt31888816",
+        "tmdb": "1241486",
+        "letterboxd": "decoded"
+      }
     },
     {
       "id": "golden-rooster-2025-best-animation-79362414",
@@ -188,7 +223,8 @@
       "releaseDate": "2025",
       "externalIds": {
         "tmdb": "980477",
-        "imdb": "tt34956443"
+        "imdb": "tt34956443",
+        "letterboxd": "ne-zha-2"
       },
       "awardYear": 2025,
       "awardOrder": 14,
@@ -201,7 +237,12 @@
       "awardYear": 2025,
       "awardOrder": 19,
       "award": "最佳音乐",
-      "winner": "翟锦彦"
+      "winner": "翟锦彦",
+      "externalIds": {
+        "imdb": "tt34388866",
+        "tmdb": "1356587",
+        "letterboxd": "the-lychee-road"
+      }
     },
     {
       "id": "golden-rooster-2025-jury-special-prize-57384811",
@@ -209,7 +250,12 @@
       "title": "志愿军：存亡之战",
       "awardYear": 2025,
       "awardOrder": 2,
-      "award": "评委会特别奖"
+      "award": "评委会特别奖",
+      "externalIds": {
+        "imdb": "tt32843258",
+        "tmdb": "1298727",
+        "letterboxd": "the-volunteers-the-battle-of-life-and-death"
+      }
     },
     {
       "id": "golden-rooster-2024-best-low-budget-feature-92664851",
@@ -234,7 +280,12 @@
       "awardYear": 2024,
       "awardOrder": 19,
       "award": "最佳剪辑",
-      "winner": "周肖林、申奥"
+      "winner": "周肖林、申奥",
+      "externalIds": {
+        "imdb": "tt28076784",
+        "tmdb": "1121612",
+        "letterboxd": "no-more-bets"
+      }
     },
     {
       "id": "golden-rooster-2024-best-foreign-language-film-27165450",
@@ -243,7 +294,8 @@
       "releaseDate": "2023",
       "externalIds": {
         "tmdb": "872585",
-        "imdb": "tt15398776"
+        "imdb": "tt15398776",
+        "letterboxd": "oppenheimer-2023"
       },
       "awardYear": 2024,
       "awardOrder": 15,
@@ -257,7 +309,12 @@
       "awardYear": 2024,
       "winner": "李庚希",
       "award": "最佳女主角",
-      "awardOrder": 7
+      "awardOrder": 7,
+      "externalIds": {
+        "imdb": "tt27935495",
+        "tmdb": "1212009",
+        "letterboxd": "viva-la-vida-2024"
+      }
     },
     {
       "id": "golden-rooster-2024-best-supporting-actress-69852821",
@@ -277,7 +334,12 @@
       "awardYear": 2024,
       "winner": "陈凯歌",
       "award": "最佳导演",
-      "awardOrder": 4
+      "awardOrder": 4,
+      "externalIds": {
+        "imdb": "tt22185176",
+        "tmdb": "1076500",
+        "letterboxd": "the-volunteers-to-the-war"
+      }
     },
     {
       "id": "golden-rooster-2024-best-directorial-debut-32760820",
@@ -295,7 +357,12 @@
       "awardYear": 2024,
       "awardOrder": 20,
       "award": "最佳录音",
-      "winner": "王钢、刘晓莎"
+      "winner": "王钢、刘晓莎",
+      "externalIds": {
+        "imdb": "tt30829309",
+        "tmdb": "1228891",
+        "letterboxd": "pegasus-2"
+      }
     },
     {
       "id": "golden-rooster-2024-best-opera-film-24024791",
@@ -312,7 +379,12 @@
       "awardYear": 2024,
       "awardOrder": 16,
       "award": "最佳摄影",
-      "winner": "钟锐、钱添添"
+      "winner": "钟锐、钱添添",
+      "externalIds": {
+        "imdb": "tt20865078",
+        "tmdb": "1006485",
+        "letterboxd": "one-and-only-2023"
+      }
     },
     {
       "id": "golden-rooster-2024-best-feature-film-76709098",
@@ -322,7 +394,12 @@
       "awardYear": 2024,
       "winner": "张艺谋",
       "award": "最佳故事片",
-      "awardOrder": 1
+      "awardOrder": 1,
+      "externalIds": {
+        "imdb": "tt28258332",
+        "tmdb": "1147596",
+        "letterboxd": "article-20"
+      }
     },
     {
       "id": "golden-rooster-2024-best-actor-93874582",
@@ -332,7 +409,12 @@
       "awardYear": 2024,
       "winner": "雷佳音",
       "award": "最佳男主角",
-      "awardOrder": 6
+      "awardOrder": 6,
+      "externalIds": {
+        "imdb": "tt28258332",
+        "tmdb": "1147596",
+        "letterboxd": "article-20"
+      }
     },
     {
       "id": "golden-rooster-2024-best-supporting-actor-65090969",
@@ -342,7 +424,12 @@
       "awardYear": 2024,
       "winner": "王骁",
       "award": "最佳男配角",
-      "awardOrder": 8
+      "awardOrder": 8,
+      "externalIds": {
+        "imdb": "tt28212677",
+        "tmdb": "1109586",
+        "letterboxd": "endless-journey"
+      }
     },
     {
       "id": "golden-rooster-2024-best-documentary-science-33389365",
@@ -350,7 +437,12 @@
       "title": "里斯本丸沉没",
       "awardYear": 2024,
       "awardOrder": 11,
-      "award": "最佳纪录科教片"
+      "award": "最佳纪录科教片",
+      "externalIds": {
+        "imdb": "tt33095194",
+        "tmdb": "1305459",
+        "letterboxd": "the-sinking-of-the-lisbon-maru"
+      }
     },
     {
       "id": "golden-rooster-2024-best-screenplay-38830882",
@@ -360,7 +452,12 @@
       "awardYear": 2024,
       "awardOrder": 3,
       "award": "最佳编剧",
-      "winner": "韩延、李弗"
+      "winner": "韩延、李弗",
+      "externalIds": {
+        "imdb": "tt27935495",
+        "tmdb": "1212009",
+        "letterboxd": "viva-la-vida-2024"
+      }
     },
     {
       "id": "golden-rooster-2024-best-art-direction-63484706",
@@ -369,7 +466,12 @@
       "awardYear": 2024,
       "awardOrder": 18,
       "award": "最佳美术",
-      "winner": "赵学昊"
+      "winner": "赵学昊",
+      "externalIds": {
+        "imdb": "tt30829309",
+        "tmdb": "1228891",
+        "letterboxd": "pegasus-2"
+      }
     },
     {
       "id": "golden-rooster-2024-best-animation-10666985",
@@ -377,7 +479,12 @@
       "title": "守龙者",
       "awardYear": 2024,
       "awardOrder": 14,
-      "award": "最佳美术片"
+      "award": "最佳美术片",
+      "externalIds": {
+        "imdb": "tt7093904",
+        "tmdb": "588648",
+        "letterboxd": "dragonkeeper"
+      }
     },
     {
       "id": "golden-rooster-2024-best-music-47415139",
@@ -387,7 +494,12 @@
       "awardYear": 2024,
       "awardOrder": 17,
       "award": "最佳音乐",
-      "winner": "彭飞"
+      "winner": "彭飞",
+      "externalIds": {
+        "imdb": "tt28212677",
+        "tmdb": "1109586",
+        "letterboxd": "endless-journey"
+      }
     },
     {
       "id": "golden-rooster-2024-jury-special-prize-90188900",
@@ -396,7 +508,12 @@
       "releaseDate": "2023",
       "awardYear": 2024,
       "awardOrder": 2,
-      "award": "评委会特别奖"
+      "award": "评委会特别奖",
+      "externalIds": {
+        "imdb": "tt22185176",
+        "tmdb": "1076500",
+        "letterboxd": "the-volunteers-to-the-war"
+      }
     },
     {
       "id": "golden-rooster-2023-best-low-budget-feature-29234932",
@@ -421,7 +538,8 @@
       "releaseDate": "2023",
       "externalIds": {
         "tmdb": "724495",
-        "imdb": "tt16565742"
+        "imdb": "tt16565742",
+        "letterboxd": "hidden-blade"
       },
       "awardYear": 2023,
       "awardOrder": 20,
@@ -434,7 +552,12 @@
       "title": "燃烧的巴黎圣母院",
       "awardYear": 2023,
       "awardOrder": 11,
-      "award": "最佳外语片"
+      "award": "最佳外语片",
+      "externalIds": {
+        "imdb": "tt12264966",
+        "tmdb": "811596",
+        "letterboxd": "notre-dame-on-fire"
+      }
     },
     {
       "id": "golden-rooster-2023-best-actress-30705233",
@@ -461,7 +584,8 @@
       "releaseDate": "2023",
       "externalIds": {
         "tmdb": "724495",
-        "imdb": "tt16565742"
+        "imdb": "tt16565742",
+        "letterboxd": "hidden-blade"
       },
       "awardYear": 2023,
       "winner": "程耳",
@@ -476,7 +600,12 @@
       "awardYear": 2023,
       "winner": "刘晓世",
       "award": "最佳导演处女作",
-      "awardOrder": 9
+      "awardOrder": 9,
+      "externalIds": {
+        "imdb": "tt22058628",
+        "tmdb": "1012837",
+        "letterboxd": "born-to-fly"
+      }
     },
     {
       "id": "golden-rooster-2023-best-sound-99128603",
@@ -485,7 +614,8 @@
       "releaseDate": "2023",
       "externalIds": {
         "tmdb": "842675",
-        "imdb": "tt13539646"
+        "imdb": "tt13539646",
+        "letterboxd": "the-wandering-earth-ii"
       },
       "awardYear": 2023,
       "awardOrder": 16,
@@ -507,7 +637,8 @@
       "releaseDate": "2023",
       "externalIds": {
         "tmdb": "856289",
-        "imdb": "tt6979756"
+        "imdb": "tt6979756",
+        "letterboxd": "creation-of-the-gods-i-kingdom-of-storms"
       },
       "awardYear": 2023,
       "awardOrder": 17,
@@ -521,7 +652,8 @@
       "releaseDate": "2023",
       "externalIds": {
         "tmdb": "856289",
-        "imdb": "tt6979756"
+        "imdb": "tt6979756",
+        "letterboxd": "creation-of-the-gods-i-kingdom-of-storms"
       },
       "awardYear": 2023,
       "winner": "乌尔善",
@@ -535,7 +667,8 @@
       "releaseDate": "2023",
       "externalIds": {
         "tmdb": "724495",
-        "imdb": "tt16565742"
+        "imdb": "tt16565742",
+        "letterboxd": "hidden-blade"
       },
       "awardYear": 2023,
       "winner": "梁朝伟",
@@ -549,7 +682,8 @@
       "releaseDate": "2023",
       "externalIds": {
         "tmdb": "856289",
-        "imdb": "tt6979756"
+        "imdb": "tt6979756",
+        "letterboxd": "creation-of-the-gods-i-kingdom-of-storms"
       },
       "awardYear": 2023,
       "winner": "李雪健",
@@ -571,7 +705,12 @@
       "awardYear": 2023,
       "awardOrder": 8,
       "award": "最佳编剧",
-      "winner": "孔大山、王一通"
+      "winner": "孔大山、王一通",
+      "externalIds": {
+        "imdb": "tt15072612",
+        "tmdb": "851977",
+        "letterboxd": "journey-to-the-west-2021"
+      }
     },
     {
       "id": "golden-rooster-2023-best-art-direction-65413768",
@@ -580,7 +719,12 @@
       "awardYear": 2023,
       "awardOrder": 18,
       "award": "最佳美术",
-      "winner": "李淼"
+      "winner": "李淼",
+      "externalIds": {
+        "imdb": "tt22049410",
+        "tmdb": "1022145",
+        "letterboxd": "home-coming-2022"
+      }
     },
     {
       "id": "golden-rooster-2023-best-animation-14436841",
@@ -588,7 +732,12 @@
       "title": "长安三万里",
       "awardYear": 2023,
       "awardOrder": 15,
-      "award": "最佳美术片"
+      "award": "最佳美术片",
+      "externalIds": {
+        "imdb": "tt27922374",
+        "tmdb": "1089654",
+        "letterboxd": "changan"
+      }
     },
     {
       "id": "golden-rooster-2023-best-music-34022289",
@@ -606,7 +755,8 @@
       "releaseDate": "2023",
       "externalIds": {
         "tmdb": "842675",
-        "imdb": "tt13539646"
+        "imdb": "tt13539646",
+        "letterboxd": "the-wandering-earth-ii"
       },
       "awardYear": 2023,
       "awardOrder": 2,
@@ -672,7 +822,8 @@
       "releaseDate": "2022",
       "externalIds": {
         "tmdb": "926899",
-        "imdb": "tt15783426"
+        "imdb": "tt15783426",
+        "letterboxd": "the-house-2022-1"
       },
       "awardYear": 2022,
       "winner": "齐溪",
@@ -686,7 +837,8 @@
       "releaseDate": "2021",
       "externalIds": {
         "tmdb": "752623",
-        "imdb": "tt13462900"
+        "imdb": "tt13462900",
+        "letterboxd": "the-battle-at-lake-changjin"
       },
       "awardYear": 2022,
       "winner": "陈凯歌、徐克、林超贤",
@@ -700,7 +852,8 @@
       "releaseDate": "2022",
       "externalIds": {
         "tmdb": "938008",
-        "imdb": "tt15801594"
+        "imdb": "tt15801594",
+        "letterboxd": "lighting-up-the-stars"
       },
       "awardYear": 2022,
       "winner": "刘江江",
@@ -714,7 +867,8 @@
       "releaseDate": "2022",
       "externalIds": {
         "tmdb": "888195",
-        "imdb": "tt13317320"
+        "imdb": "tt13317320",
+        "letterboxd": "snipers-2022"
       },
       "awardYear": 2022,
       "awardOrder": 16,
@@ -736,7 +890,8 @@
       "releaseDate": "2022",
       "externalIds": {
         "tmdb": "888195",
-        "imdb": "tt13317320"
+        "imdb": "tt13317320",
+        "letterboxd": "snipers-2022"
       },
       "awardYear": 2022,
       "awardOrder": 17,
@@ -750,7 +905,8 @@
       "releaseDate": "2021",
       "externalIds": {
         "tmdb": "752623",
-        "imdb": "tt13462900"
+        "imdb": "tt13462900",
+        "letterboxd": "the-battle-at-lake-changjin"
       },
       "awardYear": 2022,
       "winner": "陈凯歌、徐克、林超贤",
@@ -764,7 +920,8 @@
       "releaseDate": "2022",
       "externalIds": {
         "tmdb": "938008",
-        "imdb": "tt15801594"
+        "imdb": "tt15801594",
+        "letterboxd": "lighting-up-the-stars"
       },
       "awardYear": 2022,
       "winner": "朱一龙",
@@ -787,7 +944,12 @@
       "title": "1950他们正年轻",
       "awardYear": 2022,
       "awardOrder": 10,
-      "award": "最佳纪录片"
+      "award": "最佳纪录片",
+      "externalIds": {
+        "imdb": "tt15386758",
+        "tmdb": "869543",
+        "letterboxd": "remembering-1950"
+      }
     },
     {
       "id": "golden-rooster-2022-best-screenplay-95538829",
@@ -810,7 +972,8 @@
       "releaseDate": "2022",
       "externalIds": {
         "tmdb": "928344",
-        "imdb": "tt14557302"
+        "imdb": "tt14557302",
+        "letterboxd": "moon-man-2022"
       },
       "awardYear": 2022,
       "awardOrder": 18,
@@ -823,7 +986,12 @@
       "title": "熊出没·重返地球",
       "awardYear": 2022,
       "awardOrder": 15,
-      "award": "最佳美术片"
+      "award": "最佳美术片",
+      "externalIds": {
+        "imdb": "tt17081112",
+        "tmdb": "931404",
+        "letterboxd": "boonie-bears-back-to-earth"
+      }
     },
     {
       "id": "golden-rooster-2022-best-music-10708537",
@@ -832,7 +1000,8 @@
       "releaseDate": "2022",
       "externalIds": {
         "tmdb": "928344",
-        "imdb": "tt14557302"
+        "imdb": "tt14557302",
+        "letterboxd": "moon-man-2022"
       },
       "awardYear": 2022,
       "awardOrder": 19,
@@ -845,7 +1014,12 @@
       "title": "我和我的父辈",
       "awardYear": 2022,
       "awardOrder": 2,
-      "award": "评委会特别奖"
+      "award": "评委会特别奖",
+      "externalIds": {
+        "imdb": "tt15465312",
+        "tmdb": "869724",
+        "letterboxd": "my-country-my-parents"
+      }
     },
     {
       "id": "golden-rooster-2021-best-low-budget-feature-83713029",
@@ -853,7 +1027,12 @@
       "title": "冰下的鱼",
       "awardYear": 2021,
       "awardOrder": 12,
-      "award": "最佳中小成本故事片"
+      "award": "最佳中小成本故事片",
+      "externalIds": {
+        "imdb": "tt13276318",
+        "tmdb": "819205",
+        "letterboxd": "fish-under-the-ice"
+      }
     },
     {
       "id": "golden-rooster-2021-best-children-film-06039021",
@@ -861,7 +1040,12 @@
       "title": "再见吧！少年",
       "awardYear": 2021,
       "awardOrder": 13,
-      "award": "最佳儿童片"
+      "award": "最佳儿童片",
+      "externalIds": {
+        "imdb": "tt12695058",
+        "tmdb": "723832",
+        "letterboxd": "let-life-be-beautiful"
+      }
     },
     {
       "id": "golden-rooster-2021-best-editing-79295854",
@@ -871,7 +1055,12 @@
       "awardYear": 2021,
       "awardOrder": 20,
       "award": "最佳剪辑",
-      "winner": "钟炜钊"
+      "winner": "钟炜钊",
+      "externalIds": {
+        "imdb": "tt9597838",
+        "tmdb": "559974",
+        "letterboxd": "shock-wave-2"
+      }
     },
     {
       "id": "golden-rooster-2021-best-foreign-language-film-69831792",
@@ -879,7 +1068,12 @@
       "title": "困在时间里的父亲",
       "awardYear": 2021,
       "awardOrder": 11,
-      "award": "最佳外语片"
+      "award": "最佳外语片",
+      "externalIds": {
+        "imdb": "tt10272386",
+        "tmdb": "600354",
+        "letterboxd": "the-father-2020"
+      }
     },
     {
       "id": "golden-rooster-2021-best-actress-29641320",
@@ -888,7 +1082,8 @@
       "releaseDate": "2021",
       "externalIds": {
         "tmdb": "776503",
-        "imdb": "tt13364790"
+        "imdb": "tt13364790",
+        "letterboxd": "hi-mom-2021"
       },
       "awardYear": 2021,
       "winner": "张小斐",
@@ -916,7 +1111,8 @@
       "releaseDate": "2021",
       "externalIds": {
         "tmdb": "602334",
-        "imdb": "tt11448076"
+        "imdb": "tt11448076",
+        "letterboxd": "cliff-walkers"
       },
       "awardYear": 2021,
       "winner": "张艺谋",
@@ -930,7 +1126,12 @@
       "awardYear": 2021,
       "winner": "旦真旺甲",
       "award": "最佳导演处女作",
-      "awardOrder": 9
+      "awardOrder": 9,
+      "externalIds": {
+        "imdb": "tt13105114",
+        "tmdb": "743209",
+        "letterboxd": "film:664751"
+      }
     },
     {
       "id": "golden-rooster-2021-best-sound-27330729",
@@ -939,7 +1140,8 @@
       "releaseDate": "2020",
       "externalIds": {
         "tmdb": "575818",
-        "imdb": "tt8959680"
+        "imdb": "tt8959680",
+        "letterboxd": "one-second-2020"
       },
       "awardYear": 2021,
       "awardOrder": 16,
@@ -961,7 +1163,8 @@
       "releaseDate": "2021",
       "externalIds": {
         "tmdb": "602334",
-        "imdb": "tt11448076"
+        "imdb": "tt11448076",
+        "letterboxd": "cliff-walkers"
       },
       "awardYear": 2021,
       "awardOrder": 17,
@@ -975,7 +1178,12 @@
       "awardYear": 2021,
       "winner": "陈力",
       "award": "最佳故事片",
-      "awardOrder": 1
+      "awardOrder": 1,
+      "externalIds": {
+        "imdb": "tt14799356",
+        "tmdb": "842683",
+        "letterboxd": "island-keeper"
+      }
     },
     {
       "id": "golden-rooster-2021-best-actor-01421861",
@@ -984,7 +1192,8 @@
       "releaseDate": "2021",
       "externalIds": {
         "tmdb": "602334",
-        "imdb": "tt11448076"
+        "imdb": "tt11448076",
+        "letterboxd": "cliff-walkers"
       },
       "awardYear": 2021,
       "winner": "张译",
@@ -998,7 +1207,8 @@
       "releaseDate": "2020",
       "externalIds": {
         "tmdb": "575818",
-        "imdb": "tt8959680"
+        "imdb": "tt8959680",
+        "letterboxd": "one-second-2020"
       },
       "awardYear": 2021,
       "winner": "范伟",
@@ -1020,7 +1230,12 @@
       "awardYear": 2021,
       "awardOrder": 8,
       "award": "最佳编剧",
-      "winner": "余曦、黄欣、赵宁宇"
+      "winner": "余曦、黄欣、赵宁宇",
+      "externalIds": {
+        "imdb": "tt12624504",
+        "tmdb": "757587",
+        "letterboxd": "1921-2021"
+      }
     },
     {
       "id": "golden-rooster-2021-best-art-direction-26080104",
@@ -1029,7 +1244,12 @@
       "awardYear": 2021,
       "awardOrder": 18,
       "award": "最佳美术",
-      "winner": "霍廷霄"
+      "winner": "霍廷霄",
+      "externalIds": {
+        "imdb": "tt14922172",
+        "tmdb": "780316",
+        "letterboxd": "the-pioneer-2021"
+      }
     },
     {
       "id": "golden-rooster-2021-best-animation-38184457",
@@ -1037,7 +1257,12 @@
       "title": "白蛇2：青蛇劫起",
       "awardYear": 2021,
       "awardOrder": 15,
-      "award": "最佳美术片"
+      "award": "最佳美术片",
+      "externalIds": {
+        "imdb": "tt15000314",
+        "tmdb": "795607",
+        "letterboxd": "green-snake-2021"
+      }
     },
     {
       "id": "golden-rooster-2021-best-music-25609434",
@@ -1046,7 +1271,8 @@
       "releaseDate": "2021",
       "externalIds": {
         "tmdb": "848439",
-        "imdb": "tt13696296"
+        "imdb": "tt13696296",
+        "letterboxd": "chinese-doctors"
       },
       "awardYear": 2021,
       "awardOrder": 19,
@@ -1059,7 +1285,12 @@
       "title": "我和我的家乡",
       "awardYear": 2021,
       "awardOrder": 2,
-      "award": "评委会特别奖"
+      "award": "评委会特别奖",
+      "externalIds": {
+        "imdb": "tt12363162",
+        "tmdb": "734778",
+        "letterboxd": "my-people-my-homeland"
+      }
     },
     {
       "id": "golden-rooster-2020-best-low-budget-feature-75389099",
@@ -1084,7 +1315,8 @@
       "releaseDate": "2019",
       "externalIds": {
         "tmdb": "575813",
-        "imdb": "tt9586294"
+        "imdb": "tt9586294",
+        "letterboxd": "better-days-2019"
       },
       "awardYear": 2020,
       "awardOrder": 18,
@@ -1098,7 +1330,8 @@
       "releaseDate": "2019",
       "externalIds": {
         "tmdb": "575813",
-        "imdb": "tt9586294"
+        "imdb": "tt9586294",
+        "letterboxd": "better-days-2019"
       },
       "awardYear": 2020,
       "winner": "周冬雨",
@@ -1112,7 +1345,8 @@
       "releaseDate": "2019",
       "externalIds": {
         "tmdb": "589712",
-        "imdb": "tt10218664"
+        "imdb": "tt10218664",
+        "letterboxd": "the-captain-2019"
       },
       "awardYear": 2020,
       "winner": "袁泉",
@@ -1144,7 +1378,12 @@
       "awardYear": 2020,
       "awardOrder": 15,
       "award": "最佳录音",
-      "winner": "吴江"
+      "winner": "吴江",
+      "externalIds": {
+        "imdb": "tt10564446",
+        "tmdb": "640293",
+        "letterboxd": "only-cloud-knows"
+      }
     },
     {
       "id": "golden-rooster-2020-best-opera-film-73129529",
@@ -1161,7 +1400,8 @@
       "releaseDate": "2020",
       "externalIds": {
         "tmdb": "541560",
-        "imdb": "tt10670442"
+        "imdb": "tt10670442",
+        "letterboxd": "leap-2020"
       },
       "awardYear": 2020,
       "awardOrder": 16,
@@ -1175,7 +1415,8 @@
       "releaseDate": "2020",
       "externalIds": {
         "tmdb": "541560",
-        "imdb": "tt10670442"
+        "imdb": "tt10670442",
+        "letterboxd": "leap-2020"
       },
       "awardYear": 2020,
       "winner": "陈可辛",
@@ -1189,7 +1430,8 @@
       "releaseDate": "2019",
       "externalIds": {
         "tmdb": "605375",
-        "imdb": "tt10218674"
+        "imdb": "tt10218674",
+        "letterboxd": "the-bravest"
       },
       "awardYear": 2020,
       "winner": "黄晓明",
@@ -1203,7 +1445,8 @@
       "releaseDate": "2019",
       "externalIds": {
         "tmdb": "605375",
-        "imdb": "tt10218674"
+        "imdb": "tt10218674",
+        "letterboxd": "the-bravest"
       },
       "awardYear": 2020,
       "winner": "印小天",
@@ -1225,7 +1468,8 @@
       "releaseDate": "2020",
       "externalIds": {
         "tmdb": "541560",
-        "imdb": "tt10670442"
+        "imdb": "tt10670442",
+        "letterboxd": "leap-2020"
       },
       "awardYear": 2020,
       "awardOrder": 8,
@@ -1239,7 +1483,12 @@
       "awardYear": 2020,
       "awardOrder": 17,
       "award": "最佳美术",
-      "winner": "宋军、东智良、郭钟山"
+      "winner": "宋军、东智良、郭钟山",
+      "externalIds": {
+        "imdb": "tt10074536",
+        "tmdb": "611690",
+        "letterboxd": "liberation-2019"
+      }
     },
     {
       "id": "golden-rooster-2020-best-animation-74233586",
@@ -1248,7 +1497,8 @@
       "releaseDate": "2019",
       "externalIds": {
         "tmdb": "615453",
-        "imdb": "tt10627720"
+        "imdb": "tt10627720",
+        "letterboxd": "ne-zha"
       },
       "awardYear": 2020,
       "awardOrder": 14,
@@ -1261,7 +1511,8 @@
       "releaseDate": "2019",
       "externalIds": {
         "tmdb": "612070",
-        "imdb": "tt10147382"
+        "imdb": "tt10147382",
+        "letterboxd": "my-people-my-country"
       },
       "awardYear": 2020,
       "awardOrder": 2,
@@ -1273,7 +1524,12 @@
       "title": "红花绿叶",
       "awardYear": 2019,
       "awardOrder": 11,
-      "award": "最佳中小成本故事片"
+      "award": "最佳中小成本故事片",
+      "externalIds": {
+        "imdb": "tt9349016",
+        "tmdb": "551679",
+        "letterboxd": "red-flowers-and-green-leaves"
+      }
     },
     {
       "id": "golden-rooster-2019-best-children-film-84468869",
@@ -1299,7 +1555,8 @@
       "releaseDate": "2019",
       "externalIds": {
         "tmdb": "575452",
-        "imdb": "tt9581076"
+        "imdb": "tt9581076",
+        "letterboxd": "so-long-my-son"
       },
       "awardYear": 2019,
       "winner": "咏梅",
@@ -1313,7 +1570,12 @@
       "awardYear": 2019,
       "winner": "吴玉芳",
       "award": "最佳女配角",
-      "awardOrder": 6
+      "awardOrder": 6,
+      "externalIds": {
+        "imdb": "tt10097364",
+        "tmdb": "613667",
+        "letterboxd": "send-me-to-the-clouds"
+      }
     },
     {
       "id": "golden-rooster-2019-best-director-93700403",
@@ -1322,7 +1584,8 @@
       "releaseDate": "2018",
       "externalIds": {
         "tmdb": "460555",
-        "imdb": "tt6878882"
+        "imdb": "tt6878882",
+        "letterboxd": "operation-red-sea"
       },
       "awardYear": 2019,
       "winner": "林超贤",
@@ -1336,7 +1599,8 @@
       "releaseDate": "2018",
       "externalIds": {
         "tmdb": "532753",
-        "imdb": "tt7362036"
+        "imdb": "tt7362036",
+        "letterboxd": "dying-to-survive"
       },
       "awardYear": 2019,
       "winner": "文牧野",
@@ -1350,7 +1614,8 @@
       "releaseDate": "2019",
       "externalIds": {
         "tmdb": "535167",
-        "imdb": "tt7605074"
+        "imdb": "tt7605074",
+        "letterboxd": "the-wandering-earth"
       },
       "awardYear": 2019,
       "awardOrder": 15,
@@ -1372,7 +1637,8 @@
       "releaseDate": "2017",
       "externalIds": {
         "tmdb": "428786",
-        "imdb": "tt6157626"
+        "imdb": "tt6157626",
+        "letterboxd": "legend-of-the-demon-cat"
       },
       "awardYear": 2019,
       "awardOrder": 16,
@@ -1386,7 +1652,8 @@
       "releaseDate": "2019",
       "externalIds": {
         "tmdb": "535167",
-        "imdb": "tt7605074"
+        "imdb": "tt7605074",
+        "letterboxd": "the-wandering-earth"
       },
       "awardYear": 2019,
       "winner": "郭帆",
@@ -1400,7 +1667,8 @@
       "releaseDate": "2019",
       "externalIds": {
         "tmdb": "575452",
-        "imdb": "tt9581076"
+        "imdb": "tt9581076",
+        "letterboxd": "so-long-my-son"
       },
       "awardYear": 2019,
       "winner": "王景春",
@@ -1414,7 +1682,12 @@
       "awardYear": 2019,
       "winner": "王志飞",
       "award": "最佳男配角",
-      "awardOrder": 5
+      "awardOrder": 5,
+      "externalIds": {
+        "imdb": "tt10734292",
+        "tmdb": "620205",
+        "letterboxd": "the-bugle-from-gutian"
+      }
     },
     {
       "id": "golden-rooster-2019-best-science-film-45176159",
@@ -1439,7 +1712,8 @@
       "releaseDate": "2019",
       "externalIds": {
         "tmdb": "575452",
-        "imdb": "tt9581076"
+        "imdb": "tt9581076",
+        "letterboxd": "so-long-my-son"
       },
       "awardYear": 2019,
       "awardOrder": 7,
@@ -1453,7 +1727,8 @@
       "releaseDate": "2017",
       "externalIds": {
         "tmdb": "428786",
-        "imdb": "tt6157626"
+        "imdb": "tt6157626",
+        "letterboxd": "legend-of-the-demon-cat"
       },
       "awardYear": 2019,
       "awardOrder": 17,
@@ -1475,7 +1750,12 @@
       "awardYear": 2019,
       "awardOrder": 18,
       "award": "最佳音乐",
-      "winner": "居文沛"
+      "winner": "居文沛",
+      "externalIds": {
+        "imdb": "tt10734292",
+        "tmdb": "620205",
+        "letterboxd": "the-bugle-from-gutian"
+      }
     },
     {
       "id": "golden-rooster-2017-best-low-budget-feature-14396238",
@@ -1505,7 +1785,8 @@
       "releaseDate": "2015",
       "externalIds": {
         "tmdb": "362154",
-        "imdb": "tt4819560"
+        "imdb": "tt4819560",
+        "letterboxd": "saving-mr-wu"
       },
       "awardYear": 2017,
       "awardOrder": 20,
@@ -1519,7 +1800,8 @@
       "releaseDate": "2016",
       "externalIds": {
         "tmdb": "393445",
-        "imdb": "tt5918090"
+        "imdb": "tt5918090",
+        "letterboxd": "i-am-not-madame-bovary"
       },
       "awardYear": 2017,
       "winner": "范冰冰",
@@ -1542,7 +1824,8 @@
       "releaseDate": "2016",
       "externalIds": {
         "tmdb": "393445",
-        "imdb": "tt5918090"
+        "imdb": "tt5918090",
+        "letterboxd": "i-am-not-madame-bovary"
       },
       "awardYear": 2017,
       "winner": "冯小刚",
@@ -1565,7 +1848,12 @@
       "awardYear": 2017,
       "awardOrder": 16,
       "award": "最佳录音",
-      "winner": "黄铮"
+      "winner": "黄铮",
+      "externalIds": {
+        "imdb": "tt5596352",
+        "tmdb": "388403",
+        "letterboxd": "chongqing-hot-pot"
+      }
     },
     {
       "id": "golden-rooster-2017-best-opera-film-58333989",
@@ -1591,7 +1879,8 @@
       "releaseDate": "2016",
       "externalIds": {
         "tmdb": "408620",
-        "imdb": "tt6044910"
+        "imdb": "tt6044910",
+        "letterboxd": "operation-mekong"
       },
       "awardYear": 2017,
       "winner": "林超贤",
@@ -1619,7 +1908,8 @@
       "releaseDate": "2016",
       "externalIds": {
         "tmdb": "393445",
-        "imdb": "tt5918090"
+        "imdb": "tt5918090",
+        "letterboxd": "i-am-not-madame-bovary"
       },
       "awardYear": 2017,
       "winner": "于和伟",
@@ -1633,7 +1923,8 @@
       "releaseDate": "2015",
       "externalIds": {
         "tmdb": "362154",
-        "imdb": "tt4819560"
+        "imdb": "tt4819560",
+        "letterboxd": "saving-mr-wu"
       },
       "awardYear": 2017,
       "winner": "王千源",
@@ -1663,7 +1954,8 @@
       "releaseDate": "2015",
       "externalIds": {
         "tmdb": "361278",
-        "imdb": "tt4701702"
+        "imdb": "tt4701702",
+        "letterboxd": "mr-six"
       },
       "awardYear": 2017,
       "awardOrder": 8,
@@ -1699,7 +1991,12 @@
       "awardYear": 2017,
       "awardOrder": 19,
       "award": "最佳音乐",
-      "winner": "叶小钢"
+      "winner": "叶小钢",
+      "externalIds": {
+        "imdb": "tt4837008",
+        "tmdb": "493546",
+        "letterboxd": "cairo-declaration"
+      }
     },
     {
       "id": "golden-rooster-2015-best-actress-28982605",
@@ -1715,7 +2012,12 @@
       "title": "全民目击",
       "awardYear": 2015,
       "winner": "邓家佳",
-      "award": "最佳女配角"
+      "award": "最佳女配角",
+      "externalIds": {
+        "imdb": "tt3204696",
+        "tmdb": "225877",
+        "letterboxd": "silent-witness-2013"
+      }
     },
     {
       "id": "golden-rooster-2015-best-director-10225994",
@@ -1723,7 +2025,8 @@
       "title": "智取威虎山",
       "externalIds": {
         "tmdb": "294992",
-        "imdb": "tt3950078"
+        "imdb": "tt3950078",
+        "letterboxd": "the-taking-of-tiger-mountain"
       },
       "awardYear": 2015,
       "winner": "徐克",
@@ -1735,7 +2038,12 @@
       "title": "一个勺子",
       "awardYear": 2015,
       "winner": "陈建斌",
-      "award": "最佳导演处女作"
+      "award": "最佳导演处女作",
+      "externalIds": {
+        "imdb": "tt3856504",
+        "tmdb": "345725",
+        "letterboxd": "a-fool"
+      }
     },
     {
       "id": "golden-rooster-2015-best-feature-film-97007905",
@@ -1743,7 +2051,8 @@
       "title": "狼图腾",
       "externalIds": {
         "tmdb": "266058",
-        "imdb": "tt2909116"
+        "imdb": "tt2909116",
+        "letterboxd": "wolf-totem"
       },
       "awardYear": 2015,
       "winner": "让-雅克·阿诺",
@@ -1755,7 +2064,8 @@
       "title": "智取威虎山",
       "externalIds": {
         "tmdb": "294992",
-        "imdb": "tt3950078"
+        "imdb": "tt3950078",
+        "letterboxd": "the-taking-of-tiger-mountain"
       },
       "awardYear": 2015,
       "winner": "张涵予",
@@ -1767,7 +2077,8 @@
       "title": "亲爱的",
       "externalIds": {
         "tmdb": "284293",
-        "imdb": "tt3752930"
+        "imdb": "tt3752930",
+        "letterboxd": "dearest-2014"
       },
       "awardYear": 2015,
       "winner": "张译",
@@ -1779,7 +2090,12 @@
       "title": "萧红",
       "awardYear": 2013,
       "winner": "宋佳",
-      "award": "最佳女主角"
+      "award": "最佳女主角",
+      "externalIds": {
+        "imdb": "tt2779050",
+        "tmdb": "308118",
+        "letterboxd": "falling-flowers"
+      }
     },
     {
       "id": "golden-rooster-2013-best-supporting-actress-08678627",
@@ -1787,7 +2103,8 @@
       "title": "搜索",
       "externalIds": {
         "tmdb": "127864",
-        "imdb": "tt2259360"
+        "imdb": "tt2259360",
+        "letterboxd": "caught-in-the-web"
       },
       "awardYear": 2013,
       "winner": "王珞丹",
@@ -1799,7 +2116,8 @@
       "title": "中国合伙人",
       "externalIds": {
         "tmdb": "192577",
-        "imdb": "tt2278392"
+        "imdb": "tt2278392",
+        "letterboxd": "american-dreams-in-china"
       },
       "awardYear": 2013,
       "winner": "陈可辛",
@@ -1811,7 +2129,8 @@
       "title": "致我们终将逝去的青春",
       "externalIds": {
         "tmdb": "191147",
-        "imdb": "tt2765340"
+        "imdb": "tt2765340",
+        "letterboxd": "so-young"
       },
       "awardYear": 2013,
       "winner": "赵薇",
@@ -1823,7 +2142,8 @@
       "title": "中国合伙人",
       "externalIds": {
         "tmdb": "192577",
-        "imdb": "tt2278392"
+        "imdb": "tt2278392",
+        "letterboxd": "american-dreams-in-china"
       },
       "awardYear": 2013,
       "winner": "陈可辛",
@@ -1835,7 +2155,12 @@
       "title": "周恩来的四个昼夜",
       "awardYear": 2013,
       "winner": "陈力",
-      "award": "最佳故事片"
+      "award": "最佳故事片",
+      "externalIds": {
+        "imdb": "tt5051224",
+        "tmdb": "258439",
+        "letterboxd": "the-story-of-zhou-enlai"
+      }
     },
     {
       "id": "golden-rooster-2013-best-actor-66354845",
@@ -1843,7 +2168,8 @@
       "title": "一九四二",
       "externalIds": {
         "tmdb": "172385",
-        "imdb": "tt2113822"
+        "imdb": "tt2113822",
+        "letterboxd": "back-to-1942"
       },
       "awardYear": 2013,
       "winner": "张国立",
@@ -1855,7 +2181,8 @@
       "title": "中国合伙人",
       "externalIds": {
         "tmdb": "192577",
-        "imdb": "tt2278392"
+        "imdb": "tt2278392",
+        "letterboxd": "american-dreams-in-china"
       },
       "awardYear": 2013,
       "winner": "黄晓明",
@@ -1867,7 +2194,8 @@
       "title": "一代宗师",
       "externalIds": {
         "tmdb": "44865",
-        "imdb": "tt1462900"
+        "imdb": "tt1462900",
+        "letterboxd": "the-grandmaster"
       },
       "awardYear": 2013,
       "winner": "王庆祥",
@@ -1919,7 +2247,12 @@
       "title": "秋喜",
       "awardYear": 2011,
       "winner": "孙淳",
-      "award": "最佳男主角"
+      "award": "最佳男主角",
+      "externalIds": {
+        "imdb": "tt6286308",
+        "tmdb": "280491",
+        "letterboxd": "qiuxi"
+      }
     },
     {
       "id": "golden-rooster-2011-best-supporting-actor-78898337",
@@ -1927,7 +2260,12 @@
       "title": "团圆",
       "awardYear": 2011,
       "winner": "徐才根",
-      "award": "最佳男配角"
+      "award": "最佳男配角",
+      "externalIds": {
+        "imdb": "tt1587878",
+        "tmdb": "129955",
+        "letterboxd": "apart-together"
+      }
     },
     {
       "id": "golden-rooster-2009-best-actress-25575660",
@@ -1935,7 +2273,12 @@
       "title": "李米的猜想",
       "awardYear": 2009,
       "winner": "周迅",
-      "award": "最佳女主角"
+      "award": "最佳女主角",
+      "externalIds": {
+        "imdb": "tt1299370",
+        "tmdb": "75677",
+        "letterboxd": "the-equation-of-love-and-death"
+      }
     },
     {
       "id": "golden-rooster-2009-best-actress-52553124",
@@ -1943,7 +2286,12 @@
       "title": "立春",
       "awardYear": 2009,
       "winner": "蒋雯丽",
-      "award": "最佳女主角"
+      "award": "最佳女主角",
+      "externalIds": {
+        "imdb": "tt1214973",
+        "tmdb": "72219",
+        "letterboxd": "and-the-spring-comes"
+      }
     },
     {
       "id": "golden-rooster-2009-best-supporting-actress-09299732",
@@ -1959,7 +2307,12 @@
       "title": "集结号",
       "awardYear": 2009,
       "winner": "冯小刚",
-      "award": "最佳导演"
+      "award": "最佳导演",
+      "externalIds": {
+        "imdb": "tt0881200",
+        "tmdb": "14044",
+        "letterboxd": "assembly"
+      }
     },
     {
       "id": "golden-rooster-2009-best-directorial-debut-01843102",
@@ -1975,7 +2328,12 @@
       "title": "梅兰芳",
       "awardYear": 2009,
       "winner": "陈凯歌",
-      "award": "最佳故事片"
+      "award": "最佳故事片",
+      "externalIds": {
+        "imdb": "tt0851532",
+        "tmdb": "44837",
+        "letterboxd": "forever-enthralled"
+      }
     },
     {
       "id": "golden-rooster-2009-best-feature-film-96250077",
@@ -1983,7 +2341,12 @@
       "title": "集结号",
       "awardYear": 2009,
       "winner": "冯小刚",
-      "award": "最佳故事片"
+      "award": "最佳故事片",
+      "externalIds": {
+        "imdb": "tt0881200",
+        "tmdb": "14044",
+        "letterboxd": "assembly"
+      }
     },
     {
       "id": "golden-rooster-2009-best-actor-90627062",
@@ -1999,7 +2362,12 @@
       "title": "梅兰芳",
       "awardYear": 2009,
       "winner": "王学圻",
-      "award": "最佳男配角"
+      "award": "最佳男配角",
+      "externalIds": {
+        "imdb": "tt0851532",
+        "tmdb": "44837",
+        "letterboxd": "forever-enthralled"
+      }
     },
     {
       "id": "golden-rooster-2007-best-actress-43850907",
@@ -2086,7 +2454,12 @@
       "title": "我的长征",
       "awardYear": 2007,
       "winner": "王霙",
-      "award": "最佳男配角"
+      "award": "最佳男配角",
+      "externalIds": {
+        "imdb": "tt1735845",
+        "tmdb": "80658",
+        "letterboxd": "axis-of-war-my-long-march"
+      }
     },
     {
       "id": "golden-rooster-2005-best-actress-45447947",
@@ -2094,7 +2467,12 @@
       "title": "我们俩",
       "awardYear": 2005,
       "winner": "金雅琴",
-      "award": "最佳女主角"
+      "award": "最佳女主角",
+      "externalIds": {
+        "imdb": "tt0757376",
+        "tmdb": "170876",
+        "letterboxd": "you-and-me-2005"
+      }
     },
     {
       "id": "golden-rooster-2005-best-supporting-actress-87573786",
@@ -2102,7 +2480,8 @@
       "title": "孔雀",
       "externalIds": {
         "tmdb": "16146",
-        "imdb": "tt0445506"
+        "imdb": "tt0445506",
+        "letterboxd": "peacock"
       },
       "awardYear": 2005,
       "winner": "黄梅莹",
@@ -2114,7 +2493,12 @@
       "title": "我们俩",
       "awardYear": 2005,
       "winner": "马俪文",
-      "award": "最佳导演"
+      "award": "最佳导演",
+      "externalIds": {
+        "imdb": "tt0757376",
+        "tmdb": "170876",
+        "letterboxd": "you-and-me-2005"
+      }
     },
     {
       "id": "golden-rooster-2005-best-directorial-debut-40675106",
@@ -2122,7 +2506,12 @@
       "title": "静静的嘛呢石",
       "awardYear": 2005,
       "winner": "万玛才旦",
-      "award": "最佳导演处女作"
+      "award": "最佳导演处女作",
+      "externalIds": {
+        "imdb": "tt0491029",
+        "tmdb": "304678",
+        "letterboxd": "the-silent-holy-stones"
+      }
     },
     {
       "id": "golden-rooster-2005-best-feature-film-41031137",
@@ -2130,7 +2519,8 @@
       "title": "可可西里",
       "externalIds": {
         "tmdb": "12863",
-        "imdb": "tt0386651"
+        "imdb": "tt0386651",
+        "letterboxd": "mountain-patrol"
       },
       "awardYear": 2005,
       "winner": "陆川",
@@ -2142,7 +2532,12 @@
       "title": "太行山上",
       "awardYear": 2005,
       "winner": "韦廉、沈东、陈健",
-      "award": "最佳故事片"
+      "award": "最佳故事片",
+      "externalIds": {
+        "imdb": "tt0847899",
+        "tmdb": "65415",
+        "letterboxd": "on-the-mountain-of-tai-hang"
+      }
     },
     {
       "id": "golden-rooster-2005-best-actor-86495367",
@@ -2150,7 +2545,8 @@
       "title": "新警察故事",
       "externalIds": {
         "tmdb": "11647",
-        "imdb": "tt0386005"
+        "imdb": "tt0386005",
+        "letterboxd": "new-police-story"
       },
       "awardYear": 2005,
       "winner": "成龙",
@@ -2170,7 +2566,12 @@
       "title": "美丽上海",
       "awardYear": 2004,
       "winner": "郑振瑶",
-      "award": "最佳女主角"
+      "award": "最佳女主角",
+      "externalIds": {
+        "imdb": "tt0422738",
+        "tmdb": "308927",
+        "letterboxd": "shanghai-story-2004"
+      }
     },
     {
       "id": "golden-rooster-2004-best-actress-36999342",
@@ -2178,7 +2579,12 @@
       "title": "茉莉花开",
       "awardYear": 2004,
       "winner": "章子怡",
-      "award": "最佳女主角"
+      "award": "最佳女主角",
+      "externalIds": {
+        "imdb": "tt0370969",
+        "tmdb": "44217",
+        "letterboxd": "jasmine-women"
+      }
     },
     {
       "id": "golden-rooster-2004-best-director-10091994",
@@ -2186,7 +2592,12 @@
       "title": "美丽上海",
       "awardYear": 2004,
       "winner": "彭小莲",
-      "award": "最佳导演"
+      "award": "最佳导演",
+      "externalIds": {
+        "imdb": "tt0422738",
+        "tmdb": "308927",
+        "letterboxd": "shanghai-story-2004"
+      }
     },
     {
       "id": "golden-rooster-2004-best-directorial-debut-58182915",
@@ -2202,7 +2613,12 @@
       "title": "美丽上海",
       "awardYear": 2004,
       "winner": "彭小莲",
-      "award": "最佳故事片"
+      "award": "最佳故事片",
+      "externalIds": {
+        "imdb": "tt0422738",
+        "tmdb": "308927",
+        "letterboxd": "shanghai-story-2004"
+      }
     },
     {
       "id": "golden-rooster-2004-best-actor-62972546",
@@ -2210,7 +2626,12 @@
       "title": "美人草",
       "awardYear": 2004,
       "winner": "刘烨",
-      "award": "最佳男主角"
+      "award": "最佳男主角",
+      "externalIds": {
+        "imdb": "tt0450044",
+        "tmdb": "255691",
+        "letterboxd": "the-foliage"
+      }
     },
     {
       "id": "golden-rooster-2004-best-supporting-actor-24479368",
@@ -2218,7 +2639,12 @@
       "title": "美丽上海",
       "awardYear": 2004,
       "winner": "冯远征",
-      "award": "最佳男配角"
+      "award": "最佳男配角",
+      "externalIds": {
+        "imdb": "tt0422738",
+        "tmdb": "308927",
+        "letterboxd": "shanghai-story-2004"
+      }
     },
     {
       "id": "golden-rooster-2003-best-actress-36379887",
@@ -2226,7 +2652,12 @@
       "title": "惊蛰",
       "awardYear": 2003,
       "winner": "余男",
-      "award": "最佳女主角"
+      "award": "最佳女主角",
+      "externalIds": {
+        "imdb": "tt0406002",
+        "tmdb": "258494",
+        "letterboxd": "the-story-of-ermei"
+      }
     },
     {
       "id": "golden-rooster-2003-best-supporting-actress-29441570",
@@ -2242,7 +2673,8 @@
       "title": "英雄",
       "externalIds": {
         "tmdb": "79",
-        "imdb": "tt0299977"
+        "imdb": "tt0299977",
+        "letterboxd": "hero-2002"
       },
       "awardYear": 2003,
       "winner": "张艺谋",
@@ -2254,7 +2686,12 @@
       "title": "我和爸爸",
       "awardYear": 2003,
       "winner": "徐静蕾",
-      "award": "最佳导演处女作"
+      "award": "最佳导演处女作",
+      "externalIds": {
+        "imdb": "tt0379587",
+        "tmdb": "255782",
+        "letterboxd": "my-father-and-i"
+      }
     },
     {
       "id": "golden-rooster-2003-best-directorial-debut-57068620",
@@ -2270,7 +2707,12 @@
       "title": "惊涛骇浪",
       "awardYear": 2003,
       "winner": "翟俊杰",
-      "award": "最佳故事片"
+      "award": "最佳故事片",
+      "externalIds": {
+        "imdb": "tt0177971",
+        "tmdb": "2133",
+        "letterboxd": "the-perfect-storm"
+      }
     },
     {
       "id": "golden-rooster-2003-best-feature-film-64179055",
@@ -2278,7 +2720,12 @@
       "title": "暖",
       "awardYear": 2003,
       "winner": "霍建起",
-      "award": "最佳故事片"
+      "award": "最佳故事片",
+      "externalIds": {
+        "imdb": "tt0390311",
+        "tmdb": "255963",
+        "letterboxd": "nuan"
+      }
     },
     {
       "id": "golden-rooster-2003-best-actor-33306894",
@@ -2286,7 +2733,12 @@
       "title": "警察有约",
       "awardYear": 2003,
       "winner": "夏雨",
-      "award": "最佳男主角"
+      "award": "最佳男主角",
+      "externalIds": {
+        "imdb": "tt0470390",
+        "tmdb": "945375",
+        "letterboxd": "the-law-of-romance"
+      }
     },
     {
       "id": "golden-rooster-2003-best-supporting-actor-03048193",
@@ -2302,7 +2754,12 @@
       "title": "生活秀",
       "awardYear": 2002,
       "winner": "陶红",
-      "award": "最佳女主角"
+      "award": "最佳女主角",
+      "externalIds": {
+        "imdb": "tt0342697",
+        "tmdb": "216008",
+        "letterboxd": "life-show"
+      }
     },
     {
       "id": "golden-rooster-2002-best-actress-26380880",
@@ -2310,7 +2767,12 @@
       "title": "美丽的大脚",
       "awardYear": 2002,
       "winner": "倪萍",
-      "award": "最佳女主角"
+      "award": "最佳女主角",
+      "externalIds": {
+        "imdb": "tt0361634",
+        "tmdb": "299821",
+        "letterboxd": "for-the-children-2002"
+      }
     },
     {
       "id": "golden-rooster-2002-best-supporting-actress-92842366",
@@ -2318,7 +2780,12 @@
       "title": "美丽的大脚",
       "awardYear": 2002,
       "winner": "袁泉",
-      "award": "最佳女配角"
+      "award": "最佳女配角",
+      "externalIds": {
+        "imdb": "tt0361634",
+        "tmdb": "299821",
+        "letterboxd": "for-the-children-2002"
+      }
     },
     {
       "id": "golden-rooster-2002-best-director-27905933",
@@ -2326,7 +2793,8 @@
       "title": "和你在一起",
       "externalIds": {
         "tmdb": "11156",
-        "imdb": "tt0332639"
+        "imdb": "tt0332639",
+        "letterboxd": "together"
       },
       "awardYear": 2002,
       "winner": "陈凯歌",
@@ -2338,7 +2806,12 @@
       "title": "美丽的大脚",
       "awardYear": 2002,
       "winner": "杨亚洲",
-      "award": "最佳导演"
+      "award": "最佳导演",
+      "externalIds": {
+        "imdb": "tt0361634",
+        "tmdb": "299821",
+        "letterboxd": "for-the-children-2002"
+      }
     },
     {
       "id": "golden-rooster-2002-best-directorial-debut-86461240",
@@ -2354,7 +2827,12 @@
       "title": "冲出亚马逊",
       "awardYear": 2002,
       "winner": "宋业明",
-      "award": "最佳故事片"
+      "award": "最佳故事片",
+      "externalIds": {
+        "imdb": "tt1501292",
+        "tmdb": "364545",
+        "letterboxd": "charging-out-amazon"
+      }
     },
     {
       "id": "golden-rooster-2002-best-feature-film-99698625",
@@ -2362,7 +2840,12 @@
       "title": "美丽的大脚",
       "awardYear": 2002,
       "winner": "杨亚洲",
-      "award": "最佳故事片"
+      "award": "最佳故事片",
+      "externalIds": {
+        "imdb": "tt0361634",
+        "tmdb": "299821",
+        "letterboxd": "for-the-children-2002"
+      }
     },
     {
       "id": "golden-rooster-2002-best-actor-93798834",
@@ -2370,7 +2853,12 @@
       "title": "天上草原",
       "awardYear": 2002,
       "winner": "宁才",
-      "award": "最佳男主角"
+      "award": "最佳男主角",
+      "externalIds": {
+        "imdb": "tt0356127",
+        "tmdb": "600435",
+        "letterboxd": "heavenly-grassland"
+      }
     },
     {
       "id": "golden-rooster-2002-best-supporting-actor-37783121",
@@ -2378,7 +2866,8 @@
       "title": "和你在一起",
       "externalIds": {
         "tmdb": "11156",
-        "imdb": "tt0332639"
+        "imdb": "tt0332639",
+        "letterboxd": "together"
       },
       "awardYear": 2002,
       "winner": "王志文",
@@ -2422,7 +2911,10 @@
       "title": "毛泽东在1925",
       "awardYear": 2001,
       "winner": "张今标",
-      "award": "最佳故事片"
+      "award": "最佳故事片",
+      "externalIds": {
+        "imdb": "tt9505760"
+      }
     },
     {
       "id": "golden-rooster-2001-best-actor-10802185",
@@ -2457,7 +2949,12 @@
       "title": "横空出世",
       "awardYear": 2000,
       "winner": "陈瑾",
-      "award": "最佳女配角"
+      "award": "最佳女配角",
+      "externalIds": {
+        "imdb": "tt0459399",
+        "tmdb": "364544",
+        "letterboxd": "roaring-across-the-horizon"
+      }
     },
     {
       "id": "golden-rooster-2000-best-director-21420621",
@@ -2465,7 +2962,8 @@
       "title": "我的父亲母亲",
       "externalIds": {
         "tmdb": "16185",
-        "imdb": "tt0235060"
+        "imdb": "tt0235060",
+        "letterboxd": "the-road-home"
       },
       "awardYear": 2000,
       "winner": "张艺谋",
@@ -2477,7 +2975,12 @@
       "title": "横空出世",
       "awardYear": 2000,
       "winner": "陈国星",
-      "award": "最佳导演"
+      "award": "最佳导演",
+      "externalIds": {
+        "imdb": "tt0459399",
+        "tmdb": "364544",
+        "letterboxd": "roaring-across-the-horizon"
+      }
     },
     {
       "id": "golden-rooster-2000-best-feature-film-16566999",
@@ -2485,7 +2988,8 @@
       "title": "我的父亲母亲",
       "externalIds": {
         "tmdb": "16185",
-        "imdb": "tt0235060"
+        "imdb": "tt0235060",
+        "letterboxd": "the-road-home"
       },
       "awardYear": 2000,
       "winner": "张艺谋",
@@ -2497,7 +3001,12 @@
       "title": "横空出世",
       "awardYear": 2000,
       "winner": "陈国星",
-      "award": "最佳故事片"
+      "award": "最佳故事片",
+      "externalIds": {
+        "imdb": "tt0459399",
+        "tmdb": "364544",
+        "letterboxd": "roaring-across-the-horizon"
+      }
     },
     {
       "id": "golden-rooster-2000-best-feature-film-10823768",
@@ -2505,7 +3014,12 @@
       "title": "生死抉择",
       "awardYear": 2000,
       "winner": "于本正",
-      "award": "最佳故事片"
+      "award": "最佳故事片",
+      "externalIds": {
+        "imdb": "tt0265740",
+        "tmdb": "364542",
+        "letterboxd": "fatal-decision"
+      }
     },
     {
       "id": "golden-rooster-2000-best-actor-44524670",
@@ -2513,7 +3027,12 @@
       "title": "我的1919",
       "awardYear": 2000,
       "winner": "陈道明",
-      "award": "最佳男主角"
+      "award": "最佳男主角",
+      "externalIds": {
+        "imdb": "tt0441912",
+        "tmdb": "491602",
+        "letterboxd": "my-1919"
+      }
     },
     {
       "id": "golden-rooster-2000-best-supporting-actor-85639914",
@@ -2521,7 +3040,12 @@
       "title": "生死抉择",
       "awardYear": 2000,
       "winner": "雷明",
-      "award": "最佳男配角"
+      "award": "最佳男配角",
+      "externalIds": {
+        "imdb": "tt0265740",
+        "tmdb": "364542",
+        "letterboxd": "fatal-decision"
+      }
     },
     {
       "id": "golden-rooster-1999-best-actress-63354081",
@@ -2529,7 +3053,12 @@
       "title": "黄河绝恋",
       "awardYear": 1999,
       "winner": "宁静",
-      "award": "最佳女主角"
+      "award": "最佳女主角",
+      "externalIds": {
+        "imdb": "tt0229539",
+        "tmdb": "45859",
+        "letterboxd": "heart-of-china"
+      }
     },
     {
       "id": "golden-rooster-1999-best-supporting-actress-63787385",
@@ -2537,7 +3066,12 @@
       "title": "春天的狂想",
       "awardYear": 1999,
       "winner": "袁泉",
-      "award": "最佳女配角"
+      "award": "最佳女配角",
+      "externalIds": {
+        "imdb": "tt0461329",
+        "tmdb": "309197",
+        "letterboxd": "rhapsody-of-spring"
+      }
     },
     {
       "id": "golden-rooster-1999-best-director-75549578",
@@ -2545,7 +3079,8 @@
       "title": "一个都不能少",
       "externalIds": {
         "tmdb": "20560",
-        "imdb": "tt0209189"
+        "imdb": "tt0209189",
+        "letterboxd": "not-one-less"
       },
       "awardYear": 1999,
       "winner": "张艺谋",
@@ -2562,18 +3097,28 @@
     {
       "id": "golden-rooster-1999-best-feature-film-47703231",
       "mediaType": "movie",
-      "title": "那山那人那狗",
+      "title": "那山、那人、那狗",
       "awardYear": 1999,
       "winner": "霍建起",
-      "award": "最佳故事片"
+      "award": "最佳故事片",
+      "externalIds": {
+        "imdb": "tt0210916",
+        "tmdb": "108954",
+        "letterboxd": "postmen-in-the-mountains"
+      }
     },
     {
       "id": "golden-rooster-1999-best-actor-33397508",
       "mediaType": "movie",
-      "title": "那山那人那狗",
+      "title": "那山、那人、那狗",
       "awardYear": 1999,
       "winner": "滕汝骏",
-      "award": "最佳男主角"
+      "award": "最佳男主角",
+      "externalIds": {
+        "imdb": "tt0210916",
+        "tmdb": "108954",
+        "letterboxd": "postmen-in-the-mountains"
+      }
     },
     {
       "id": "golden-rooster-1999-best-supporting-actor-99480379",
@@ -2589,7 +3134,12 @@
       "title": "黑眼睛",
       "awardYear": 1998,
       "winner": "陶虹",
-      "award": "最佳女主角"
+      "award": "最佳女主角",
+      "externalIds": {
+        "imdb": "tt0261730",
+        "tmdb": "889104",
+        "letterboxd": "colors-of-the-blind"
+      }
     },
     {
       "id": "golden-rooster-1998-best-supporting-actress-25711812",
@@ -2597,7 +3147,12 @@
       "title": "安居",
       "awardYear": 1998,
       "winner": "白雪云",
-      "award": "最佳女配角"
+      "award": "最佳女配角",
+      "externalIds": {
+        "imdb": "tt0207964",
+        "tmdb": "364541",
+        "letterboxd": "live-in-peace"
+      }
     },
     {
       "id": "golden-rooster-1998-best-director-32131246",
@@ -2605,7 +3160,12 @@
       "title": "一代天骄成吉思汗",
       "awardYear": 1998,
       "winner": "麦丽丝",
-      "award": "最佳导演"
+      "award": "最佳导演",
+      "externalIds": {
+        "imdb": "tt0179191",
+        "tmdb": "292588",
+        "letterboxd": "genghis-khan-1998"
+      }
     },
     {
       "id": "golden-rooster-1998-best-director-39473675",
@@ -2613,7 +3173,12 @@
       "title": "安居",
       "awardYear": 1998,
       "winner": "胡炳榴",
-      "award": "最佳导演"
+      "award": "最佳导演",
+      "externalIds": {
+        "imdb": "tt0207964",
+        "tmdb": "364541",
+        "letterboxd": "live-in-peace"
+      }
     },
     {
       "id": "golden-rooster-1998-best-directorial-debut-79945541",
@@ -2632,15 +3197,25 @@
       "title": "安居",
       "awardYear": 1998,
       "winner": "胡炳榴",
-      "award": "最佳故事片"
+      "award": "最佳故事片",
+      "externalIds": {
+        "imdb": "tt0207964",
+        "tmdb": "364541",
+        "letterboxd": "live-in-peace"
+      }
     },
     {
       "id": "golden-rooster-1998-best-actor-12256679",
       "mediaType": "movie",
-      "title": "没事儿偷着乐",
+      "title": "没事偷着乐",
       "awardYear": 1998,
       "winner": "冯巩",
-      "award": "最佳男主角"
+      "award": "最佳男主角",
+      "externalIds": {
+        "imdb": "tt0269537",
+        "tmdb": "320040",
+        "letterboxd": "steal-happiness"
+      }
     },
     {
       "id": "golden-rooster-1998-best-supporting-actor-90901001",
@@ -2707,7 +3282,12 @@
       "title": "离开雷锋的日子",
       "awardYear": 1997,
       "winner": "刘佩琦",
-      "award": "最佳男主角"
+      "award": "最佳男主角",
+      "externalIds": {
+        "imdb": "tt1021085",
+        "tmdb": "364560",
+        "letterboxd": "the-days-without-lei-feng"
+      }
     },
     {
       "id": "golden-rooster-1997-best-supporting-actor-51517177",
@@ -2750,7 +3330,8 @@
       "title": "变脸",
       "externalIds": {
         "tmdb": "32689",
-        "imdb": "tt0115669"
+        "imdb": "tt0115669",
+        "letterboxd": "the-king-of-masks"
       },
       "awardYear": 1996,
       "winner": "吴天明",
@@ -2762,7 +3343,10 @@
       "title": "赢家",
       "awardYear": 1996,
       "winner": "霍建起",
-      "award": "最佳导演处女作"
+      "award": "最佳导演处女作",
+      "externalIds": {
+        "imdb": "tt4853080"
+      }
     },
     {
       "id": "golden-rooster-1996-best-feature-film-12390514",
@@ -2770,7 +3354,12 @@
       "title": "红樱桃",
       "awardYear": 1996,
       "winner": "叶大鹰",
-      "award": "最佳故事片"
+      "award": "最佳故事片",
+      "externalIds": {
+        "imdb": "tt0114243",
+        "tmdb": "68841",
+        "letterboxd": "red-cherry"
+      }
     },
     {
       "id": "golden-rooster-1996-best-actor-22484200",
@@ -2794,7 +3383,12 @@
       "title": "二嫫",
       "awardYear": 1995,
       "winner": "艾丽娅",
-      "award": "最佳女主角"
+      "award": "最佳女主角",
+      "externalIds": {
+        "imdb": "tt0109738",
+        "tmdb": "124468",
+        "letterboxd": "ermo"
+      }
     },
     {
       "id": "golden-rooster-1995-best-supporting-actress-23639902",
@@ -2810,7 +3404,8 @@
       "title": "背靠背，脸对脸",
       "externalIds": {
         "tmdb": "31452",
-        "imdb": "tt0109235"
+        "imdb": "tt0109235",
+        "letterboxd": "back-to-back-face-to-face"
       },
       "awardYear": 1995,
       "winner": "黄建新、杨亚洲",
@@ -2822,7 +3417,12 @@
       "title": "弹道无痕",
       "awardYear": 1995,
       "winner": "宁海强",
-      "award": "最佳导演处女作"
+      "award": "最佳导演处女作",
+      "externalIds": {
+        "imdb": "tt10229408",
+        "tmdb": "726836",
+        "letterboxd": "scarless-bullet"
+      }
     },
     {
       "id": "golden-rooster-1995-best-directorial-debut-98289782",
@@ -2830,7 +3430,12 @@
       "title": "被告山杠爷",
       "awardYear": 1995,
       "winner": "范元",
-      "award": "最佳导演处女作"
+      "award": "最佳导演处女作",
+      "externalIds": {
+        "imdb": "tt0333139",
+        "tmdb": "364539",
+        "letterboxd": "the-accused-uncle-shangang"
+      }
     },
     {
       "id": "golden-rooster-1995-best-feature-film-72857559",
@@ -2838,7 +3443,12 @@
       "title": "被告山杠爷",
       "awardYear": 1995,
       "winner": "范元",
-      "award": "最佳故事片"
+      "award": "最佳故事片",
+      "externalIds": {
+        "imdb": "tt0333139",
+        "tmdb": "364539",
+        "letterboxd": "the-accused-uncle-shangang"
+      }
     },
     {
       "id": "golden-rooster-1995-best-actor-83794863",
@@ -2846,7 +3456,12 @@
       "title": "被告山杠爷",
       "awardYear": 1995,
       "winner": "李仁堂",
-      "award": "最佳男主角"
+      "award": "最佳男主角",
+      "externalIds": {
+        "imdb": "tt0333139",
+        "tmdb": "364539",
+        "letterboxd": "the-accused-uncle-shangang"
+      }
     },
     {
       "id": "golden-rooster-1994-best-actress-64134366",
@@ -2878,7 +3493,12 @@
       "title": "凤凰琴",
       "awardYear": 1994,
       "winner": "何群",
-      "award": "最佳故事片"
+      "award": "最佳故事片",
+      "externalIds": {
+        "imdb": "tt0106617",
+        "tmdb": "273429",
+        "letterboxd": "country-teachers"
+      }
     },
     {
       "id": "golden-rooster-1994-best-actor-94196035",
@@ -2886,7 +3506,12 @@
       "title": "凤凰琴",
       "awardYear": 1994,
       "winner": "李保田",
-      "award": "最佳男主角"
+      "award": "最佳男主角",
+      "externalIds": {
+        "imdb": "tt0106617",
+        "tmdb": "273429",
+        "letterboxd": "country-teachers"
+      }
     },
     {
       "id": "golden-rooster-1994-best-supporting-actor-39408118",
@@ -2902,7 +3527,8 @@
       "title": "秋菊打官司",
       "externalIds": {
         "tmdb": "17339",
-        "imdb": "tt0105197"
+        "imdb": "tt0105197",
+        "letterboxd": "the-story-of-qiu-ju"
       },
       "awardYear": 1993,
       "winner": "巩俐",
@@ -2921,7 +3547,8 @@
       "mediaType": "movie",
       "title": "大撒把",
       "externalIds": {
-        "imdb": "tt0104031"
+        "imdb": "tt0104031",
+        "letterboxd": "cruel-doubt"
       },
       "awardYear": 1993,
       "winner": "夏钢",
@@ -2933,7 +3560,8 @@
       "title": "秋菊打官司",
       "externalIds": {
         "tmdb": "17339",
-        "imdb": "tt0105197"
+        "imdb": "tt0105197",
+        "letterboxd": "the-story-of-qiu-ju"
       },
       "awardYear": 1993,
       "winner": "张艺谋",
@@ -2944,7 +3572,8 @@
       "mediaType": "movie",
       "title": "大撒把",
       "externalIds": {
-        "imdb": "tt0104031"
+        "imdb": "tt0104031",
+        "letterboxd": "cruel-doubt"
       },
       "awardYear": 1993,
       "winner": "葛优",
@@ -2956,7 +3585,12 @@
       "title": "三毛从军记",
       "awardYear": 1993,
       "winner": "魏宗万",
-      "award": "最佳男配角"
+      "award": "最佳男配角",
+      "externalIds": {
+        "imdb": "tt5781778",
+        "tmdb": "265671",
+        "letterboxd": "sanmao-joins-the-army"
+      }
     },
     {
       "id": "golden-rooster-1992-best-actress-56553488",
@@ -2972,7 +3606,12 @@
       "title": "过年",
       "awardYear": 1992,
       "winner": "丁嘉莉",
-      "award": "最佳女配角"
+      "award": "最佳女配角",
+      "externalIds": {
+        "imdb": "tt0206313",
+        "tmdb": "341564",
+        "letterboxd": "the-spring-festival"
+      }
     },
     {
       "id": "golden-rooster-1992-best-director-36111040",
@@ -2988,7 +3627,12 @@
       "title": "心香",
       "awardYear": 1992,
       "winner": "孙周",
-      "award": "最佳导演"
+      "award": "最佳导演",
+      "externalIds": {
+        "imdb": "tt0108612",
+        "tmdb": "307090",
+        "letterboxd": "the-true-hearted"
+      }
     },
     {
       "id": "golden-rooster-1992-best-feature-film-08404721",
@@ -3050,7 +3694,12 @@
       "title": "红楼梦",
       "awardYear": 1990,
       "winner": "林默予",
-      "award": "最佳女配角"
+      "award": "最佳女配角",
+      "externalIds": {
+        "imdb": "tt0106772",
+        "tmdb": "72196",
+        "letterboxd": "a-dream-of-red-mansions-1989"
+      }
     },
     {
       "id": "golden-rooster-1990-best-director-34385163",
@@ -3069,7 +3718,12 @@
       "title": "红楼梦",
       "awardYear": 1990,
       "winner": "谢铁骊、赵元",
-      "award": "最佳导演"
+      "award": "最佳导演",
+      "externalIds": {
+        "imdb": "tt0106772",
+        "tmdb": "72196",
+        "letterboxd": "a-dream-of-red-mansions-1989"
+      }
     },
     {
       "id": "golden-rooster-1990-best-directorial-debut-86779759",
@@ -3171,7 +3825,12 @@
       "title": "棋王",
       "awardYear": 1989,
       "winner": "谢园",
-      "award": "最佳男主角"
+      "award": "最佳男主角",
+      "externalIds": {
+        "imdb": "tt0340925",
+        "tmdb": "203991",
+        "letterboxd": "chess-king"
+      }
     },
     {
       "id": "golden-rooster-1989-best-actor-54736891",
@@ -3203,7 +3862,8 @@
       "title": "老井",
       "externalIds": {
         "tmdb": "36436",
-        "imdb": "tt0093392"
+        "imdb": "tt0093392",
+        "letterboxd": "last-song"
       },
       "awardYear": 1988,
       "winner": "吕丽萍",
@@ -3215,7 +3875,8 @@
       "title": "老井",
       "externalIds": {
         "tmdb": "36436",
-        "imdb": "tt0093392"
+        "imdb": "tt0093392",
+        "letterboxd": "last-song"
       },
       "awardYear": 1988,
       "winner": "吴天明",
@@ -3227,7 +3888,8 @@
       "title": "红高粱",
       "externalIds": {
         "tmdb": "25376",
-        "imdb": "tt0093206"
+        "imdb": "tt0093206",
+        "letterboxd": "red-sorghum"
       },
       "awardYear": 1988,
       "winner": "张艺谋",
@@ -3239,7 +3901,8 @@
       "title": "老井",
       "externalIds": {
         "tmdb": "36436",
-        "imdb": "tt0093392"
+        "imdb": "tt0093392",
+        "letterboxd": "last-song"
       },
       "awardYear": 1988,
       "winner": "吴天明",
@@ -3251,7 +3914,8 @@
       "title": "老井",
       "externalIds": {
         "tmdb": "36436",
-        "imdb": "tt0093392"
+        "imdb": "tt0093392",
+        "letterboxd": "last-song"
       },
       "awardYear": 1988,
       "winner": "张艺谋",
@@ -3260,10 +3924,15 @@
     {
       "id": "golden-rooster-1988-best-supporting-actor-52302370",
       "mediaType": "movie",
-      "title": "人鬼情",
+      "title": "人·鬼·情",
       "awardYear": 1988,
       "winner": "李保田",
-      "award": "最佳男配角"
+      "award": "最佳男配角",
+      "externalIds": {
+        "imdb": "tt0093844",
+        "tmdb": "94019",
+        "letterboxd": "woman-demon-human"
+      }
     },
     {
       "id": "golden-rooster-1987-best-actress-96380124",
@@ -3271,7 +3940,8 @@
       "title": "芙蓉镇",
       "externalIds": {
         "tmdb": "38993",
-        "imdb": "tt0087301"
+        "imdb": "tt0087301",
+        "letterboxd": "hibiscus-town"
       },
       "awardYear": 1987,
       "winner": "刘晓庆",
@@ -3283,7 +3953,8 @@
       "title": "芙蓉镇",
       "externalIds": {
         "tmdb": "38993",
-        "imdb": "tt0087301"
+        "imdb": "tt0087301",
+        "letterboxd": "hibiscus-town"
       },
       "awardYear": 1987,
       "winner": "徐宁",
@@ -3311,7 +3982,8 @@
       "title": "芙蓉镇",
       "externalIds": {
         "tmdb": "38993",
-        "imdb": "tt0087301"
+        "imdb": "tt0087301",
+        "letterboxd": "hibiscus-town"
       },
       "awardYear": 1987,
       "winner": "谢晋",
@@ -3342,7 +4014,12 @@
       "title": "日出",
       "awardYear": 1986,
       "winner": "王馥荔",
-      "award": "最佳女配角"
+      "award": "最佳女配角",
+      "externalIds": {
+        "imdb": "tt0089916",
+        "tmdb": "364553",
+        "letterboxd": "sunrise-1985"
+      }
     },
     {
       "id": "golden-rooster-1986-best-director-68157976",
@@ -3372,7 +4049,8 @@
       "title": "黑炮事件",
       "externalIds": {
         "tmdb": "42129",
-        "imdb": "tt0091160"
+        "imdb": "tt0091160",
+        "letterboxd": "the-pool-hustlers"
       },
       "awardYear": 1986,
       "winner": "刘子枫",
@@ -3403,7 +4081,12 @@
       "title": "谭嗣同",
       "awardYear": 1985,
       "winner": "王玉梅",
-      "award": "最佳女配角"
+      "award": "最佳女配角",
+      "externalIds": {
+        "imdb": "tt5201204",
+        "tmdb": "979872",
+        "letterboxd": "tan-si-tong"
+      }
     },
     {
       "id": "golden-rooster-1985-best-supporting-actress-18342895",
@@ -3430,14 +4113,21 @@
       "title": "红衣少女",
       "awardYear": 1985,
       "winner": "陆小雅",
-      "award": "最佳故事片"
+      "award": "最佳故事片",
+      "externalIds": {
+        "imdb": "tt0095318",
+        "tmdb": "364530",
+        "letterboxd": "the-girl-in-red"
+      }
     },
     {
       "id": "golden-rooster-1985-best-actor-09507253",
       "mediaType": "movie",
       "title": "高山下的花环",
       "externalIds": {
-        "imdb": "tt0087314"
+        "imdb": "tt0087314",
+        "tmdb": "4270",
+        "letterboxd": "the-bitch-1984"
       },
       "awardYear": 1985,
       "winner": "吕晓禾",
@@ -3448,7 +4138,9 @@
       "mediaType": "movie",
       "title": "高山下的花环",
       "externalIds": {
-        "imdb": "tt0087314"
+        "imdb": "tt0087314",
+        "tmdb": "4270",
+        "letterboxd": "the-bitch-1984"
       },
       "awardYear": 1985,
       "winner": "何伟",
@@ -3460,7 +4152,12 @@
       "title": "大桥下面",
       "awardYear": 1984,
       "winner": "龚雪",
-      "award": "最佳女主角"
+      "award": "最佳女主角",
+      "externalIds": {
+        "imdb": "tt0356499",
+        "tmdb": "131484",
+        "letterboxd": "under-the-bridge"
+      }
     },
     {
       "id": "golden-rooster-1984-best-supporting-actress-20888136",
@@ -3468,7 +4165,12 @@
       "title": "十六号病房",
       "awardYear": 1984,
       "winner": "宋晓英",
-      "award": "最佳女配角"
+      "award": "最佳女配角",
+      "externalIds": {
+        "imdb": "tt4054620",
+        "tmdb": "593482",
+        "letterboxd": "ward-16"
+      }
     },
     {
       "id": "golden-rooster-1984-best-director-88906116",
@@ -3484,7 +4186,12 @@
       "title": "乡音",
       "awardYear": 1984,
       "winner": "胡炳榴",
-      "award": "最佳故事片"
+      "award": "最佳故事片",
+      "externalIds": {
+        "imdb": "tt0362288",
+        "tmdb": "282514",
+        "letterboxd": "voice-from-hometown-1983"
+      }
     },
     {
       "id": "golden-rooster-1984-best-actor-98794387",
@@ -3536,7 +4243,8 @@
       "title": "城南旧事",
       "externalIds": {
         "tmdb": "198222",
-        "imdb": "tt0085334"
+        "imdb": "tt0085334",
+        "letterboxd": "a-christmas-story-1983"
       },
       "awardYear": 1983,
       "winner": "郑振瑶",
@@ -3548,7 +4256,8 @@
       "title": "城南旧事",
       "externalIds": {
         "tmdb": "198222",
-        "imdb": "tt0085334"
+        "imdb": "tt0085334",
+        "letterboxd": "a-christmas-story-1983"
       },
       "awardYear": 1983,
       "winner": "吴贻弓",
@@ -3579,7 +4288,9 @@
       "mediaType": "movie",
       "title": "牧马人",
       "externalIds": {
-        "imdb": "tt0084360"
+        "imdb": "tt0084360",
+        "tmdb": "644687",
+        "letterboxd": "mothers-day-on-waltons-mountain"
       },
       "awardYear": 1983,
       "winner": "牛犇",
@@ -3599,14 +4310,21 @@
       "title": "被爱情遗忘的角落",
       "awardYear": 1982,
       "winner": "贺小书",
-      "award": "最佳女配角"
+      "award": "最佳女配角",
+      "externalIds": {
+        "imdb": "tt0342095",
+        "tmdb": "440661",
+        "letterboxd": "corner-left-unnoticed-by-love"
+      }
     },
     {
       "id": "golden-rooster-1982-best-director-80585899",
       "mediaType": "movie",
       "title": "西安事变",
       "externalIds": {
-        "imdb": "tt0084908"
+        "imdb": "tt0084908",
+        "tmdb": "471193",
+        "letterboxd": "will-g-gordon-liddy"
       },
       "awardYear": 1982,
       "winner": "成荫",
@@ -3633,7 +4351,9 @@
       "mediaType": "movie",
       "title": "西安事变",
       "externalIds": {
-        "imdb": "tt0084908"
+        "imdb": "tt0084908",
+        "tmdb": "471193",
+        "letterboxd": "will-g-gordon-liddy"
       },
       "awardYear": 1982,
       "winner": "孙飞虎",
@@ -3644,7 +4364,9 @@
       "mediaType": "movie",
       "title": "巴山夜雨",
       "externalIds": {
-        "imdb": "tt0080404"
+        "imdb": "tt0080404",
+        "tmdb": "259034",
+        "letterboxd": "evening-rain"
       },
       "awardYear": 1981,
       "winner": "张瑜",
@@ -3655,7 +4377,9 @@
       "mediaType": "movie",
       "title": "庐山恋",
       "externalIds": {
-        "imdb": "tt0081080"
+        "imdb": "tt0081080",
+        "tmdb": "242758",
+        "letterboxd": "loving-couples-1980"
       },
       "awardYear": 1981,
       "winner": "张瑜",
@@ -3688,7 +4412,9 @@
       "mediaType": "movie",
       "title": "巴山夜雨",
       "externalIds": {
-        "imdb": "tt0080404"
+        "imdb": "tt0080404",
+        "tmdb": "259034",
+        "letterboxd": "evening-rain"
       },
       "awardYear": 1981,
       "winner": "吴永刚、吴贻弓",

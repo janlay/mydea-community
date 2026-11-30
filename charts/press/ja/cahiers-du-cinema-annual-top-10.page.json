@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "kind": "page",
+  "author": "Mydea",
+  "updatedAt": "2026-11-26T00:00:00Z",
+  "title": "カイエ・デュ・シネマ — 年間ベスト10",
+  "description": "『カイエ・デュ・シネマ』誌の1951年から2025年までの年間ベスト10に基づく。1つ目は2025年のリスト、2つ目は全リストを年代別に新しい順で表示。",
+  "tags": [
+    "press",
+    "movie",
+    "cahiers"
+  ],
+  "icon": "film",
+  "collections": [
+    {
+      "title": "最新リスト（2025）",
+      "layout": "carousel",
+      "limit": 10,
+      "filters": [
+        {
+          "id": "cahiers-latest-2025",
+          "targetType": "movie",
+          "field": "listYear",
+          "fieldType": "number",
+          "operator": "equals",
+          "value": "2025",
+          "isNegated": false
+        }
+      ],
+      "sortBy": [
+        [
+          "rank",
+          "asc"
+        ]
+      ],
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/press/ja/cahiers-du-cinema-annual-top-10.list.json"
+        }
+      ],
+      "bindings": [
+        "Title with Year",
+        "ranking"
+      ]
+    },
+    {
+      "title": "年代別",
+      "layout": "grid",
+      "sortBy": [
+        [
+          "listYear",
+          "desc"
+        ],
+        [
+          "rank",
+          "asc"
+        ]
+      ],
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/press/ja/cahiers-du-cinema-annual-top-10.list.json"
+        }
+      ],
+      "bindings": [
+        "Title with Year",
+        "ranking"
+      ],
+      "grouping": {
+        "field": "listYear",
+        "buckets": "2020,2010,2000,1990,1980,1970,1960,1950",
+        "label": "{start}s"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1377 @@
+{
+  "schemaVersion": 1,
+  "kind": "list",
+  "author": "Mydea",
+  "license": "CC-BY-NC-SA-4.0",
+  "homepage": "https://github.com/janlay/mydea-community",
+  "updatedAt": "2026-11-27T00:00:00Z",
+  "title": "Sight & Sound Greatest Films — Critics’ Poll",
+  "description": "Sight & Sound greatest films of all time, critics’ poll, editions 1952–2022, as published on Wikipedia; ties share a rank.",
+  "tags": [
+    "press",
+    "movie",
+    "sight-and-sound"
+  ],
+  "items": [
+    {
+      "id": "ss-critics-1952-01",
+      "mediaType": "movie",
+      "title": "자전거 도둑",
+      "listYear": 1952,
+      "rank": 1,
+      "ranking": "#1",
+      "englishTitle": "Bicycle Thieves",
+      "releaseYear": 1948,
+      "releaseDate": "1948",
+      "externalIds": {
+        "imdb": "tt0040522",
+        "tmdb": "5156",
+        "letterboxd": "bicycle-thieves"
+      }
+    },
+    {
+      "id": "ss-critics-1952-02",
+      "mediaType": "movie",
+      "title": "시티 라이트",
+      "listYear": 1952,
+      "rank": 2,
+      "ranking": "=2",
+      "englishTitle": "City Lights",
+      "releaseYear": 1931,
+      "releaseDate": "1931",
+      "externalIds": {
+        "imdb": "tt0021749",
+        "tmdb": "901",
+        "letterboxd": "city-lights"
+      }
+    },
+    {
+      "id": "ss-critics-1952-03",
+      "mediaType": "movie",
+      "title": "황금광 시대",
+      "listYear": 1952,
+      "rank": 2,
+      "ranking": "=2",
+      "englishTitle": "The Gold Rush",
+      "releaseYear": 1925,
+      "releaseDate": "1925",
+      "externalIds": {
+        "imdb": "tt0015864",
+        "tmdb": "962",
+        "letterboxd": "the-gold-rush"
+      }
+    },
+    {
+      "id": "ss-critics-1952-04",
+      "mediaType": "movie",
+      "title": "전함 포템킨",
+      "listYear": 1952,
+      "rank": 3,
+      "ranking": "#3",
+      "englishTitle": "Battleship Potemkin",
+      "releaseYear": 1925,
+      "releaseDate": "1925",
+      "externalIds": {
+        "imdb": "tt0015648",
+        "tmdb": "643",
+        "letterboxd": "battleship-potemkin"
+      }
+    },
+    {
+      "id": "ss-critics-1952-05",
+      "mediaType": "movie",
+      "title": "인톨러런스",
+      "listYear": 1952,
+      "rank": 4,
+      "ranking": "=4",
+      "englishTitle": "Intolerance",
+      "releaseYear": 1916,
+      "releaseDate": "1916",
+      "externalIds": {
+        "imdb": "tt0006864",
+        "tmdb": "3059",
+        "letterboxd": "intolerance-loves-struggle-throughout-the-ages"
+      }
+    },
+    {
+      "id": "ss-critics-1952-06",
+      "mediaType": "movie",
+      "title": "루이지아나 스토리",
+      "listYear": 1952,
+      "rank": 4,
+      "ranking": "=4",
+      "englishTitle": "Louisiana Story",
+      "releaseYear": 1948,
+      "releaseDate": "1948",
+      "externalIds": {
+        "imdb": "tt0040550",
+        "tmdb": "70447",
+        "letterboxd": "louisiana-story"
+      }
+    },
+    {
+      "id": "ss-critics-1952-07",
+      "mediaType": "movie",
+      "title": "탐욕",
+      "listYear": 1952,
+      "rank": 5,
+      "ranking": "=5",
+      "englishTitle": "Greed",
+      "releaseYear": 1924,
+      "releaseDate": "1924",
+      "externalIds": {
+        "imdb": "tt0015881",
+        "tmdb": "1405",
+        "letterboxd": "greed"
+      }
+    },
+    {
+      "id": "ss-critics-1952-08",
+      "mediaType": "movie",
+      "title": "잔 다르크의 수난",
+      "listYear": 1952,
+      "rank": 5,
+      "ranking": "=5",
+      "englishTitle": "The Passion of Joan of Arc",
+      "releaseYear": 1928,
+      "releaseDate": "1928",
+      "externalIds": {
+        "imdb": "tt0019254",
+        "tmdb": "780",
+        "letterboxd": "the-passion-of-joan-of-arc"
+      }
+    },
+    {
+      "id": "ss-critics-1952-09",
+      "mediaType": "movie",
+      "title": "Le Jour Se Lève",
+      "listYear": 1952,
+      "rank": 5,
+      "ranking": "=5",
+      "englishTitle": "Le Jour Se Lève",
+      "releaseYear": 1939,
+      "releaseDate": "1939",
+      "externalIds": {
+        "imdb": "tt0031514",
+        "tmdb": "27053",
+        "letterboxd": "daybreak-1939"
+      }
+    },
+    {
+      "id": "ss-critics-1952-10",
+      "mediaType": "movie",
+      "title": "백만장자",
+      "listYear": 1952,
+      "rank": 6,
+      "ranking": "=6",
+      "englishTitle": "Le Million",
+      "releaseYear": 1931,
+      "releaseDate": "1931",
+      "externalIds": {
+        "imdb": "tt0022150",
+        "tmdb": "32317",
+        "letterboxd": "le-million"
+      }
+    },
+    {
+      "id": "ss-critics-1952-11",
+      "mediaType": "movie",
+      "title": "게임의 규칙",
+      "listYear": 1952,
+      "rank": 6,
+      "ranking": "=6",
+      "englishTitle": "The Rules of the Game",
+      "releaseYear": 1939,
+      "releaseDate": "1939",
+      "externalIds": {
+        "imdb": "tt0031885",
+        "tmdb": "776",
+        "letterboxd": "the-rules-of-the-game"
+      }
+    },
+    {
+      "id": "ss-critics-1952-12",
+      "mediaType": "movie",
+      "title": "밀회",
+      "listYear": 1952,
+      "rank": 6,
+      "ranking": "=6",
+      "englishTitle": "Brief Encounter",
+      "releaseYear": 1945,
+      "releaseDate": "1945",
+      "externalIds": {
+        "imdb": "tt0037558",
+        "tmdb": "851",
+        "letterboxd": "brief-encounter"
+      }
+    },
+    {
+      "id": "ss-critics-1962-01",
+      "mediaType": "movie",
+      "title": "시민 케인",
+      "listYear": 1962,
+      "rank": 1,
+      "ranking": "#1",
+      "englishTitle": "Citizen Kane",
+      "releaseYear": 1941,
+      "releaseDate": "1941",
+      "externalIds": {
+        "imdb": "tt0033467",
+        "tmdb": "15",
+        "letterboxd": "citizen-kane"
+      }
+    },
+    {
+      "id": "ss-critics-1962-02",
+      "mediaType": "movie",
+      "title": "정사",
+      "listYear": 1962,
+      "rank": 2,
+      "ranking": "#2",
+      "englishTitle": "L'Avventura",
+      "releaseYear": 1960,
+      "releaseDate": "1960",
+      "externalIds": {
+        "imdb": "tt0053619",
+        "tmdb": "5165",
+        "letterboxd": "lavventura"
+      }
+    },
+    {
+      "id": "ss-critics-1962-03",
+      "mediaType": "movie",
+      "title": "게임의 규칙",
+      "listYear": 1962,
+      "rank": 3,
+      "ranking": "#3",
+      "englishTitle": "The Rules of the Game",
+      "releaseYear": 1939,
+      "releaseDate": "1939",
+      "externalIds": {
+        "imdb": "tt0031885",
+        "tmdb": "776",
+        "letterboxd": "the-rules-of-the-game"
+      }
+    },
+    {
+      "id": "ss-critics-1962-04",
+      "mediaType": "movie",
+      "title": "탐욕",
+      "listYear": 1962,
+      "rank": 4,
+      "ranking": "=4",
+      "englishTitle": "Greed",
+      "releaseYear": 1924,
+      "releaseDate": "1924",
+      "externalIds": {
+        "imdb": "tt0015881",
+        "tmdb": "1405",
+        "letterboxd": "greed"
+      }
+    },
+    {
+      "id": "ss-critics-1962-05",
+      "mediaType": "movie",
+      "title": "우게쓰 이야기",
+      "listYear": 1962,
+      "rank": 4,
+      "ranking": "=4",
+      "englishTitle": "Ugetsu",
+      "releaseYear": 1953,
+      "releaseDate": "1953",
+      "externalIds": {
+        "imdb": "tt0046478",
+        "tmdb": "14696",
+        "letterboxd": "ugetsu"
+      }
+    },
+    {
+      "id": "ss-critics-1962-06",
+      "mediaType": "movie",
+      "title": "전함 포템킨",
+      "listYear": 1962,
+      "rank": 5,
+      "ranking": "=5",
+      "englishTitle": "Battleship Potemkin",
+      "releaseYear": 1925,
+      "releaseDate": "1925",
+      "externalIds": {
+        "imdb": "tt0015648",
+        "tmdb": "643",
+        "letterboxd": "battleship-potemkin"
+      }
+    },
+    {
+      "id": "ss-critics-1962-07",
+      "mediaType": "movie",
+      "title": "Ivan the Terrible",
+      "listYear": 1962,
+      "rank": 5,
+      "ranking": "=5",
+      "englishTitle": "Ivan the Terrible",
+      "releaseYear": 1944,
+      "releaseDate": "1944",
+      "externalIds": {
+        "imdb": "tt0037824",
+        "tmdb": "9797",
+        "letterboxd": "ivan-the-terrible-part-i"
+      }
+    },
+    {
+      "id": "ss-critics-1962-08",
+      "mediaType": "movie",
+      "title": "자전거 도둑",
+      "listYear": 1962,
+      "rank": 5,
+      "ranking": "=5",
+      "englishTitle": "Bicycle Thieves",
+      "releaseYear": 1948,
+      "releaseDate": "1948",
+      "externalIds": {
+        "imdb": "tt0040522",
+        "tmdb": "5156",
+        "letterboxd": "bicycle-thieves"
+      }
+    },
+    {
+      "id": "ss-critics-1962-09",
+      "mediaType": "movie",
+      "title": "흔들리는 대지",
+      "listYear": 1962,
+      "rank": 6,
+      "ranking": "#6",
+      "englishTitle": "La Terra Trema",
+      "releaseYear": 1948,
+      "releaseDate": "1948",
+      "externalIds": {
+        "imdb": "tt0040866",
+        "tmdb": "43445",
+        "letterboxd": "the-earth-trembles"
+      }
+    },
+    {
+      "id": "ss-critics-1962-10",
+      "mediaType": "movie",
+      "title": "라탈랑트",
+      "listYear": 1962,
+      "rank": 7,
+      "ranking": "#7",
+      "englishTitle": "L'Atalante",
+      "releaseYear": 1934,
+      "releaseDate": "1934",
+      "externalIds": {
+        "imdb": "tt0024844",
+        "tmdb": "43904",
+        "letterboxd": "latalante"
+      }
+    },
+    {
+      "id": "ss-critics-1972-01",
+      "mediaType": "movie",
+      "title": "시민 케인",
+      "listYear": 1972,
+      "rank": 1,
+      "ranking": "#1",
+      "englishTitle": "Citizen Kane",
+      "releaseYear": 1941,
+      "releaseDate": "1941",
+      "externalIds": {
+        "imdb": "tt0033467",
+        "tmdb": "15",
+        "letterboxd": "citizen-kane"
+      }
+    },
+    {
+      "id": "ss-critics-1972-02",
+      "mediaType": "movie",
+      "title": "게임의 규칙",
+      "listYear": 1972,
+      "rank": 2,
+      "ranking": "#2",
+      "englishTitle": "The Rules of the Game",
+      "releaseYear": 1939,
+      "releaseDate": "1939",
+      "externalIds": {
+        "imdb": "tt0031885",
+        "tmdb": "776",
+        "letterboxd": "the-rules-of-the-game"
+      }
+    },
+    {
+      "id": "ss-critics-1972-03",
+      "mediaType": "movie",
+      "title": "전함 포템킨",
+      "listYear": 1972,
+      "rank": 3,
+      "ranking": "#3",
+      "englishTitle": "Battleship Potemkin",
+      "releaseYear": 1925,
+      "releaseDate": "1925",
+      "externalIds": {
+        "imdb": "tt0015648",
+        "tmdb": "643",
+        "letterboxd": "battleship-potemkin"
+      }
+    },
+    {
+      "id": "ss-critics-1972-04",
+      "mediaType": "movie",
+      "title": "2",
+      "listYear": 1972,
+      "rank": 4,
+      "ranking": "#4",
+      "englishTitle": "8½",
+      "releaseYear": 1963,
+      "releaseDate": "1963",
+      "externalIds": {
+        "imdb": "tt0056801",
+        "tmdb": "422",
+        "letterboxd": "8-half"
+      }
+    },
+    {
+      "id": "ss-critics-1972-05",
+      "mediaType": "movie",
+      "title": "정사",
+      "listYear": 1972,
+      "rank": 5,
+      "ranking": "=5",
+      "englishTitle": "L'Avventura",
+      "releaseYear": 1960,
+      "releaseDate": "1960",
+      "externalIds": {
+        "imdb": "tt0053619",
+        "tmdb": "5165",
+        "letterboxd": "lavventura"
+      }
+    },
+    {
+      "id": "ss-critics-1972-06",
+      "mediaType": "movie",
+      "title": "페르소나",
+      "listYear": 1972,
+      "rank": 5,
+      "ranking": "=5",
+      "englishTitle": "Persona",
+      "releaseYear": 1966,
+      "releaseDate": "1966",
+      "externalIds": {
+        "imdb": "tt0060827",
+        "tmdb": "797",
+        "letterboxd": "persona"
+      }
+    },
+    {
+      "id": "ss-critics-1972-07",
+      "mediaType": "movie",
+      "title": "잔 다르크의 수난",
+      "listYear": 1972,
+      "rank": 6,
+      "ranking": "#6",
+      "englishTitle": "The Passion of Joan of Arc",
+      "releaseYear": 1928,
+      "releaseDate": "1928",
+      "externalIds": {
+        "imdb": "tt0019254",
+        "tmdb": "780",
+        "letterboxd": "the-passion-of-joan-of-arc"
+      }
+    },
+    {
+      "id": "ss-critics-1972-08",
+      "mediaType": "movie",
+      "title": "제너럴",
+      "listYear": 1972,
+      "rank": 7,
+      "ranking": "=7",
+      "englishTitle": "The General",
+      "releaseYear": 1926,
+      "releaseDate": "1926",
+      "externalIds": {
+        "imdb": "tt0017925",
+        "tmdb": "961",
+        "letterboxd": "the-general"
+      }
+    },
+    {
+      "id": "ss-critics-1972-09",
+      "mediaType": "movie",
+      "title": "위대한 앰버슨가",
+      "listYear": 1972,
+      "rank": 7,
+      "ranking": "=7",
+      "englishTitle": "The Magnificent Ambersons",
+      "releaseYear": 1942,
+      "releaseDate": "1942",
+      "externalIds": {
+        "imdb": "tt0035015",
+        "tmdb": "965",
+        "letterboxd": "the-magnificent-ambersons"
+      }
+    },
+    {
+      "id": "ss-critics-1972-10",
+      "mediaType": "movie",
+      "title": "우게쓰 이야기",
+      "listYear": 1972,
+      "rank": 8,
+      "ranking": "=8",
+      "englishTitle": "Ugetsu",
+      "releaseYear": 1953,
+      "releaseDate": "1953",
+      "externalIds": {
+        "imdb": "tt0046478",
+        "tmdb": "14696",
+        "letterboxd": "ugetsu"
+      }
+    },
+    {
+      "id": "ss-critics-1972-11",
+      "mediaType": "movie",
+      "title": "산딸기",
+      "listYear": 1972,
+      "rank": 8,
+      "ranking": "=8",
+      "englishTitle": "Wild Strawberries",
+      "releaseYear": 1957,
+      "releaseDate": "1957",
+      "externalIds": {
+        "imdb": "tt0050986",
+        "tmdb": "614",
+        "letterboxd": "wild-strawberries"
+      }
+    },
+    {
+      "id": "ss-critics-1982-01",
+      "mediaType": "movie",
+      "title": "시민 케인",
+      "listYear": 1982,
+      "rank": 1,
+      "ranking": "#1",
+      "englishTitle": "Citizen Kane",
+      "releaseYear": 1941,
+      "releaseDate": "1941",
+      "externalIds": {
+        "imdb": "tt0033467",
+        "tmdb": "15",
+        "letterboxd": "citizen-kane"
+      }
+    },
+    {
+      "id": "ss-critics-1982-02",
+      "mediaType": "movie",
+      "title": "게임의 규칙",
+      "listYear": 1982,
+      "rank": 2,
+      "ranking": "#2",
+      "englishTitle": "The Rules of the Game",
+      "releaseYear": 1939,
+      "releaseDate": "1939",
+      "externalIds": {
+        "imdb": "tt0031885",
+        "tmdb": "776",
+        "letterboxd": "the-rules-of-the-game"
+      }
+    },
+    {
+      "id": "ss-critics-1982-03",
+      "mediaType": "movie",
+      "title": "7인의 사무라이",
+      "listYear": 1982,
+      "rank": 3,
+      "ranking": "=3",
+      "englishTitle": "Seven Samurai",
+      "releaseYear": 1954,
+      "releaseDate": "1954",
+      "externalIds": {
+        "imdb": "tt0047478",
+        "tmdb": "346",
+        "letterboxd": "seven-samurai"
+      }
+    },
+    {
+      "id": "ss-critics-1982-04",
+      "mediaType": "movie",
+      "title": "사랑은 비를 타고",
+      "listYear": 1982,
+      "rank": 3,
+      "ranking": "=3",
+      "englishTitle": "Singin' in the Rain",
+      "releaseYear": 1952,
+      "releaseDate": "1952",
+      "externalIds": {
+        "imdb": "tt0045152",
+        "tmdb": "872",
+        "letterboxd": "singin-in-the-rain"
+      }
+    },
+    {
+      "id": "ss-critics-1982-05",
+      "mediaType": "movie",
+      "title": "2",
+      "listYear": 1982,
+      "rank": 4,
+      "ranking": "#4",
+      "englishTitle": "8½",
+      "releaseYear": 1963,
+      "releaseDate": "1963",
+      "externalIds": {
+        "imdb": "tt0056801",
+        "tmdb": "422",
+        "letterboxd": "8-half"
+      }
+    },
+    {
+      "id": "ss-critics-1982-06",
+      "mediaType": "movie",
+      "title": "전함 포템킨",
+      "listYear": 1982,
+      "rank": 5,
+      "ranking": "#5",
+      "englishTitle": "Battleship Potemkin",
+      "releaseYear": 1925,
+      "releaseDate": "1925",
+      "externalIds": {
+        "imdb": "tt0015648",
+        "tmdb": "643",
+        "letterboxd": "battleship-potemkin"
+      }
+    },
+    {
+      "id": "ss-critics-1982-07",
+      "mediaType": "movie",
+      "title": "정사",
+      "listYear": 1982,
+      "rank": 6,
+      "ranking": "=6",
+      "englishTitle": "L'Avventura",
+      "releaseYear": 1960,
+      "releaseDate": "1960",
+      "externalIds": {
+        "imdb": "tt0053619",
+        "tmdb": "5165",
+        "letterboxd": "lavventura"
+      }
+    },
+    {
+      "id": "ss-critics-1982-08",
+      "mediaType": "movie",
+      "title": "위대한 앰버슨가",
+      "listYear": 1982,
+      "rank": 6,
+      "ranking": "=6",
+      "englishTitle": "The Magnificent Ambersons",
+      "releaseYear": 1942,
+      "releaseDate": "1942",
+      "externalIds": {
+        "imdb": "tt0035015",
+        "tmdb": "965",
+        "letterboxd": "the-magnificent-ambersons"
+      }
+    },
+    {
+      "id": "ss-critics-1982-09",
+      "mediaType": "movie",
+      "title": "현기증",
+      "listYear": 1982,
+      "rank": 6,
+      "ranking": "=6",
+      "englishTitle": "Vertigo",
+      "releaseYear": 1958,
+      "releaseDate": "1958",
+      "externalIds": {
+        "imdb": "tt0052357",
+        "tmdb": "426",
+        "letterboxd": "vertigo"
+      }
+    },
+    {
+      "id": "ss-critics-1982-10",
+      "mediaType": "movie",
+      "title": "제너럴",
+      "listYear": 1982,
+      "rank": 7,
+      "ranking": "=7",
+      "englishTitle": "The General",
+      "releaseYear": 1926,
+      "releaseDate": "1926",
+      "externalIds": {
+        "imdb": "tt0017925",
+        "tmdb": "961",
+        "letterboxd": "the-general"
+      }
+    },
+    {
+      "id": "ss-critics-1982-11",
+      "mediaType": "movie",
+      "title": "수색자",
+      "listYear": 1982,
+      "rank": 7,
+      "ranking": "=7",
+      "englishTitle": "The Searchers",
+      "releaseYear": 1956,
+      "releaseDate": "1956",
+      "externalIds": {
+        "imdb": "tt0049730",
+        "tmdb": "3114",
+        "letterboxd": "the-searchers"
+      }
+    },
+    {
+      "id": "ss-critics-1992-01",
+      "mediaType": "movie",
+      "title": "시민 케인",
+      "listYear": 1992,
+      "rank": 1,
+      "ranking": "#1",
+      "englishTitle": "Citizen Kane",
+      "releaseYear": 1941,
+      "releaseDate": "1941",
+      "externalIds": {
+        "imdb": "tt0033467",
+        "tmdb": "15",
+        "letterboxd": "citizen-kane"
+      }
+    },
+    {
+      "id": "ss-critics-1992-02",
+      "mediaType": "movie",
+      "title": "게임의 규칙",
+      "listYear": 1992,
+      "rank": 2,
+      "ranking": "#2",
+      "englishTitle": "The Rules of the Game",
+      "releaseYear": 1939,
+      "releaseDate": "1939",
+      "externalIds": {
+        "imdb": "tt0031885",
+        "tmdb": "776",
+        "letterboxd": "the-rules-of-the-game"
+      }
+    },
+    {
+      "id": "ss-critics-1992-03",
+      "mediaType": "movie",
+      "title": "동경 이야기",
+      "listYear": 1992,
+      "rank": 3,
+      "ranking": "#3",
+      "englishTitle": "Tokyo Story",
+      "releaseYear": 1953,
+      "releaseDate": "1953",
+      "externalIds": {
+        "imdb": "tt0046438",
+        "tmdb": "18148",
+        "letterboxd": "tokyo-story"
+      }
+    },
+    {
+      "id": "ss-critics-1992-04",
+      "mediaType": "movie",
+      "title": "현기증",
+      "listYear": 1992,
+      "rank": 4,
+      "ranking": "#4",
+      "englishTitle": "Vertigo",
+      "releaseYear": 1958,
+      "releaseDate": "1958",
+      "externalIds": {
+        "imdb": "tt0052357",
+        "tmdb": "426",
+        "letterboxd": "vertigo"
+      }
+    },
+    {
+      "id": "ss-critics-1992-05",
+      "mediaType": "movie",
+      "title": "수색자",
+      "listYear": 1992,
+      "rank": 5,
+      "ranking": "#5",
+      "englishTitle": "The Searchers",
+      "releaseYear": 1956,
+      "releaseDate": "1956",
+      "externalIds": {
+        "imdb": "tt0049730",
+        "tmdb": "3114",
+        "letterboxd": "the-searchers"
+      }
+    },
+    {
+      "id": "ss-critics-1992-06",
+      "mediaType": "movie",
+      "title": "전함 포템킨",
+      "listYear": 1992,
+      "rank": 6,
+      "ranking": "=6",
+      "englishTitle": "Battleship Potemkin",
+      "releaseYear": 1925,
+      "releaseDate": "1925",
+      "externalIds": {
+        "imdb": "tt0015648",
+        "tmdb": "643",
+        "letterboxd": "battleship-potemkin"
+      }
+    },
+    {
+      "id": "ss-critics-1992-07",
+      "mediaType": "movie",
+      "title": "잔 다르크의 수난",
+      "listYear": 1992,
+      "rank": 6,
+      "ranking": "=6",
+      "englishTitle": "The Passion of Joan of Arc",
+      "releaseYear": 1928,
+      "releaseDate": "1928",
+      "externalIds": {
+        "imdb": "tt0019254",
+        "tmdb": "780",
+        "letterboxd": "the-passion-of-joan-of-arc"
+      }
+    },
+    {
+      "id": "ss-critics-1992-08",
+      "mediaType": "movie",
+      "title": "라탈랑트",
+      "listYear": 1992,
+      "rank": 6,
+      "ranking": "=6",
+      "englishTitle": "L'Atalante",
+      "releaseYear": 1934,
+      "releaseDate": "1934",
+      "externalIds": {
+        "imdb": "tt0024844",
+        "tmdb": "43904",
+        "letterboxd": "latalante"
+      }
+    },
+    {
+      "id": "ss-critics-1992-09",
+      "mediaType": "movie",
+      "title": "아푸 제1부 - 길의 노래",
+      "listYear": 1992,
+      "rank": 6,
+      "ranking": "=6",
+      "englishTitle": "Pather Panchali",
+      "releaseYear": 1955,
+      "releaseDate": "1955",
+      "externalIds": {
+        "imdb": "tt0048473",
+        "tmdb": "5801",
+        "letterboxd": "pather-panchali"
+      }
+    },
+    {
+      "id": "ss-critics-1992-10",
+      "mediaType": "movie",
+      "title": "2001: 스페이스 오디세이",
+      "listYear": 1992,
+      "rank": 7,
+      "ranking": "#7",
+      "englishTitle": "2001: A Space Odyssey",
+      "releaseYear": 1968,
+      "releaseDate": "1968",
+      "externalIds": {
+        "imdb": "tt0062622",
+        "tmdb": "62",
+        "letterboxd": "2001-a-space-odyssey"
+      }
+    },
+    {
+      "id": "ss-critics-2002-01",
+      "mediaType": "movie",
+      "title": "시민 케인",
+      "listYear": 2002,
+      "rank": 1,
+      "ranking": "#1",
+      "englishTitle": "Citizen Kane",
+      "releaseYear": 1941,
+      "releaseDate": "1941",
+      "externalIds": {
+        "imdb": "tt0033467",
+        "tmdb": "15",
+        "letterboxd": "citizen-kane"
+      }
+    },
+    {
+      "id": "ss-critics-2002-02",
+      "mediaType": "movie",
+      "title": "현기증",
+      "listYear": 2002,
+      "rank": 2,
+      "ranking": "#2",
+      "englishTitle": "Vertigo",
+      "releaseYear": 1958,
+      "releaseDate": "1958",
+      "externalIds": {
+        "imdb": "tt0052357",
+        "tmdb": "426",
+        "letterboxd": "vertigo"
+      }
+    },
+    {
+      "id": "ss-critics-2002-03",
+      "mediaType": "movie",
+      "title": "게임의 규칙",
+      "listYear": 2002,
+      "rank": 3,
+      "ranking": "#3",
+      "englishTitle": "The Rules of the Game",
+      "releaseYear": 1939,
+      "releaseDate": "1939",
+      "externalIds": {
+        "imdb": "tt0031885",
+        "tmdb": "776",
+        "letterboxd": "the-rules-of-the-game"
+      }
+    },
+    {
+      "id": "ss-critics-2002-04",
+      "mediaType": "movie",
+      "title": "대부",
+      "listYear": 2002,
+      "rank": 4,
+      "ranking": "=4",
+      "englishTitle": "The Godfather",
+      "releaseYear": 1972,
+      "releaseDate": "1972",
+      "externalIds": {
+        "imdb": "tt0068646",
+        "tmdb": "238",
+        "letterboxd": "the-godfather"
+      }
+    },
+    {
+      "id": "ss-critics-2002-05",
+      "mediaType": "movie",
+      "title": "대부 2",
+      "listYear": 2002,
+      "rank": 4,
+      "ranking": "=4",
+      "englishTitle": "The Godfather Part II",
+      "releaseYear": 1974,
+      "releaseDate": "1974",
+      "externalIds": {
+        "imdb": "tt0071562",
+        "tmdb": "240",
+        "letterboxd": "the-godfather-part-ii"
+      }
+    },
+    {
+      "id": "ss-critics-2002-06",
+      "mediaType": "movie",
+      "title": "동경 이야기",
+      "listYear": 2002,
+      "rank": 5,
+      "ranking": "#5",
+      "englishTitle": "Tokyo Story",
+      "releaseYear": 1953,
+      "releaseDate": "1953",
+      "externalIds": {
+        "imdb": "tt0046438",
+        "tmdb": "18148",
+        "letterboxd": "tokyo-story"
+      }
+    },
+    {
+      "id": "ss-critics-2002-07",
+      "mediaType": "movie",
+      "title": "2001: 스페이스 오디세이",
+      "listYear": 2002,
+      "rank": 6,
+      "ranking": "#6",
+      "englishTitle": "2001: A Space Odyssey",
+      "releaseYear": 1968,
+      "releaseDate": "1968",
+      "externalIds": {
+        "imdb": "tt0062622",
+        "tmdb": "62",
+        "letterboxd": "2001-a-space-odyssey"
+      }
+    },
+    {
+      "id": "ss-critics-2002-08",
+      "mediaType": "movie",
+      "title": "전함 포템킨",
+      "listYear": 2002,
+      "rank": 7,
+      "ranking": "=7",
+      "englishTitle": "Battleship Potemkin",
+      "releaseYear": 1925,
+      "releaseDate": "1925",
+      "externalIds": {
+        "imdb": "tt0015648",
+        "tmdb": "643",
+        "letterboxd": "battleship-potemkin"
+      }
+    },
+    {
+      "id": "ss-critics-2002-09",
+      "mediaType": "movie",
+      "title": "선라이즈",
+      "listYear": 2002,
+      "rank": 7,
+      "ranking": "=7",
+      "englishTitle": "Sunrise: A Song of Two Humans",
+      "releaseYear": 1927,
+      "releaseDate": "1927",
+      "externalIds": {
+        "imdb": "tt0018455",
+        "tmdb": "631",
+        "letterboxd": "sunrise-a-song-of-two-humans"
+      }
+    },
+    {
+      "id": "ss-critics-2002-10",
+      "mediaType": "movie",
+      "title": "2",
+      "listYear": 2002,
+      "rank": 8,
+      "ranking": "#8",
+      "englishTitle": "8½",
+      "releaseYear": 1963,
+      "releaseDate": "1963",
+      "externalIds": {
+        "imdb": "tt0056801",
+        "tmdb": "422",
+        "letterboxd": "8-half"
+      }
+    },
+    {
+      "id": "ss-critics-2002-11",
+      "mediaType": "movie",
+      "title": "사랑은 비를 타고",
+      "listYear": 2002,
+      "rank": 9,
+      "ranking": "#9",
+      "englishTitle": "Singin' in the Rain",
+      "releaseYear": 1952,
+      "releaseDate": "1952",
+      "externalIds": {
+        "imdb": "tt0045152",
+        "tmdb": "872",
+        "letterboxd": "singin-in-the-rain"
+      }
+    },
+    {
+      "id": "ss-critics-2012-01",
+      "mediaType": "movie",
+      "title": "현기증",
+      "listYear": 2012,
+      "rank": 1,
+      "ranking": "#1",
+      "englishTitle": "Vertigo",
+      "releaseYear": 1958,
+      "releaseDate": "1958",
+      "externalIds": {
+        "imdb": "tt0052357",
+        "tmdb": "426",
+        "letterboxd": "vertigo"
+      }
+    },
+    {
+      "id": "ss-critics-2012-02",
+      "mediaType": "movie",
+      "title": "시민 케인",
+      "listYear": 2012,
+      "rank": 2,
+      "ranking": "#2",
+      "englishTitle": "Citizen Kane",
+      "releaseYear": 1941,
+      "releaseDate": "1941",
+      "externalIds": {
+        "imdb": "tt0033467",
+        "tmdb": "15",
+        "letterboxd": "citizen-kane"
+      }
+    },
+    {
+      "id": "ss-critics-2012-03",
+      "mediaType": "movie",
+      "title": "동경 이야기",
+      "listYear": 2012,
+      "rank": 3,
+      "ranking": "#3",
+      "englishTitle": "Tokyo Story",
+      "releaseYear": 1953,
+      "releaseDate": "1953",
+      "externalIds": {
+        "imdb": "tt0046438",
+        "tmdb": "18148",
+        "letterboxd": "tokyo-story"
+      }
+    },
+    {
+      "id": "ss-critics-2012-04",
+      "mediaType": "movie",
+      "title": "게임의 규칙",
+      "listYear": 2012,
+      "rank": 4,
+      "ranking": "#4",
+      "englishTitle": "The Rules of the Game",
+      "releaseYear": 1939,
+      "releaseDate": "1939",
+      "externalIds": {
+        "imdb": "tt0031885",
+        "tmdb": "776",
+        "letterboxd": "the-rules-of-the-game"
+      }
+    },
+    {
+      "id": "ss-critics-2012-05",
+      "mediaType": "movie",
+      "title": "선라이즈",
+      "listYear": 2012,
+      "rank": 5,
+      "ranking": "#5",
+      "englishTitle": "Sunrise: A Song of Two Humans",
+      "releaseYear": 1927,
+      "releaseDate": "1927",
+      "externalIds": {
+        "imdb": "tt0018455",
+        "tmdb": "631",
+        "letterboxd": "sunrise-a-song-of-two-humans"
+      }
+    },
+    {
+      "id": "ss-critics-2012-06",
+      "mediaType": "movie",
+      "title": "2001: 스페이스 오디세이",
+      "listYear": 2012,
+      "rank": 6,
+      "ranking": "#6",
+      "englishTitle": "2001: A Space Odyssey",
+      "releaseYear": 1968,
+      "releaseDate": "1968",
+      "externalIds": {
+        "imdb": "tt0062622",
+        "tmdb": "62",
+        "letterboxd": "2001-a-space-odyssey"
+      }
+    },
+    {
+      "id": "ss-critics-2012-07",
+      "mediaType": "movie",
+      "title": "수색자",
+      "listYear": 2012,
+      "rank": 7,
+      "ranking": "#7",
+      "englishTitle": "The Searchers",
+      "releaseYear": 1956,
+      "releaseDate": "1956",
+      "externalIds": {
+        "imdb": "tt0049730",
+        "tmdb": "3114",
+        "letterboxd": "the-searchers"
+      }
+    },
+    {
+      "id": "ss-critics-2012-08",
+      "mediaType": "movie",
+      "title": "카메라를 든 사나이",
+      "listYear": 2012,
+      "rank": 8,
+      "ranking": "#8",
+      "englishTitle": "Man with a Movie Camera",
+      "releaseYear": 1929,
+      "releaseDate": "1929",
+      "externalIds": {
+        "imdb": "tt0019760",
+        "tmdb": "26317",
+        "letterboxd": "man-with-a-movie-camera"
+      }
+    },
+    {
+      "id": "ss-critics-2012-09",
+      "mediaType": "movie",
+      "title": "잔 다르크의 수난",
+      "listYear": 2012,
+      "rank": 9,
+      "ranking": "#9",
+      "englishTitle": "The Passion of Joan of Arc",
+      "releaseYear": 1928,
+      "releaseDate": "1928",
+      "externalIds": {
+        "imdb": "tt0019254",
+        "tmdb": "780",
+        "letterboxd": "the-passion-of-joan-of-arc"
+      }
+    },
+    {
+      "id": "ss-critics-2012-10",
+      "mediaType": "movie",
+      "title": "2",
+      "listYear": 2012,
+      "rank": 10,
+      "ranking": "#10",
+      "englishTitle": "8½",
+      "releaseYear": 1963,
+      "releaseDate": "1963",
+      "externalIds": {
+        "imdb": "tt0056801",
+        "tmdb": "422",
+        "letterboxd": "8-half"
+      }
+    },
+    {
+      "id": "ss-critics-2022-01",
+      "mediaType": "movie",
+      "title": "잔느 딜망",
+      "listYear": 2022,
+      "rank": 1,
+      "ranking": "#1",
+      "englishTitle": "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles",
+      "releaseYear": 1975,
+      "releaseDate": "1975",
+      "externalIds": {
+        "imdb": "tt0073198",
+        "tmdb": "44012",
+        "letterboxd": "jeanne-dielman-23-quai-du-commerce-1080-bruxelles"
+      }
+    },
+    {
+      "id": "ss-critics-2022-02",
+      "mediaType": "movie",
+      "title": "현기증",
+      "listYear": 2022,
+      "rank": 2,
+      "ranking": "#2",
+      "englishTitle": "Vertigo",
+      "releaseYear": 1958,
+      "releaseDate": "1958",
+      "externalIds": {
+        "imdb": "tt0052357",
+        "tmdb": "426",
+        "letterboxd": "vertigo"
+      }
+    },
+    {
+      "id": "ss-critics-2022-03",
+      "mediaType": "movie",
+      "title": "시민 케인",
+      "listYear": 2022,
+      "rank": 3,
+      "ranking": "#3",
+      "englishTitle": "Citizen Kane",
+      "releaseYear": 1941,
+      "releaseDate": "1941",
+      "externalIds": {
+        "imdb": "tt0033467",
+        "tmdb": "15",
+        "letterboxd": "citizen-kane"
+      }
+    },
+    {
+      "id": "ss-critics-2022-04",
+      "mediaType": "movie",
+      "title": "동경 이야기",
+      "listYear": 2022,
+      "rank": 4,
+      "ranking": "#4",
+      "englishTitle": "Tokyo Story",
+      "releaseYear": 1953,
+      "releaseDate": "1953",
+      "externalIds": {
+        "imdb": "tt0046438",
+        "tmdb": "18148",
+        "letterboxd": "tokyo-story"
+      }
+    },
+    {
+      "id": "ss-critics-2022-05",
+      "mediaType": "movie",
+      "title": "화양연화",
+      "listYear": 2022,
+      "rank": 5,
+      "ranking": "#5",
+      "englishTitle": "In the Mood for Love",
+      "releaseYear": 2000,
+      "releaseDate": "2000",
+      "externalIds": {
+        "imdb": "tt0118694",
+        "tmdb": "843",
+        "letterboxd": "in-the-mood-for-love"
+      }
+    },
+    {
+      "id": "ss-critics-2022-06",
+      "mediaType": "movie",
+      "title": "2001: 스페이스 오디세이",
+      "listYear": 2022,
+      "rank": 6,
+      "ranking": "#6",
+      "englishTitle": "2001: A Space Odyssey",
+      "releaseYear": 1968,
+      "releaseDate": "1968",
+      "externalIds": {
+        "imdb": "tt0062622",
+        "tmdb": "62",
+        "letterboxd": "2001-a-space-odyssey"
+      }
+    },
+    {
+      "id": "ss-critics-2022-07",
+      "mediaType": "movie",
+      "title": "아름다운 직업",
+      "listYear": 2022,
+      "rank": 7,
+      "ranking": "#7",
+      "englishTitle": "Beau Travail",
+      "releaseYear": 1999,
+      "releaseDate": "1999",
+      "externalIds": {
+        "imdb": "tt0209933",
+        "tmdb": "14626",
+        "letterboxd": "beau-travail"
+      }
+    },
+    {
+      "id": "ss-critics-2022-08",
+      "mediaType": "movie",
+      "title": "멀홀랜드 드라이브",
+      "listYear": 2022,
+      "rank": 8,
+      "ranking": "#8",
+      "englishTitle": "Mulholland Drive",
+      "releaseYear": 2001,
+      "releaseDate": "2001",
+      "externalIds": {
+        "imdb": "tt0166924",
+        "tmdb": "1018",
+        "letterboxd": "mulholland-drive"
+      }
+    },
+    {
+      "id": "ss-critics-2022-09",
+      "mediaType": "movie",
+      "title": "카메라를 든 사나이",
+      "listYear": 2022,
+      "rank": 9,
+      "ranking": "#9",
+      "englishTitle": "Man with a Movie Camera",
+      "releaseYear": 1929,
+      "releaseDate": "1929",
+      "externalIds": {
+        "imdb": "tt0019760",
+        "tmdb": "26317",
+        "letterboxd": "man-with-a-movie-camera"
+      }
+    },
+    {
+      "id": "ss-critics-2022-10",
+      "mediaType": "movie",
+      "title": "사랑은 비를 타고",
+      "listYear": 2022,
+      "rank": 10,
+      "ranking": "#10",
+      "englishTitle": "Singin' in the Rain",
+      "releaseYear": 1952,
+      "releaseDate": "1952",
+      "externalIds": {
+        "imdb": "tt0045152",
+        "tmdb": "872",
+        "letterboxd": "singin-in-the-rain"
+      }
+    }
+  ]
+}
