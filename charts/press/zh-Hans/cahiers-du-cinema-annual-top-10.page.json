@@ -20,6 +20,7 @@
         {
           "targetType": "movie",
           "field": "listYear",
+          "fieldType": "number",
           "operator": "equals",
           "value": "2025"
         }
