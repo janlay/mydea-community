@@ -4,7 +4,7 @@
   "author": "Mydea",
   "updatedAt": "2026-11-26T00:00:00Z",
   "title": "Cahiers du Cinéma — Annual Top 10 Lists",
-  "description": "Based on Cahiers du Cinéma’s annual top 10 lists, 1951–2026. The first collection shows the 2026 list; the second groups every list by year, newest first.",
+  "description": "Based on Cahiers du Cinéma’s annual top 10 lists, 1951–2026. The first collection shows the 2026 list; the second groups the 2017–2025 lists by year, newest first.",
   "tags": [
     "press",
     "movie",
@@ -42,7 +42,7 @@
       ]
     },
     {
-      "title": "By Decade",
+      "title": "By Year (2017–2025)",
       "layout": "grid",
       "sortBy": [
         [
@@ -71,12 +71,17 @@
           "field": "listYear",
           "operator": "lessThan",
           "value": 2026
+        },
+        {
+          "field": "listYear",
+          "operator": "greaterThan",
+          "value": 2016
         }
       ],
       "grouping": {
         "field": "listYear",
-        "buckets": "2025,2024,,1951",
-        "label": "{start}s"
+        "buckets": "2025,2024,,2017",
+        "label": "{start}"
       }
     }
   ]

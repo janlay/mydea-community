@@ -39,8 +39,7 @@
           "field": "award",
           "value": "Outstanding Drama Series"
         }
-      ],
-      "filterMatchMode": "all"
+      ]
     },
     {
       "title": "Primetime Emmy Awards — Outstanding Comedy Series",
@@ -71,8 +70,7 @@
           "field": "award",
           "value": "Outstanding Comedy Series"
         }
-      ],
-      "filterMatchMode": "all"
+      ]
     },
     {
       "title": "Primetime Emmy Awards — Outstanding Limited or Anthology Series",
@@ -103,8 +101,7 @@
           "field": "award",
           "value": "Outstanding Limited or Anthology Series"
         }
-      ],
-      "filterMatchMode": "all"
+      ]
     },
     {
       "title": "Primetime Emmy Awards — Outstanding Lead Actor in a Drama Series",
@@ -135,8 +132,7 @@
           "field": "award",
           "value": "Outstanding Lead Actor in a Drama Series"
         }
-      ],
-      "filterMatchMode": "all"
+      ]
     },
     {
       "title": "Primetime Emmy Awards — Outstanding Lead Actress in a Drama Series",
@@ -167,8 +163,7 @@
           "field": "award",
           "value": "Outstanding Lead Actress in a Drama Series"
         }
-      ],
-      "filterMatchMode": "all"
+      ]
     },
     {
       "title": "Primetime Emmy Awards — Outstanding Lead Actor in a Comedy Series",
@@ -199,8 +194,7 @@
           "field": "award",
           "value": "Outstanding Lead Actor in a Comedy Series"
         }
-      ],
-      "filterMatchMode": "all"
+      ]
     },
     {
       "title": "Primetime Emmy Awards — Outstanding Lead Actress in a Comedy Series",
@@ -231,8 +225,7 @@
           "field": "award",
           "value": "Outstanding Lead Actress in a Comedy Series"
         }
-      ],
-      "filterMatchMode": "all"
+      ]
     },
     {
       "title": "Primetime Emmy Awards 2017–2026",
@@ -268,7 +261,6 @@
           "value": 2027
         }
       ],
-      "filterMatchMode": "all",
       "grouping": {
         "field": "awardYear",
         "buckets": "2026,2025,,2017",

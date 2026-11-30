@@ -38,8 +38,7 @@
           "field": "awardYear",
           "value": 2025
         }
-      ],
-      "filterMatchMode": "all"
+      ]
     },
     {
       "title": "青龙电影奖 2016–2024",
@@ -75,7 +74,6 @@
           "value": 2025
         }
       ],
-      "filterMatchMode": "all",
       "grouping": {
         "field": "awardYear",
         "buckets": "2024,2023,,2016",

@@ -4,7 +4,7 @@
   "author": "Mydea",
   "updatedAt": "2026-11-26T00:00:00Z",
   "title": "电影手册 — 历年十佳",
-  "description": "基于《电影手册》1951至2026年历年十佳榜单。第一组为2026年榜单，第二组按年分组，由新到旧排列。",
+  "description": "基于《电影手册》1951至2026年历年十佳榜单。第一组为2026年榜单，第二组将2017至2025年榜单按年分组，由新到旧排列。",
   "tags": [
     "press",
     "movie",
@@ -42,7 +42,7 @@
       ]
     },
     {
-      "title": "按年",
+      "title": "按年（2017–2025）",
       "layout": "grid",
       "sortBy": [
         [
@@ -71,12 +71,17 @@
           "field": "listYear",
           "operator": "lessThan",
           "value": 2026
+        },
+        {
+          "field": "listYear",
+          "operator": "greaterThan",
+          "value": 2016
         }
       ],
       "grouping": {
         "field": "listYear",
-        "buckets": "2025,2024,,1951",
-        "label": "{start}s"
+        "buckets": "2025,2024,,2017",
+        "label": "{start}"
       }
     }
   ]

@@ -4,7 +4,7 @@
   "author": "Mydea",
   "updatedAt": "2026-11-26T00:00:00Z",
   "title": "カイエ・デュ・シネマ — 年間ベスト10",
-  "description": "1951年から2026年までの『カイエ・デュ・シネマ』年間ベスト10に基づく。第1部は2026年のランキング、第2部では全ランキングを年ごとに新しい順に掲載する。",
+  "description": "1951年から2026年までの『カイエ・デュ・シネマ』年間ベスト10に基づく。第1部は2026年のランキング、第2部では2017年から2025年までのランキングを年ごとに新しい順に掲載する。",
   "tags": [
     "press",
     "movie",
@@ -42,7 +42,7 @@
       ]
     },
     {
-      "title": "年代別",
+      "title": "年別（2017–2025）",
       "layout": "grid",
       "sortBy": [
         [
@@ -71,12 +71,17 @@
           "field": "listYear",
           "operator": "lessThan",
           "value": 2026
+        },
+        {
+          "field": "listYear",
+          "operator": "greaterThan",
+          "value": 2016
         }
       ],
       "grouping": {
         "field": "listYear",
-        "buckets": "2025,2024,,1951",
-        "label": "{start}s"
+        "buckets": "2025,2024,,2017",
+        "label": "{start}"
       }
     }
   ]

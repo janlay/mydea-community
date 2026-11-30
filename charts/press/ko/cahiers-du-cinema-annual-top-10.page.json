@@ -4,7 +4,7 @@
   "author": "Mydea",
   "updatedAt": "2026-11-26T00:00:00Z",
   "title": "카이에 뒤 시네마 — 연간 베스트 10",
-  "description": "《카이에 뒤 시네마》의 1951년부터 2026년까지 연례 톱 10 목록을 기준으로 했습니다. 첫 번째 그룹은 2026년 목록이며, 두 번째 그룹은 모든 목록을 연도별로 분류해 최신순으로 정렬했습니다.",
+  "description": "《카이에 뒤 시네마》의 1951년부터 2026년까지 연례 톱 10 목록을 기준으로 했습니다. 첫 번째 그룹은 2026년 목록이며, 두 번째 그룹은 2017년부터 2025년까지의 목록을 연도별로 분류해 최신순으로 정렬했습니다.",
   "tags": [
     "press",
     "movie",
@@ -42,7 +42,7 @@
       ]
     },
     {
-      "title": "연대별",
+      "title": "연도별 (2017–2025)",
       "layout": "grid",
       "sortBy": [
         [
@@ -71,12 +71,17 @@
           "field": "listYear",
           "operator": "lessThan",
           "value": 2026
+        },
+        {
+          "field": "listYear",
+          "operator": "greaterThan",
+          "value": 2016
         }
       ],
       "grouping": {
         "field": "listYear",
-        "buckets": "2025,2024,,1951",
-        "label": "{start}s"
+        "buckets": "2025,2024,,2017",
+        "label": "{start}"
       }
     }
   ]

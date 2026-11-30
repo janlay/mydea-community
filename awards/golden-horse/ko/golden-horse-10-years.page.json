@@ -32,8 +32,7 @@
           "field": "awardYear",
           "value": 2026
         }
-      ],
-      "filterMatchMode": "all"
+      ]
     },
     {
       "title": "금마장 2017–2025",
@@ -69,7 +68,6 @@
           "value": 2026
         }
       ],
-      "filterMatchMode": "all",
       "grouping": {
         "field": "awardYear",
         "buckets": "2025,2024,,2017",
