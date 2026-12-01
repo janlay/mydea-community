@@ -205,6 +205,11 @@
             "type": "integer",
             "minimum": 0
           },
+          "seasonNumber": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Season number for a season item. If omitted, Mydea uses season 1. Season titles do not select a season."
+          },
           "episode": {
             "type": "integer",
             "minimum": 0
