@@ -3,7 +3,7 @@
   "kind": "page",
   "author": "Mydea",
   "updatedAt": "2026-11-26T00:00:00Z",
-  "title": "视与听 — 影史十佳",
+  "title": "视与听 — 最伟大电影",
   "description": "基于2022年《Sight & Sound》影史最佳电影评选。评论家与导演两组十佳分别展示，并列名次共享同一名次。",
   "tags": [
     "press",
@@ -13,7 +13,7 @@
   "icon": "https://www.bfi.org.uk/favicon.ico",
   "collections": [
     {
-      "title": "评论家十佳（2022）",
+      "title": "影评人十佳（2022）",
       "layout": "carousel",
       "limit": 10,
       "filters": [
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "title": "各年代评论家十佳",
+      "title": "各年代影评人十佳",
       "layout": "grid",
       "sortBy": [
         [

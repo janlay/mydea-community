@@ -5,8 +5,9 @@
   "license": "CC-BY-NC-SA-4.0",
   "homepage": "https://github.com/janlay/mydea-community",
   "updatedAt": "2026-09-26T01:59:06Z",
-  "title": "纽约时报 — 21世纪最佳100部电视剧",
+  "title": "纽约时报 — 21世紀最好的100部剧集",
   "description": "《纽约时报》“21世纪最佳100部电视剧”完整榜单，按原榜单名次排列。",
+  "source": "https://www.nytimes.com/interactive/2026/arts/television/best-tv-shows-21st-century.html",
   "tags": [
     "press",
     "tv",
@@ -26,7 +27,8 @@
       "ranking": "#1",
       "startYear": 2008,
       "runYears": "2008–2013",
-      "englishTitle": "Breaking Bad"
+      "englishTitle": "Breaking Bad",
+      "poster": "https://s.nano.properties/nyt-tv-assets/001.webp"
     },
     {
       "id": "nyt-best-tv-002",
@@ -41,7 +43,8 @@
       "ranking": "#2",
       "startYear": 2002,
       "runYears": "2002–2008",
-      "englishTitle": "The Wire"
+      "englishTitle": "The Wire",
+      "poster": "https://s.nano.properties/nyt-tv-assets/002.webp"
     },
     {
       "id": "nyt-best-tv-003",
@@ -56,7 +59,8 @@
       "ranking": "#3",
       "startYear": 2007,
       "runYears": "2007–2015",
-      "englishTitle": "Mad Men"
+      "englishTitle": "Mad Men",
+      "poster": "https://s.nano.properties/nyt-tv-assets/003.webp"
     },
     {
       "id": "nyt-best-tv-004",
@@ -71,7 +75,8 @@
       "ranking": "#4",
       "startYear": 2018,
       "runYears": "2018–2023",
-      "englishTitle": "Succession"
+      "englishTitle": "Succession",
+      "poster": "https://s.nano.properties/nyt-tv-assets/004.webp"
     },
     {
       "id": "nyt-best-tv-005",
@@ -86,7 +91,8 @@
       "ranking": "#5",
       "startYear": 2016,
       "runYears": "2016–2019",
-      "englishTitle": "Fleabag"
+      "englishTitle": "Fleabag",
+      "poster": "https://s.nano.properties/nyt-tv-assets/005.webp"
     },
     {
       "id": "nyt-best-tv-006",
@@ -101,7 +107,8 @@
       "ranking": "#6",
       "startYear": 2011,
       "runYears": "2011–2019",
-      "englishTitle": "Game of Thrones"
+      "englishTitle": "Game of Thrones",
+      "poster": "https://s.nano.properties/nyt-tv-assets/006.webp"
     },
     {
       "id": "nyt-best-tv-007",
@@ -116,7 +123,8 @@
       "ranking": "#7",
       "startYear": 2012,
       "runYears": "2012–2019",
-      "englishTitle": "Veep"
+      "englishTitle": "Veep",
+      "poster": "https://s.nano.properties/nyt-tv-assets/007.webp"
     },
     {
       "id": "nyt-best-tv-008",
@@ -131,7 +139,8 @@
       "ranking": "#8",
       "startYear": 2006,
       "runYears": "2006–2013",
-      "englishTitle": "30 Rock"
+      "englishTitle": "30 Rock",
+      "poster": "https://s.nano.properties/nyt-tv-assets/008.webp"
     },
     {
       "id": "nyt-best-tv-009",
@@ -146,7 +155,8 @@
       "ranking": "#9",
       "startYear": 2000,
       "runYears": "2000–2024",
-      "englishTitle": "Curb Your Enthusiasm"
+      "englishTitle": "Curb Your Enthusiasm",
+      "poster": "https://s.nano.properties/nyt-tv-assets/009.webp"
     },
     {
       "id": "nyt-best-tv-010",
@@ -161,7 +171,8 @@
       "ranking": "#10",
       "startYear": 2016,
       "runYears": "2016–2022",
-      "englishTitle": "Atlanta"
+      "englishTitle": "Atlanta",
+      "poster": "https://s.nano.properties/nyt-tv-assets/010.webp"
     },
     {
       "id": "nyt-best-tv-011",
@@ -175,7 +186,8 @@
       "ranking": "#11",
       "startYear": 2005,
       "runYears": "2005–2013",
-      "englishTitle": "The Office (U.S.)"
+      "englishTitle": "The Office (U.S.)",
+      "poster": "https://s.nano.properties/nyt-tv-assets/011.webp"
     },
     {
       "id": "nyt-best-tv-012",
@@ -190,7 +202,8 @@
       "ranking": "#12",
       "startYear": 2003,
       "runYears": "2003–2019",
-      "englishTitle": "Arrested Development"
+      "englishTitle": "Arrested Development",
+      "poster": "https://s.nano.properties/nyt-tv-assets/012.webp"
     },
     {
       "id": "nyt-best-tv-013",
@@ -205,7 +218,8 @@
       "ranking": "#13",
       "startYear": 2012,
       "runYears": "2012–2017",
-      "englishTitle": "Girls"
+      "englishTitle": "Girls",
+      "poster": "https://s.nano.properties/nyt-tv-assets/013.webp"
     },
     {
       "id": "nyt-best-tv-014",
@@ -220,7 +234,8 @@
       "ranking": "#14",
       "startYear": 2006,
       "runYears": "2006–2011",
-      "englishTitle": "Friday Night Lights"
+      "englishTitle": "Friday Night Lights",
+      "poster": "https://s.nano.properties/nyt-tv-assets/014.webp"
     },
     {
       "id": "nyt-best-tv-015",
@@ -235,7 +250,8 @@
       "ranking": "#15",
       "startYear": 2001,
       "runYears": "2001–2005",
-      "englishTitle": "Six Feet Under"
+      "englishTitle": "Six Feet Under",
+      "poster": "https://s.nano.properties/nyt-tv-assets/015.webp"
     },
     {
       "id": "nyt-best-tv-016",
@@ -249,7 +265,8 @@
       "ranking": "#16",
       "startYear": 2001,
       "runYears": "2001–2003",
-      "englishTitle": "The Office (U.K.)"
+      "englishTitle": "The Office (U.K.)",
+      "poster": "https://s.nano.properties/nyt-tv-assets/016.webp"
     },
     {
       "id": "nyt-best-tv-017",
@@ -264,7 +281,8 @@
       "ranking": "#17",
       "startYear": 2013,
       "runYears": "2013–2018",
-      "englishTitle": "The Americans"
+      "englishTitle": "The Americans",
+      "poster": "https://s.nano.properties/nyt-tv-assets/017.webp"
     },
     {
       "id": "nyt-best-tv-018",
@@ -279,7 +297,8 @@
       "ranking": "#18",
       "startYear": 2020,
       "runYears": "2020",
-      "englishTitle": "I May Destroy You"
+      "englishTitle": "I May Destroy You",
+      "poster": "https://s.nano.properties/nyt-tv-assets/018.webp"
     },
     {
       "id": "nyt-best-tv-019",
@@ -294,7 +313,8 @@
       "ranking": "#19",
       "startYear": 2019,
       "runYears": "2019",
-      "englishTitle": "Chernobyl"
+      "englishTitle": "Chernobyl",
+      "poster": "https://s.nano.properties/nyt-tv-assets/019.webp"
     },
     {
       "id": "nyt-best-tv-020",
@@ -309,7 +329,8 @@
       "ranking": "#20",
       "startYear": 2016,
       "runYears": "2016–2023",
-      "englishTitle": "The Crown"
+      "englishTitle": "The Crown",
+      "poster": "https://s.nano.properties/nyt-tv-assets/020.webp"
     },
     {
       "id": "nyt-best-tv-021",
@@ -324,7 +345,8 @@
       "ranking": "#21",
       "startYear": 2021,
       "runYears": "2021–present",
-      "englishTitle": "The White Lotus"
+      "englishTitle": "The White Lotus",
+      "poster": "https://s.nano.properties/nyt-tv-assets/021.webp"
     },
     {
       "id": "nyt-best-tv-022",
@@ -339,7 +361,8 @@
       "ranking": "#22",
       "startYear": 2004,
       "runYears": "2004–2010",
-      "englishTitle": "Lost"
+      "englishTitle": "Lost",
+      "poster": "https://s.nano.properties/nyt-tv-assets/022.webp"
     },
     {
       "id": "nyt-best-tv-023",
@@ -354,7 +377,8 @@
       "ranking": "#23",
       "startYear": 2005,
       "runYears": "2005–2026",
-      "englishTitle": "The Comeback"
+      "englishTitle": "The Comeback",
+      "poster": "https://s.nano.properties/nyt-tv-assets/023.webp"
     },
     {
       "id": "nyt-best-tv-024",
@@ -369,7 +393,8 @@
       "ranking": "#24",
       "startYear": 2004,
       "runYears": "2004–2006",
-      "englishTitle": "Deadwood"
+      "englishTitle": "Deadwood",
+      "poster": "https://s.nano.properties/nyt-tv-assets/024.webp"
     },
     {
       "id": "nyt-best-tv-025",
@@ -384,7 +409,8 @@
       "ranking": "#25",
       "startYear": 2014,
       "runYears": "2014–2017",
-      "englishTitle": "The Leftovers"
+      "englishTitle": "The Leftovers",
+      "poster": "https://s.nano.properties/nyt-tv-assets/025.webp"
     },
     {
       "id": "nyt-best-tv-026",
@@ -399,7 +425,8 @@
       "ranking": "#26",
       "startYear": 2011,
       "runYears": "2011–present",
-      "englishTitle": "Black Mirror"
+      "englishTitle": "Black Mirror",
+      "poster": "https://s.nano.properties/nyt-tv-assets/026.webp"
     },
     {
       "id": "nyt-best-tv-027",
@@ -414,7 +441,8 @@
       "ranking": "#27",
       "startYear": 2015,
       "runYears": "2015–2022",
-      "englishTitle": "Better Call Saul"
+      "englishTitle": "Better Call Saul",
+      "poster": "https://s.nano.properties/nyt-tv-assets/027.webp"
     },
     {
       "id": "nyt-best-tv-028",
@@ -429,7 +457,8 @@
       "ranking": "#28",
       "startYear": 2001,
       "runYears": "2001",
-      "englishTitle": "Band of Brothers"
+      "englishTitle": "Band of Brothers",
+      "poster": "https://s.nano.properties/nyt-tv-assets/028.webp"
     },
     {
       "id": "nyt-best-tv-029",
@@ -444,7 +473,8 @@
       "ranking": "#29",
       "startYear": 2012,
       "runYears": "2012–2015",
-      "englishTitle": "Key & Peele"
+      "englishTitle": "Key & Peele",
+      "poster": "https://s.nano.properties/nyt-tv-assets/029.webp"
     },
     {
       "id": "nyt-best-tv-030",
@@ -459,7 +489,8 @@
       "ranking": "#30",
       "startYear": 2022,
       "runYears": "2022–present",
-      "englishTitle": "Severance"
+      "englishTitle": "Severance",
+      "poster": "https://s.nano.properties/nyt-tv-assets/030.webp"
     },
     {
       "id": "nyt-best-tv-031",
@@ -474,7 +505,8 @@
       "ranking": "#31",
       "startYear": 2000,
       "runYears": "2000–present",
-      "englishTitle": "Survivor"
+      "englishTitle": "Survivor",
+      "poster": "https://s.nano.properties/nyt-tv-assets/031.webp"
     },
     {
       "id": "nyt-best-tv-032",
@@ -489,7 +521,8 @@
       "ranking": "#32",
       "startYear": 2022,
       "runYears": "2022–2025",
-      "englishTitle": "Andor"
+      "englishTitle": "Andor",
+      "poster": "https://s.nano.properties/nyt-tv-assets/032.webp"
     },
     {
       "id": "nyt-best-tv-033",
@@ -504,7 +537,8 @@
       "ranking": "#33",
       "startYear": 2011,
       "runYears": "2011–2013",
-      "englishTitle": "Enlightened"
+      "englishTitle": "Enlightened",
+      "poster": "https://s.nano.properties/nyt-tv-assets/033.webp"
     },
     {
       "id": "nyt-best-tv-034",
@@ -519,7 +553,8 @@
       "ranking": "#34",
       "startYear": 2015,
       "runYears": "2015–2020",
-      "englishTitle": "Schitt's Creek"
+      "englishTitle": "Schitt's Creek",
+      "poster": "https://s.nano.properties/nyt-tv-assets/034.webp"
     },
     {
       "id": "nyt-best-tv-035",
@@ -533,7 +568,8 @@
       "ranking": "#35",
       "startYear": 2014,
       "runYears": "2014",
-      "englishTitle": "True Detective (Season 1)"
+      "englishTitle": "True Detective (Season 1)",
+      "poster": "https://s.nano.properties/nyt-tv-assets/035.webp"
     },
     {
       "id": "nyt-best-tv-036",
@@ -548,7 +584,8 @@
       "ranking": "#36",
       "startYear": 2025,
       "runYears": "2025–present",
-      "englishTitle": "The Pitt"
+      "englishTitle": "The Pitt",
+      "poster": "https://s.nano.properties/nyt-tv-assets/036.webp"
     },
     {
       "id": "nyt-best-tv-037",
@@ -563,7 +600,8 @@
       "ranking": "#37",
       "startYear": 2005,
       "runYears": "2005–2009",
-      "englishTitle": "Battlestar Galactica"
+      "englishTitle": "Battlestar Galactica",
+      "poster": "https://s.nano.properties/nyt-tv-assets/037.webp"
     },
     {
       "id": "nyt-best-tv-038",
@@ -578,7 +616,8 @@
       "ranking": "#38",
       "startYear": 2011,
       "runYears": "2011–2020",
-      "englishTitle": "Homeland"
+      "englishTitle": "Homeland",
+      "poster": "https://s.nano.properties/nyt-tv-assets/038.webp"
     },
     {
       "id": "nyt-best-tv-039",
@@ -593,7 +632,8 @@
       "ranking": "#39",
       "startYear": 2019,
       "runYears": "2019",
-      "englishTitle": "Watchmen"
+      "englishTitle": "Watchmen",
+      "poster": "https://s.nano.properties/nyt-tv-assets/039.webp"
     },
     {
       "id": "nyt-best-tv-040",
@@ -608,7 +648,8 @@
       "ranking": "#40",
       "startYear": 2025,
       "runYears": "2025",
-      "englishTitle": "Adolescence"
+      "englishTitle": "Adolescence",
+      "poster": "https://s.nano.properties/nyt-tv-assets/040.webp"
     },
     {
       "id": "nyt-best-tv-041",
@@ -623,7 +664,8 @@
       "ranking": "#41",
       "startYear": 2010,
       "runYears": "2010–2015",
-      "englishTitle": "Louie"
+      "englishTitle": "Louie",
+      "poster": "https://s.nano.properties/nyt-tv-assets/041.webp"
     },
     {
       "id": "nyt-best-tv-042",
@@ -638,7 +680,8 @@
       "ranking": "#42",
       "startYear": 2021,
       "runYears": "2021–2026",
-      "englishTitle": "Hacks"
+      "englishTitle": "Hacks",
+      "poster": "https://s.nano.properties/nyt-tv-assets/042.webp"
     },
     {
       "id": "nyt-best-tv-043",
@@ -653,7 +696,8 @@
       "ranking": "#43",
       "startYear": 2013,
       "runYears": "2013–2022",
-      "englishTitle": "Peaky Blinders"
+      "englishTitle": "Peaky Blinders",
+      "poster": "https://s.nano.properties/nyt-tv-assets/043.webp"
     },
     {
       "id": "nyt-best-tv-044",
@@ -668,7 +712,8 @@
       "ranking": "#44",
       "startYear": 2014,
       "runYears": "2014–2020",
-      "englishTitle": "BoJack Horseman"
+      "englishTitle": "BoJack Horseman",
+      "poster": "https://s.nano.properties/nyt-tv-assets/044.webp"
     },
     {
       "id": "nyt-best-tv-045",
@@ -683,7 +728,8 @@
       "ranking": "#45",
       "startYear": 2014,
       "runYears": "2014–2023",
-      "englishTitle": "Happy Valley"
+      "englishTitle": "Happy Valley",
+      "poster": "https://s.nano.properties/nyt-tv-assets/045.webp"
     },
     {
       "id": "nyt-best-tv-046",
@@ -698,7 +744,8 @@
       "ranking": "#46",
       "startYear": 2014,
       "runYears": "2014–2019",
-      "englishTitle": "Broad City"
+      "englishTitle": "Broad City",
+      "poster": "https://s.nano.properties/nyt-tv-assets/046.webp"
     },
     {
       "id": "nyt-best-tv-047",
@@ -712,7 +759,8 @@
       "ranking": "#47",
       "startYear": 2017,
       "runYears": "2017",
-      "englishTitle": "Twin Peaks: The Return"
+      "englishTitle": "Twin Peaks: The Return",
+      "poster": "https://s.nano.properties/nyt-tv-assets/047.webp"
     },
     {
       "id": "nyt-best-tv-048",
@@ -727,7 +775,8 @@
       "ranking": "#48",
       "startYear": 2013,
       "runYears": "2013–2018",
-      "englishTitle": "House of Cards"
+      "englishTitle": "House of Cards",
+      "poster": "https://s.nano.properties/nyt-tv-assets/048.webp"
     },
     {
       "id": "nyt-best-tv-049",
@@ -742,7 +791,8 @@
       "ranking": "#49",
       "startYear": 2020,
       "runYears": "2020",
-      "englishTitle": "Normal People"
+      "englishTitle": "Normal People",
+      "poster": "https://s.nano.properties/nyt-tv-assets/049.webp"
     },
     {
       "id": "nyt-best-tv-050",
@@ -757,7 +807,8 @@
       "ranking": "#50",
       "startYear": 2009,
       "runYears": "2009–2015",
-      "englishTitle": "Parks and Recreation"
+      "englishTitle": "Parks and Recreation",
+      "poster": "https://s.nano.properties/nyt-tv-assets/050.webp"
     },
     {
       "id": "nyt-best-tv-051",
@@ -772,7 +823,8 @@
       "ranking": "#51",
       "startYear": 2016,
       "runYears": "2016–2020",
-      "englishTitle": "The Good Place"
+      "englishTitle": "The Good Place",
+      "poster": "https://s.nano.properties/nyt-tv-assets/051.webp"
     },
     {
       "id": "nyt-best-tv-052",
@@ -787,7 +839,8 @@
       "ranking": "#52",
       "startYear": 2010,
       "runYears": "2010–2015",
-      "englishTitle": "Downton Abbey"
+      "englishTitle": "Downton Abbey",
+      "poster": "https://s.nano.properties/nyt-tv-assets/052.webp"
     },
     {
       "id": "nyt-best-tv-053",
@@ -802,7 +855,8 @@
       "ranking": "#53",
       "startYear": 2016,
       "runYears": "2016–2025",
-      "englishTitle": "Stranger Things"
+      "englishTitle": "Stranger Things",
+      "poster": "https://s.nano.properties/nyt-tv-assets/053.webp"
     },
     {
       "id": "nyt-best-tv-054",
@@ -818,7 +872,8 @@
       "startYear": 2015,
       "runYears": "2015–2020",
       "englishTitle": "The Bureau",
-      "originalTitle": "Le Bureau des légendes"
+      "originalTitle": "Le Bureau des légendes",
+      "poster": "https://s.nano.properties/nyt-tv-assets/054.webp"
     },
     {
       "id": "nyt-best-tv-055",
@@ -833,7 +888,8 @@
       "ranking": "#55",
       "startYear": 2016,
       "runYears": "2016–2021",
-      "englishTitle": "Insecure"
+      "englishTitle": "Insecure",
+      "poster": "https://s.nano.properties/nyt-tv-assets/055.webp"
     },
     {
       "id": "nyt-best-tv-056",
@@ -848,7 +904,8 @@
       "ranking": "#56",
       "startYear": 2013,
       "runYears": "2013–2017",
-      "englishTitle": "Nathan for You"
+      "englishTitle": "Nathan for You",
+      "poster": "https://s.nano.properties/nyt-tv-assets/056.webp"
     },
     {
       "id": "nyt-best-tv-057",
@@ -862,7 +919,8 @@
       "ranking": "#57",
       "startYear": 2019,
       "runYears": "2019–present",
-      "englishTitle": "I Think You Should Leave"
+      "englishTitle": "I Think You Should Leave",
+      "poster": "https://s.nano.properties/nyt-tv-assets/057.webp"
     },
     {
       "id": "nyt-best-tv-058",
@@ -877,7 +935,8 @@
       "ranking": "#58",
       "startYear": 2003,
       "runYears": "2003–2006",
-      "englishTitle": "Chappelle's Show"
+      "englishTitle": "Chappelle's Show",
+      "poster": "https://s.nano.properties/nyt-tv-assets/058.webp"
     },
     {
       "id": "nyt-best-tv-059",
@@ -891,7 +950,8 @@
       "rank": 59,
       "ranking": "#59",
       "startYear": 2019,
-      "runYears": "2019–2021"
+      "runYears": "2019–2021",
+      "poster": "https://s.nano.properties/nyt-tv-assets/059.webp"
     },
     {
       "id": "nyt-best-tv-060",
@@ -906,7 +966,8 @@
       "ranking": "#60",
       "startYear": 2003,
       "runYears": "2003–2015",
-      "englishTitle": "Peep Show"
+      "englishTitle": "Peep Show",
+      "poster": "https://s.nano.properties/nyt-tv-assets/060.webp"
     },
     {
       "id": "nyt-best-tv-061",
@@ -921,7 +982,8 @@
       "ranking": "#61",
       "startYear": 2009,
       "runYears": "2009–present",
-      "englishTitle": "RuPaul's Drag Race"
+      "englishTitle": "RuPaul's Drag Race",
+      "poster": "https://s.nano.properties/nyt-tv-assets/061.webp"
     },
     {
       "id": "nyt-best-tv-062",
@@ -936,7 +998,8 @@
       "ranking": "#62",
       "startYear": 2022,
       "runYears": "2022–present",
-      "englishTitle": "Slow Horses"
+      "englishTitle": "Slow Horses",
+      "poster": "https://s.nano.properties/nyt-tv-assets/062.webp"
     },
     {
       "id": "nyt-best-tv-063",
@@ -951,7 +1014,8 @@
       "ranking": "#63",
       "startYear": 2005,
       "runYears": "2005–2012",
-      "englishTitle": "The Thick of It"
+      "englishTitle": "The Thick of It",
+      "poster": "https://s.nano.properties/nyt-tv-assets/063.webp"
     },
     {
       "id": "nyt-best-tv-064",
@@ -966,7 +1030,8 @@
       "ranking": "#64",
       "startYear": 2013,
       "runYears": "2013–2018",
-      "englishTitle": "Anthony Bourdain: Parts Unknown"
+      "englishTitle": "Anthony Bourdain: Parts Unknown",
+      "poster": "https://s.nano.properties/nyt-tv-assets/064.webp"
     },
     {
       "id": "nyt-best-tv-065",
@@ -981,7 +1046,8 @@
       "ranking": "#65",
       "startYear": 2021,
       "runYears": "2021",
-      "englishTitle": "Mare of Easttown"
+      "englishTitle": "Mare of Easttown",
+      "poster": "https://s.nano.properties/nyt-tv-assets/065.webp"
     },
     {
       "id": "nyt-best-tv-066",
@@ -996,7 +1062,8 @@
       "ranking": "#66",
       "startYear": 2022,
       "runYears": "2022–present",
-      "englishTitle": "The Rehearsal"
+      "englishTitle": "The Rehearsal",
+      "poster": "https://s.nano.properties/nyt-tv-assets/066.webp"
     },
     {
       "id": "nyt-best-tv-067",
@@ -1011,7 +1078,8 @@
       "ranking": "#67",
       "startYear": 2017,
       "runYears": "2017–2025",
-      "englishTitle": "The Handmaid's Tale"
+      "englishTitle": "The Handmaid's Tale",
+      "poster": "https://s.nano.properties/nyt-tv-assets/067.webp"
     },
     {
       "id": "nyt-best-tv-068",
@@ -1026,7 +1094,8 @@
       "ranking": "#68",
       "startYear": 2017,
       "runYears": "2017–2022",
-      "englishTitle": "Ozark"
+      "englishTitle": "Ozark",
+      "poster": "https://s.nano.properties/nyt-tv-assets/068.webp"
     },
     {
       "id": "nyt-best-tv-069",
@@ -1041,7 +1110,8 @@
       "ranking": "#69",
       "startYear": 2005,
       "runYears": "2005–2012",
-      "englishTitle": "Anthony Bourdain: No Reservations"
+      "englishTitle": "Anthony Bourdain: No Reservations",
+      "poster": "https://s.nano.properties/nyt-tv-assets/069.webp"
     },
     {
       "id": "nyt-best-tv-070",
@@ -1056,7 +1126,8 @@
       "ranking": "#70",
       "startYear": 2002,
       "runYears": "2002–2008",
-      "englishTitle": "The Shield"
+      "englishTitle": "The Shield",
+      "poster": "https://s.nano.properties/nyt-tv-assets/070.webp"
     },
     {
       "id": "nyt-best-tv-071",
@@ -1070,7 +1141,8 @@
       "ranking": "#71",
       "startYear": 2023,
       "runYears": "2023",
-      "englishTitle": "Beef (Season 1)"
+      "englishTitle": "Beef (Season 1)",
+      "poster": "https://s.nano.properties/nyt-tv-assets/071.webp"
     },
     {
       "id": "nyt-best-tv-072",
@@ -1085,7 +1157,8 @@
       "ranking": "#72",
       "startYear": 2021,
       "runYears": "2021–2025",
-      "englishTitle": "Squid Game"
+      "englishTitle": "Squid Game",
+      "poster": "https://s.nano.properties/nyt-tv-assets/072.webp"
     },
     {
       "id": "nyt-best-tv-073",
@@ -1100,7 +1173,8 @@
       "ranking": "#73",
       "startYear": 2018,
       "runYears": "2018–2023",
-      "englishTitle": "Barry"
+      "englishTitle": "Barry",
+      "poster": "https://s.nano.properties/nyt-tv-assets/073.webp"
     },
     {
       "id": "nyt-best-tv-074",
@@ -1115,7 +1189,8 @@
       "ranking": "#74",
       "startYear": 2022,
       "runYears": "2022–2026",
-      "englishTitle": "The Bear"
+      "englishTitle": "The Bear",
+      "poster": "https://s.nano.properties/nyt-tv-assets/074.webp"
     },
     {
       "id": "nyt-best-tv-075",
@@ -1130,7 +1205,8 @@
       "ranking": "#75",
       "startYear": 2020,
       "runYears": "2020–present",
-      "englishTitle": "Ted Lasso"
+      "englishTitle": "Ted Lasso",
+      "poster": "https://s.nano.properties/nyt-tv-assets/075.webp"
     },
     {
       "id": "nyt-best-tv-076",
@@ -1145,7 +1221,8 @@
       "ranking": "#76",
       "startYear": 2022,
       "runYears": "2022–2024",
-      "englishTitle": "Somebody Somewhere"
+      "englishTitle": "Somebody Somewhere",
+      "poster": "https://s.nano.properties/nyt-tv-assets/076.webp"
     },
     {
       "id": "nyt-best-tv-077",
@@ -1160,7 +1237,8 @@
       "ranking": "#77",
       "startYear": 2009,
       "runYears": "2009–2020",
-      "englishTitle": "Modern Family"
+      "englishTitle": "Modern Family",
+      "poster": "https://s.nano.properties/nyt-tv-assets/077.webp"
     },
     {
       "id": "nyt-best-tv-078",
@@ -1175,7 +1253,8 @@
       "ranking": "#78",
       "startYear": 2005,
       "runYears": "2005–present",
-      "englishTitle": "It's Always Sunny in Philadelphia"
+      "englishTitle": "It's Always Sunny in Philadelphia",
+      "poster": "https://s.nano.properties/nyt-tv-assets/078.webp"
     },
     {
       "id": "nyt-best-tv-079",
@@ -1190,7 +1269,8 @@
       "ranking": "#79",
       "startYear": 2009,
       "runYears": "2009–2016",
-      "englishTitle": "The Good Wife"
+      "englishTitle": "The Good Wife",
+      "poster": "https://s.nano.properties/nyt-tv-assets/079.webp"
     },
     {
       "id": "nyt-best-tv-080",
@@ -1205,7 +1285,8 @@
       "ranking": "#80",
       "startYear": 2020,
       "runYears": "2020–2023",
-      "englishTitle": "How To with John Wilson"
+      "englishTitle": "How To with John Wilson",
+      "poster": "https://s.nano.properties/nyt-tv-assets/080.webp"
     },
     {
       "id": "nyt-best-tv-081",
@@ -1220,7 +1301,8 @@
       "ranking": "#81",
       "startYear": 2020,
       "runYears": "2020",
-      "englishTitle": "The Queen's Gambit"
+      "englishTitle": "The Queen's Gambit",
+      "poster": "https://s.nano.properties/nyt-tv-assets/081.webp"
     },
     {
       "id": "nyt-best-tv-082",
@@ -1235,7 +1317,8 @@
       "ranking": "#82",
       "startYear": 2016,
       "runYears": "2016–2022",
-      "englishTitle": "Better Things"
+      "englishTitle": "Better Things",
+      "poster": "https://s.nano.properties/nyt-tv-assets/082.webp"
     },
     {
       "id": "nyt-best-tv-083",
@@ -1250,7 +1333,8 @@
       "ranking": "#83",
       "startYear": 2010,
       "runYears": "2010–2015",
-      "englishTitle": "Justified"
+      "englishTitle": "Justified",
+      "poster": "https://s.nano.properties/nyt-tv-assets/083.webp"
     },
     {
       "id": "nyt-best-tv-084",
@@ -1265,7 +1349,8 @@
       "ranking": "#84",
       "startYear": 2006,
       "runYears": "2006",
-      "englishTitle": "Planet Earth"
+      "englishTitle": "Planet Earth",
+      "poster": "https://s.nano.properties/nyt-tv-assets/084.webp"
     },
     {
       "id": "nyt-best-tv-085",
@@ -1280,7 +1365,8 @@
       "ranking": "#85",
       "startYear": 2010,
       "runYears": "2010–present",
-      "englishTitle": "The Great British Baking Show"
+      "englishTitle": "The Great British Baking Show",
+      "poster": "https://s.nano.properties/nyt-tv-assets/085.webp"
     },
     {
       "id": "nyt-best-tv-086",
@@ -1295,7 +1381,8 @@
       "ranking": "#86",
       "startYear": 2024,
       "runYears": "2024–present",
-      "englishTitle": "Shogun"
+      "englishTitle": "Shogun",
+      "poster": "https://s.nano.properties/nyt-tv-assets/086.webp"
     },
     {
       "id": "nyt-best-tv-087",
@@ -1310,7 +1397,8 @@
       "ranking": "#87",
       "startYear": 2021,
       "runYears": "2021–2023",
-      "englishTitle": "Reservation Dogs"
+      "englishTitle": "Reservation Dogs",
+      "poster": "https://s.nano.properties/nyt-tv-assets/087.webp"
     },
     {
       "id": "nyt-best-tv-088",
@@ -1325,7 +1413,8 @@
       "ranking": "#88",
       "startYear": 2006,
       "runYears": "2006–2013",
-      "englishTitle": "Dexter"
+      "englishTitle": "Dexter",
+      "poster": "https://s.nano.properties/nyt-tv-assets/088.webp"
     },
     {
       "id": "nyt-best-tv-089",
@@ -1340,7 +1429,8 @@
       "ranking": "#89",
       "startYear": 2024,
       "runYears": "2024",
-      "englishTitle": "Baby Reindeer"
+      "englishTitle": "Baby Reindeer",
+      "poster": "https://s.nano.properties/nyt-tv-assets/089.webp"
     },
     {
       "id": "nyt-best-tv-090",
@@ -1355,7 +1445,8 @@
       "ranking": "#90",
       "startYear": 2009,
       "runYears": "2009–2013",
-      "englishTitle": "Eastbound & Down"
+      "englishTitle": "Eastbound & Down",
+      "poster": "https://s.nano.properties/nyt-tv-assets/090.webp"
     },
     {
       "id": "nyt-best-tv-091",
@@ -1370,7 +1461,8 @@
       "ranking": "#91",
       "startYear": 2015,
       "runYears": "2015–2019",
-      "englishTitle": "Catastrophe"
+      "englishTitle": "Catastrophe",
+      "poster": "https://s.nano.properties/nyt-tv-assets/091.webp"
     },
     {
       "id": "nyt-best-tv-092",
@@ -1385,7 +1477,8 @@
       "ranking": "#92",
       "startYear": 2016,
       "runYears": "2016",
-      "englishTitle": "The Night Of"
+      "englishTitle": "The Night Of",
+      "poster": "https://s.nano.properties/nyt-tv-assets/092.webp"
     },
     {
       "id": "nyt-best-tv-093",
@@ -1400,7 +1493,8 @@
       "ranking": "#93",
       "startYear": 2021,
       "runYears": "2021–2022",
-      "englishTitle": "Station Eleven"
+      "englishTitle": "Station Eleven",
+      "poster": "https://s.nano.properties/nyt-tv-assets/093.webp"
     },
     {
       "id": "nyt-best-tv-094",
@@ -1415,7 +1509,8 @@
       "ranking": "#94",
       "startYear": 2023,
       "runYears": "2023–present",
-      "englishTitle": "The Diplomat"
+      "englishTitle": "The Diplomat",
+      "poster": "https://s.nano.properties/nyt-tv-assets/094.webp"
     },
     {
       "id": "nyt-best-tv-095",
@@ -1430,7 +1525,8 @@
       "ranking": "#95",
       "startYear": 2004,
       "runYears": "2004–2012",
-      "englishTitle": "House"
+      "englishTitle": "House",
+      "poster": "https://s.nano.properties/nyt-tv-assets/095.webp"
     },
     {
       "id": "nyt-best-tv-096",
@@ -1445,7 +1541,8 @@
       "ranking": "#96",
       "startYear": 2014,
       "runYears": "2014–2017",
-      "englishTitle": "Halt and Catch Fire"
+      "englishTitle": "Halt and Catch Fire",
+      "poster": "https://s.nano.properties/nyt-tv-assets/096.webp"
     },
     {
       "id": "nyt-best-tv-097",
@@ -1460,7 +1557,8 @@
       "ranking": "#97",
       "startYear": 2009,
       "runYears": "2009–2015",
-      "englishTitle": "Community"
+      "englishTitle": "Community",
+      "poster": "https://s.nano.properties/nyt-tv-assets/097.webp"
     },
     {
       "id": "nyt-best-tv-098",
@@ -1475,7 +1573,8 @@
       "ranking": "#98",
       "startYear": 2016,
       "runYears": "2016–2019",
-      "englishTitle": "The OA"
+      "englishTitle": "The OA",
+      "poster": "https://s.nano.properties/nyt-tv-assets/098.webp"
     },
     {
       "id": "nyt-best-tv-099",
@@ -1490,7 +1589,8 @@
       "ranking": "#99",
       "startYear": 2000,
       "runYears": "2000–2007",
-      "englishTitle": "Gilmore Girls"
+      "englishTitle": "Gilmore Girls",
+      "poster": "https://s.nano.properties/nyt-tv-assets/099.webp"
     },
     {
       "id": "nyt-best-tv-100",
@@ -1505,7 +1605,8 @@
       "ranking": "#100",
       "startYear": 2012,
       "runYears": "2012–2018",
-      "englishTitle": "Scandal"
+      "englishTitle": "Scandal",
+      "poster": "https://s.nano.properties/nyt-tv-assets/100.webp"
     }
   ]
 }

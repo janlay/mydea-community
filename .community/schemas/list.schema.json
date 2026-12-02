@@ -1,7 +1,68 @@
 {
-  "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$comment": "Synced from mydea/Resources/OpenAPI/mydea-list-openapi.json; do not edit. Run .community/scripts/sync_schemas.py.",
-  "$ref": "#/components/schemas/ListDocument",
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Mydea List Source Format",
+    "version": "1.0.0",
+    "description": "JSON format consumed by Mydea's built-in Mydea service and List query. Documents share the same top-level fields as Page / Collection / Theme packages: schemaVersion (integer 1) and kind (\"list\") and title are required; author, source, updatedAt, description and tags are optional. The List URL parameter accepts an absolute HTTP(S) URL, a community short path in the form category/collection/language/name.list.json, or -- only for a Collection or Page that is subscribed to a community source -- a bare name.list.json resolved against that source's own collection/language directory. Relative forms tolerate a leading slash: it is stripped before matching. Anything else is rejected; there is no GitHub Gist shorthand. Requests send Accept: application/json and automatically follow HTTP 301/302 redirects. The URL must return a ListDocument. Each item is converted into Mydea's normalized media row. Metadata fields are optional; when present they are used directly, otherwise the item may be identified by an enabled metadata provider. An item can be stored when it provides at least one Mydea-supported external ID. For mediaType season, seasonNumber selects the season; when omitted, Mydea uses season 1. Mydea does not identify a season by matching its title. releaseDate can be used to render Title with Year, and watched controls the watched indicator. addedDate, tagline, externalIds, and arbitrary custom properties are available to filters, sorting, and card customization. Artwork URLs are loaded from poster and backdrop. A videoUrl enables direct playback. Unknown properties are preserved as custom fields so the format can evolve compatibly. poster and backdrop never restrict configuration-time layouts or change the selected layout. At runtime, configured artwork of the appropriate image type is preferred, using the existing cache and metadata fallback chain. Default sorting and card bindings are not part of a List document; they belong to the Collection package that references the list (see mydea-page-openapi sortBy and bindings)."
+  },
+  "x-mydea-list-parameter": {
+    "name": "url",
+    "required": true,
+    "description": "Absolute HTTP(S) URL, community short path category/collection/language/name.list.json, or a bare name.list.json for a community-subscribed Collection or Page. A leading slash is stripped before matching.",
+    "examples": [
+      "https://example.com/list.json",
+      "awards/cannes/zh-Hans/cannes-2025.list.json",
+      "/awards/cannes/zh-Hans/cannes-2025.list.json",
+      "cannes-2025.list.json"
+    ]
+  },
+  "paths": {
+    "/list.json": {
+      "get": {
+        "operationId": "getMydeaList",
+        "summary": "Return a Mydea List document",
+        "responses": {
+          "200": {
+            "description": "A list of media items",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ListDocument"
+                },
+                "example": {
+                  "schemaVersion": 1,
+                  "kind": "list",
+                  "title": "Example Movies",
+                  "author": "Example Publisher",
+                  "updatedAt": "2025-02-01T12:00:00Z",
+                  "description": "An example media list.",
+                  "items": [
+                    {
+                      "id": "demo-movie-1",
+                      "mediaType": "movie",
+                      "title": "Example Movie",
+                      "releaseDate": "2025-01-01",
+                      "addedDate": "2025-02-01T12:00:00Z",
+                      "tagline": "An example item.",
+                      "watched": false,
+                      "externalIds": {
+                        "tmdb": "12345"
+                      },
+                      "overview": "An example item.",
+                      "videoUrl": "https://example.com/video/example-movie.mp4",
+                      "poster": "https://example.com/images/example-movie.jpg",
+                      "backdrop": "https://example.com/images/example-backdrop.jpg"
+                    }
+                  ],
+                  "source": "https://example.com"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
   "components": {
     "schemas": {
       "ListDocument": {
@@ -38,11 +99,7 @@
           "homepage": {
             "type": "string",
             "format": "uri",
-            "description": "Optional canonical home of the list. Copies keep it as the attribution source."
-          },
-          "server": {
-            "type": "string",
-            "description": "Optional service or server that provides the list."
+            "description": "Optional personal homepage of the list creator. Copies keep it as the creator attribution."
           },
           "updatedAt": {
             "type": "string",
@@ -71,6 +128,11 @@
             "items": {
               "$ref": "#/components/schemas/ListItem"
             }
+          },
+          "source": {
+            "type": "string",
+            "format": "uri",
+            "description": "Optional URL of the source from which the list data originates."
           }
         },
         "additionalProperties": true
@@ -95,6 +157,11 @@
               "episode"
             ],
             "description": "Media type. If omitted, Mydea may infer it during identification."
+          },
+          "seasonNumber": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Season number for a season item. If omitted, Mydea uses season 1. Season titles do not select a season."
           },
           "title": {
             "type": "string"
@@ -170,20 +237,6 @@
           "tvdbId": {
             "type": "string"
           },
-          "posterPath": {
-            "type": "string",
-            "format": "uri",
-            "description": "Artwork URL used as poster artwork."
-          },
-          "backdropPath": {
-            "type": "string",
-            "format": "uri",
-            "description": "Artwork URL used as backdrop artwork."
-          },
-          "titleLogoPath": {
-            "type": "string",
-            "format": "uri"
-          },
           "videoUrl": {
             "type": "string",
             "format": "uri",
@@ -205,11 +258,6 @@
             "type": "integer",
             "minimum": 0
           },
-          "seasonNumber": {
-            "type": "integer",
-            "minimum": 0,
-            "description": "Season number for a season item. If omitted, Mydea uses season 1. Season titles do not select a season."
-          },
           "episode": {
             "type": "integer",
             "minimum": 0
@@ -219,6 +267,20 @@
             "items": {
               "$ref": "#/components/schemas/Person"
             }
+          },
+          "poster": {
+            "type": "string",
+            "format": "uri",
+            "description": "Artwork URL used as poster artwork."
+          },
+          "backdrop": {
+            "type": "string",
+            "format": "uri",
+            "description": "Artwork URL used as backdrop artwork."
+          },
+          "titleLogo": {
+            "type": "string",
+            "format": "uri"
           }
         },
         "additionalProperties": {
