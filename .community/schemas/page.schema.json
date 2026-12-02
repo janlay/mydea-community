@@ -279,7 +279,7 @@
             "minimum": 1
           },
           "designItems": {
-            "description": "Card design. Version 2: only the rows that differ from the default design for the Collection's service; a default row that has no binding is written with kind empty, and a row that is not written keeps its default. Version 1: the full list. Omitted when the design is the default.",
+            "description": "Card design. Version 2: only the rows that differ from the default design for the Collection's service; a default row that has no binding is written with field null, and a row that is not written keeps its default. Version 1: the full list. Omitted when the design is the default.",
             "type": "array",
             "items": {
               "$ref": "#/components/schemas/CollectionDesignItem"
@@ -506,32 +506,7 @@
       },
       "CollectionDesignItem": {
         "type": "object",
-        "required": [
-          "row",
-          "kind",
-          "title"
-        ],
         "properties": {
-          "row": {
-            "type": "integer",
-            "minimum": 1
-          },
-          "kind": {
-            "type": "string",
-            "enum": [
-              "empty",
-              "titleWithYear",
-              "showWithDate",
-              "episodeLine",
-              "rating",
-              "resumeRest",
-              "watched",
-              "playable",
-              "quality",
-              "sources",
-              "field"
-            ]
-          },
           "fieldKey": {
             "type": [
               "string",
@@ -539,9 +514,38 @@
             ]
           },
           "title": {
-            "type": "string"
+            "type": "string",
+            "description": "Optional display label. Defaults to the kind label, or fieldKey for a field."
+          },
+          "index": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "field": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "titleWithYear",
+              "showWithDate",
+              "episodeLine",
+              "rating",
+              "rank",
+              "resumeRest",
+              "watched",
+              "playable",
+              "quality",
+              "sources",
+              "field",
+              null
+            ]
           }
-        }
+        },
+        "required": [
+          "index",
+          "field"
+        ]
       },
       "CollectionGrouping": {
         "type": "object",

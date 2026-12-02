@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "kind": "page",
   "author": "Mydea",
   "updatedAt": "2026-11-26T00:00:00Z",
@@ -63,10 +63,6 @@
           "value": "pool/press/en/cahiers-du-cinema-annual-top-10.list.json"
         }
       ],
-      "bindings": [
-        "Title with Year",
-        "ranking"
-      ],
       "filters": [
         {
           "field": "listYear",
@@ -84,7 +80,17 @@
         "buckets": "2025,2024,,2017",
         "label": "{start}"
       },
-      "cacheTtlInDays": 365
+      "cacheTtlInDays": 365,
+      "designItems": [
+        {
+          "index": 2,
+          "field": "rank"
+        },
+        {
+          "index": 6,
+          "field": null
+        }
+      ]
     }
   ]
 }

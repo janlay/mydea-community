@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "kind": "page",
   "author": "Mydea",
   "updatedAt": "2026-09-26T01:59:06Z",
@@ -60,16 +60,22 @@
           "value": "pool/press/zh-Hans/nyt-best-tv-shows-21st-century.list.json"
         }
       ],
-      "bindings": [
-        "Title with Year",
-        "ranking"
-      ],
       "grouping": {
         "field": "startYear",
         "buckets": "2020,2010,,2000",
         "label": "{start} 年代"
       },
-      "cacheTtlInDays": 365
+      "cacheTtlInDays": 365,
+      "designItems": [
+        {
+          "index": 2,
+          "field": "rank"
+        },
+        {
+          "index": 6,
+          "field": null
+        }
+      ]
     }
   ]
 }
