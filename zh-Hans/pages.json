@@ -1,0 +1,432 @@
+[
+  {
+    "title": "百想艺术大赏十年",
+    "description": "2017–2026 年百想艺术大赏电影主要奖项获奖作品及获奖者。",
+    "digest": "sha256:8043228bab958c8788c0002b8b299e65f4cc30724eba0934b2800fcf4fb0506b",
+    "path": "zh-Hans/baeksang-10-years.page.json",
+    "collection": "awards/baeksang",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "百想艺术大赏奖项",
+    "description": "2017–2026 年百想艺术大赏电影主要奖项历届获奖记录。",
+    "digest": "sha256:fd8282aa54776d87c85271be16cc27747201bd2abf154b73a392e3354ed994bd",
+    "path": "zh-Hans/baeksang-prizes.page.json",
+    "collection": "awards/baeksang",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "柏林十年",
+    "description": "柏林电影节最近十届（2017–2026）主竞赛获奖名单。",
+    "digest": "sha256:a5ac6f4a4291d3aa29a6c3093c6dc5992a8b2fa07b49ca63ba879a68a2f64288",
+    "path": "zh-Hans/berlinale-10-years.page.json",
+    "collection": "awards/berlinale",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "柏林奖项",
+    "description": "柏林电影节各奖项完整获奖名单。1970 年未颁奖。",
+    "digest": "sha256:5b910a8e2c05aefe8554e4afd4ef90948f4930503ef5e805a4c0d55c1fb92e78",
+    "path": "zh-Hans/berlinale-prizes.page.json",
+    "collection": "awards/berlinale",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "釜山国际电影节十年",
+    "description": "釜山国际电影节最近十届（2016–2025）核心竞赛奖获奖影片。",
+    "digest": "sha256:954938e9719aa6515c16e1f6191617a7cb7418580b351184553ee70a41439b74",
+    "path": "zh-Hans/biff-10-years.page.json",
+    "collection": "awards/biff",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "釜山国际电影节奖项",
+    "description": "釜山国际电影节核心竞赛奖项及其历届获奖影片。",
+    "digest": "sha256:1d197f89ec6d4ea4dc74265f6d9dc4d0405a14648d9eaca021a0c932bce64e41",
+    "path": "zh-Hans/biff-prizes.page.json",
+    "collection": "awards/biff",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "青龙电影奖十年",
+    "description": "青龙电影奖最近十年（2016–2025）获奖名单。",
+    "digest": "sha256:5c334acef422d688212bf7080f0c3e1bafe929a7489c2af0f2016271ab7364c0",
+    "path": "zh-Hans/blue-dragon-10-years.page.json",
+    "collection": "awards/blue-dragon",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "青龙电影奖奖项",
+    "description": "青龙电影奖各奖项完整获奖名单。",
+    "digest": "sha256:4a1069b3182d49f149eee050ee18e725fe0f820a88a73847bfbbcc3778b97fb0",
+    "path": "zh-Hans/blue-dragon-awards.page.json",
+    "collection": "awards/blue-dragon",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "戛纳十年",
+    "description": "戛纳电影节近十年获奖名单。2020 年因疫情取消，故无该年。",
+    "digest": "sha256:5b4eb083022fbe5585bcc75852be3076419719c1816749593425e4e7514fbc3f",
+    "path": "zh-Hans/cannes-10-years.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "戛纳 — 金摄影机",
+    "description": "戛纳电影节金摄影机历届奖项。",
+    "digest": "sha256:f811fd66c7267577b5b8c9e7b8649af977fafd03cc60f6dd96045d8209884794",
+    "path": "zh-Hans/cannes-camera-dor.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "戛纳 — CST技术奖",
+    "description": "戛纳电影节高级技术委员会（CST）历届技术奖项。",
+    "digest": "sha256:dd719e746d1ec09e2a81d4078011f5c3f705263ff4d14dabc6d8f6dc00ebb620",
+    "path": "zh-Hans/cannes-cst.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "戛纳 — 长片奖项",
+    "description": "戛纳电影节长片竞赛历届奖项。",
+    "digest": "sha256:ae6f113504d1c83c40e6f202574de0a4f35077ef3ebb2dd665bc22de1b9118cb",
+    "path": "zh-Hans/cannes-feature-films.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "戛纳 — La Cinef",
+    "description": "戛纳电影节Cinéfondation及La Cinef历届奖项。",
+    "digest": "sha256:1e82fa8287b69887f37a1c998955ed76d758d80a38e41d69f8bbbc55fb259b87",
+    "path": "zh-Hans/cannes-la-cinef.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "戛纳 — 短片奖项",
+    "description": "戛纳电影节短片竞赛历届奖项。",
+    "digest": "sha256:42b1d3791a8074f874aa2b8be505555fa47c2a193e977fd39d9097576d6fa42a",
+    "path": "zh-Hans/cannes-short-films.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "戛纳 — 一种关注",
+    "description": "戛纳电影节一种关注单元历届奖项。",
+    "digest": "sha256:8d6b0cc311c33274a0ff0d365af74f878b6899d41ee328c16971cce426cbc52f",
+    "path": "zh-Hans/cannes-un-certain-regard.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "2026 颁奖季",
+    "description": "",
+    "digest": "sha256:d6e34d7f6baa6e680c19533875ebef6c04ef29df5324c8e2ad9cf7acf9cd3b18",
+    "path": "zh-Hans/awards.page.json",
+    "collection": "awards/general"
+  },
+  {
+    "title": "金球奖十年",
+    "description": "金球奖近十届主要电影类获奖数据。",
+    "digest": "sha256:c815e7ad65509cc5df702dfc942c7a9c1952a12b0c08f18b97c977aa9e811899",
+    "path": "zh-Hans/golden-globes-10-years.page.json",
+    "collection": "awards/golden-globes",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "金球奖奖项",
+    "description": "金球奖主要电影类奖项获奖数据。",
+    "digest": "sha256:d50c065a1b8f254d29b8d6a75522bda874877155bc21edb9d7b283ddaf545fb2",
+    "path": "zh-Hans/golden-globes-prizes.page.json",
+    "collection": "awards/golden-globes",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "奥斯卡十年",
+    "description": "奥斯卡最近十届核心电影奖项获奖影片与获奖者。",
+    "digest": "sha256:a8d0f01368a502288ab7a3490b1ea4314340054b2eb587f8cc3a2ece337d1e3b",
+    "path": "zh-Hans/oscars-10-years.page.json",
+    "collection": "awards/oscars",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "奥斯卡奖项",
+    "description": "奥斯卡核心电影奖项最近十届获奖记录。",
+    "digest": "sha256:1f97f70c7f4bff884cab209dc28c38a9658b2aa13894d85e26fe3c3327e361fb",
+    "path": "zh-Hans/oscars-prizes.page.json",
+    "collection": "awards/oscars",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "圣丹斯十年",
+    "description": "圣丹斯电影节最近十届的四项核心长片评审团大奖获奖作品。",
+    "digest": "sha256:13c049cdcca30b1932fc2aee91572abefdfedfb334da2ee085e3d3134392d32b",
+    "path": "zh-Hans/sundance-10-years.page.json",
+    "collection": "awards/sundance",
+    "tags": [
+      "award",
+      "park-city",
+      "decade"
+    ]
+  },
+  {
+    "title": "圣丹斯奖项",
+    "description": "圣丹斯电影节四项核心长片评审团大奖的历届获奖作品。",
+    "digest": "sha256:84bb1bd586ec71733812b41df146a564a9de1c430859b992b431417ac77049be",
+    "path": "zh-Hans/sundance-prizes.page.json",
+    "collection": "awards/sundance",
+    "tags": [
+      "award",
+      "park-city",
+      "prize"
+    ]
+  },
+  {
+    "title": "多伦多十年",
+    "description": "多伦多国际电影节最近十届已完整颁发的主要影片奖项（2016–2025）。",
+    "digest": "sha256:c7f452d6a64af240d56832c37f9c45a393a5ead2276505e0fcdd0e81dd326a69",
+    "path": "zh-Hans/tiff-10-years.page.json",
+    "collection": "awards/tiff",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "多伦多奖项",
+    "description": "多伦多国际电影节主要影片奖项的历届获奖记录。",
+    "digest": "sha256:b9f18d2f322cbf68ae476aa572d3d1a0bba25cad1dbe44f4f833d7b32cee8366",
+    "path": "zh-Hans/tiff-prizes.page.json",
+    "collection": "awards/tiff",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "威尼斯十年",
+    "description": "威尼斯电影节最近十届（2017–2026）主竞赛获奖名单。",
+    "digest": "sha256:70a6f88a7eb13c7926bc7a1541d819183fc7603256881f53399463519384b575",
+    "path": "zh-Hans/venice-10-years.page.json",
+    "collection": "awards/venice",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "威尼斯奖项",
+    "description": "威尼斯电影节各奖项完整获奖名单。1969–1979 年停颁竞赛奖项。",
+    "digest": "sha256:f34fef5216071b197526721d11fdabb1a16bcb876ecf4232e221806f09607d8f",
+    "path": "zh-Hans/venice-prizes.page.json",
+    "collection": "awards/venice",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "电影手册 — 历年十佳",
+    "description": "基于《电影手册》1951至2026年历年十佳榜单。第一组为2026年榜单，第二组将2017至2025年榜单按年分组，由新到旧排列。",
+    "digest": "sha256:aaa911029761646e7f098207e49dbeddded7cf5634378d81e22bf7eb96e0e486",
+    "path": "zh-Hans/cahiers-du-cinema-annual-top-10.page.json",
+    "collection": "charts/press",
+    "tags": [
+      "press",
+      "movie",
+      "cahiers"
+    ]
+  },
+  {
+    "title": "纽约时报 — 21世纪最好的100部电影",
+    "description": "基于《纽约时报》“21世纪100佳影片”评选制作。第一个合集展示 Top 10，第二个合集按榜单标示的影片年份分年代展示，由新到旧。",
+    "digest": "sha256:a27ca708481225ec91aa7d855fec972250bac51840789ea10d541c393dd4c8e8",
+    "path": "zh-Hans/nyt-best-movies-21st-century.page.json",
+    "collection": "charts/press",
+    "tags": [
+      "press",
+      "movie",
+      "nytimes"
+    ]
+  },
+  {
+    "title": "视与听 — 最伟大电影",
+    "description": "基于2022年《Sight & Sound》影史最佳电影评选。评论家与导演两组十佳分别展示，并列名次共享同一名次。",
+    "digest": "sha256:df642c9c19ee8c46e8a7fd0ec9a82857e285c67e722a963049902a075367526f",
+    "path": "zh-Hans/sight-and-sound-greatest-films.page.json",
+    "collection": "charts/press",
+    "tags": [
+      "press",
+      "movie",
+      "sight-and-sound"
+    ]
+  },
+  {
+    "title": "全球 Top 电影",
+    "description": "基于长年评分与观看数据沉淀的稳定长期榜单，不追逐每日热度波动。收录 IMDb、豆瓣、TMDB、Letterboxd、Trakt、烂番茄与 MDBList。",
+    "digest": "sha256:a9e88b49707c2eaccc4a3da19c223ef9232a4eae0f0035fb216282c6a9154478",
+    "path": "zh-Hans/global-top.page.json",
+    "collection": "charts/top",
+    "tags": [
+      "chart",
+      "top",
+      "global"
+    ]
+  },
+  {
+    "title": "媒体库",
+    "description": "",
+    "digest": "sha256:e528ffe0411403905ba3f0ef48432ef8a2e5c804e22e2fc266ccb2fbf5471b51",
+    "path": "zh-Hans/library.page.json",
+    "collection": "popular/general"
+  },
+  {
+    "title": "精选合集",
+    "description": "",
+    "digest": "sha256:13be61f19fc9434ec618c279ef8dca68ba686d4c2808d6d02c6cf19c1e3299be",
+    "path": "zh-Hans/selected-collections.page.json",
+    "collection": "popular/general"
+  },
+  {
+    "title": "热门",
+    "description": "",
+    "digest": "sha256:1c44cf6684773b6b730750d480ab8cb898d47cb8fbf95b0996194be4e4b3f11f",
+    "path": "zh-Hans/trending.page.json",
+    "collection": "popular/general"
+  },
+  {
+    "title": "全球近期热门",
+    "description": "逐周变化的短期榜单——票房、正在上映、本周观看最多等，收录 IMDb、TMDB、Trakt、Letterboxd、烂番茄与 MDBList。",
+    "digest": "sha256:8c51073d39a943e945149be8f571423ef8336d0c4d67cddd13121934d1a43eb0",
+    "path": "zh-Hans/global-recent.page.json",
+    "collection": "popular/recent",
+    "tags": [
+      "chart",
+      "popular",
+      "recent",
+      "global"
+    ]
+  },
+  {
+    "title": "百想艺术大赏",
+    "description": "2017–2026 年百想艺术大赏电视主要奖项历届获奖记录。",
+    "digest": "sha256:b4c9bbc5adbc6a3e61d8f36679b5a1ced7c287cbe26f03b636b5a7e95a53aae6",
+    "path": "zh-Hans/baeksang.page.json",
+    "collection": "tv/awards",
+    "tags": [
+      "award",
+      "tv"
+    ]
+  },
+  {
+    "title": "黄金时段艾美奖",
+    "description": "黄金时段艾美奖按奖项与按届整理的获奖记录。",
+    "digest": "sha256:3aee49bfb6b429fa5afcf82f31ed4be11bdb7323f1b119f319800449de9833da",
+    "path": "zh-Hans/emmys.page.json",
+    "collection": "tv/awards",
+    "tags": [
+      "award",
+      "tv"
+    ]
+  },
+  {
+    "title": "金球奖",
+    "description": "金球奖主要电视作品类奖项获奖数据。",
+    "digest": "sha256:202a807f7391fb5eb9f3a5299c091ee966a0f5fe9d61d17887f3a9920b6ae243",
+    "path": "zh-Hans/golden-globes.page.json",
+    "collection": "tv/awards",
+    "tags": [
+      "award",
+      "tv"
+    ]
+  },
+  {
+    "title": "纽约时报 — 21世紀最好的100部剧集",
+    "description": "《纽约时报》评选的21世纪最佳100部电视剧：先列 Top 10，再按首播年代由新到旧展示全部入选作品。",
+    "digest": "sha256:6b4c9604c7f3d05dd0c718b35ca27f26fc34ba16a456f2c041bb30581416a579",
+    "path": "zh-Hans/nyt-best-tv-shows-21st-century.page.json",
+    "collection": "tv/press",
+    "tags": [
+      "press",
+      "tv",
+      "nytimes"
+    ]
+  },
+  {
+    "title": "全球 Top 剧集",
+    "description": "基于长年评分与观看数据沉淀的稳定长期剧集榜单，不追逐每日热度波动。",
+    "digest": "sha256:c576d83266eb1ec9ca5d75e653b2de628c99492044ed85b42c18ee4565d2d5b3",
+    "path": "zh-Hans/global-top.page.json",
+    "collection": "tv/top",
+    "tags": [
+      "chart",
+      "top",
+      "global",
+      "tv"
+    ]
+  }
+]

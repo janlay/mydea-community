@@ -1,0 +1,456 @@
+[
+  {
+    "title": "백상예술대상 10년",
+    "description": "2017–2026년 백상예술대상 영화 주요 수상작과 수상자.",
+    "digest": "sha256:6175feba711b904bb31e93152893c92e989711cab4c72c4be2a22981a201f45f",
+    "path": "ko/baeksang-10-years.page.json",
+    "collection": "awards/baeksang",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "백상예술대상 수상 부문",
+    "description": "2017–2026년 백상예술대상 영화 주요 부문별 수상 기록.",
+    "digest": "sha256:7bc64e4283040dd0cd62d52155f6450bef474aeee864c734df30fddfa3e34df2",
+    "path": "ko/baeksang-prizes.page.json",
+    "collection": "awards/baeksang",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "부산국제영화제 10년",
+    "description": "부산국제영화제 최근 10회(2016–2025)의 주요 경쟁상 수상작.",
+    "digest": "sha256:5e80a90d343ca00ded5ff162c04c56613cebf16f58578176705bf2eb0c9037ec",
+    "path": "ko/biff-10-years.page.json",
+    "collection": "awards/biff",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "부산국제영화제 시상",
+    "description": "부산국제영화제 주요 경쟁상과 역대 수상작.",
+    "digest": "sha256:28caf39d48d9d1d98fb501c25fff82c981e2173e936b2d1b2312fe8d6f64d1b4",
+    "path": "ko/biff-prizes.page.json",
+    "collection": "awards/biff",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "청룡영화상 10년",
+    "description": "청룡영화상 최근 10년 수상작.",
+    "digest": "sha256:ca39e0d9b231b03e117deb01f0e8e133d275b3d0f45f20e39621f9fcc445001f",
+    "path": "ko/blue-dragon-10-years.page.json",
+    "collection": "awards/blue-dragon",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "청룡영화상 수상 부문",
+    "description": "청룡영화상 부문별 전체 수상 기록.",
+    "digest": "sha256:59510054daf5051725f790c1f0bffcc198a7890ef9e4eff41826cec61fbc0262",
+    "path": "ko/blue-dragon-awards.page.json",
+    "collection": "awards/blue-dragon",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "칸 영화제 최근 10년",
+    "description": "칸 영화제의 최근 10개 역년 중 실제 개최된 영화제 수상작입니다. 2020년은 영화제가 취소되어 포함되지 않습니다.",
+    "digest": "sha256:d01e1fd70dca0781e033e5841ea5486ec72ec375654d11718f6c4c3d32b4e24c",
+    "path": "ko/cannes-10-years.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "칸 — 황금카메라상",
+    "description": "칸 영화제 황금카메라상의 역대 수상작입니다.",
+    "digest": "sha256:322c081ef15b20ea51e92146ff19bc7a15ca941c096f80b61c3ee3a31f1235b9",
+    "path": "ko/cannes-camera-dor.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "칸 — CST 기술상",
+    "description": "칸 영화제 고등기술위원회(CST) 기술상의 역대 수상작입니다.",
+    "digest": "sha256:52d2b6c8d6cb86a438e2910d229035db34df86a4255e3ee462b550f15cc3be22",
+    "path": "ko/cannes-cst.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "칸 — 장편영화상",
+    "description": "칸 영화제 장편영화 부문의 역대 수상작입니다.",
+    "digest": "sha256:194fab150f55d9070e5a86c868b303e14f0bfd0d87f28a1ed6473609380f1799",
+    "path": "ko/cannes-feature-films.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "칸 — 라 시네프",
+    "description": "칸 영화제 Cinéfondation 및 La Cinef의 역대 수상작입니다.",
+    "digest": "sha256:459b1545c837db4f90210256ca62643ab171b08eb0f8fd636f2eb814dc06a8be",
+    "path": "ko/cannes-la-cinef.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "칸 — 단편영화상",
+    "description": "칸 영화제 단편영화 부문의 역대 수상작입니다.",
+    "digest": "sha256:8e4d2a534d89922261096302867504918258506a8ddbcd2ea47443dfc66b0c48",
+    "path": "ko/cannes-short-films.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "칸 — 주목할 만한 시선",
+    "description": "칸 영화제 주목할 만한 시선 부문의 역대 수상작입니다.",
+    "digest": "sha256:0468d869e8e87fe131c4c8e2e9ca35c9e75d9c067989ac701f331802a568ec9f",
+    "path": "ko/cannes-un-certain-regard.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "2026 시상식 시즌",
+    "description": "",
+    "digest": "sha256:dd3dc620ec0b03d751515f96970c65180a35eaf9aa2d0af2b402d644a0398373",
+    "path": "ko/awards.page.json",
+    "collection": "awards/general"
+  },
+  {
+    "title": "골든 글로브 10년",
+    "description": "골든 글로브 최근 10회 주요 영화 부문 수상 데이터.",
+    "digest": "sha256:aa1f1c784c239f88f9f79d3971227955b31b78d217aab4383c951dc43b25d127",
+    "path": "ko/golden-globes-10-years.page.json",
+    "collection": "awards/golden-globes",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "골든 글로브 부문별",
+    "description": "골든 글로브 주요 영화 부문 수상 데이터.",
+    "digest": "sha256:cc9587286578f5544738597de44172760118d3efd3397b1b56a520ae45af651d",
+    "path": "ko/golden-globes-prizes.page.json",
+    "collection": "awards/golden-globes",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "금마장 — 최근 10회",
+    "description": "최근 10회(2017–2026년) 금마장 주요 부문 수상 목록.",
+    "digest": "sha256:3990e074601cf0faccd3c0422eb874e9b010e0af7d37965e474bcbfb8ff387b4",
+    "path": "ko/golden-horse-10-years.page.json",
+    "collection": "awards/golden-horse",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "금마장 — 부문별",
+    "description": "금마장 전 부문에 걸친 전체 수상 목록. 1964년과 1974년은 개최되지 않았다.",
+    "digest": "sha256:cf70fb7b5190a4ce06be3ca852ac3d1e606c84150998eb7b6c06dba858b3de67",
+    "path": "ko/golden-horse-prizes.page.json",
+    "collection": "awards/golden-horse",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "홍콩 영화 금상장 — 최근 10년",
+    "description": "홍콩 영화 금상장 최근 10년 수상작. 2021년은 2022년으로 통합되어 열리지 않았습니다.",
+    "digest": "sha256:e0689a4025cea8f848b56fa59024cbcb79849cbc63d002583ab7d7f5aad5bcd9",
+    "path": "ko/hkfa-10-years.page.json",
+    "collection": "awards/hkfa",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "홍콩 영화 금상장 — 부문별",
+    "description": "홍콩 영화 금상장 부문별 전체 수상 기록. 2021년은 2022년으로 통합되어 열리지 않았습니다.",
+    "digest": "sha256:341be694c6dd7cb6d878589223d0db3de0b451e303107f88c1c7509b7325e161",
+    "path": "ko/hkfa-prizes.page.json",
+    "collection": "awards/hkfa",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "아카데미상 10년",
+    "description": "최근 10회 아카데미상 주요 영화 부문의 수상작과 수상자.",
+    "digest": "sha256:dc7f8459e24f2b07b232c46e9d577790c00151bdd89e2facca40d02ab9910f00",
+    "path": "ko/oscars-10-years.page.json",
+    "collection": "awards/oscars",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "아카데미상 부문별",
+    "description": "아카데미상 주요 영화 부문의 최근 10회 수상 기록.",
+    "digest": "sha256:f169a8ae7f0e13075c0a35d561401c77eee6ecd05813a1179d2fdc3d072c6d93",
+    "path": "ko/oscars-prizes.page.json",
+    "collection": "awards/oscars",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "선댄스 영화제 10년",
+    "description": "선댄스 영화제 최근 10회에서 선정된 4개 핵심 장편 경쟁 부문 심사위원대상 수상작.",
+    "digest": "sha256:961642410c94431ddcf03a227688e2047328ba7f81d4ea7c6e1f8d2babdf2b0e",
+    "path": "ko/sundance-10-years.page.json",
+    "collection": "awards/sundance",
+    "tags": [
+      "award",
+      "park-city",
+      "decade"
+    ]
+  },
+  {
+    "title": "선댄스 영화제 수상 부문",
+    "description": "선댄스 영화제 4개 핵심 장편 경쟁 부문 심사위원대상의 역대 수상작.",
+    "digest": "sha256:57ec8d39922135161c1467fd16dccaa8e49fe290dd2d0afdc8e6febad39c431a",
+    "path": "ko/sundance-prizes.page.json",
+    "collection": "awards/sundance",
+    "tags": [
+      "award",
+      "park-city",
+      "prize"
+    ]
+  },
+  {
+    "title": "토론토 10년",
+    "description": "토론토국제영화제의 최근 10회 완료된 주요 영화상 수상작(2016–2025).",
+    "digest": "sha256:054b4411af839b34f2540bf482c2e7b5f57742fa0e93bdd75c35b144c143734f",
+    "path": "ko/tiff-10-years.page.json",
+    "collection": "awards/tiff",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "토론토 영화제 수상작",
+    "description": "토론토국제영화제 주요 영화상의 역대 수상작.",
+    "digest": "sha256:f5eac0afbf961b240ef10f2fd903756799da33579bee0163362aaefa2d30fd09",
+    "path": "ko/tiff-prizes.page.json",
+    "collection": "awards/tiff",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "베니스 국제 영화제 10년",
+    "description": "베니스 국제 영화제 최근 10회(2017–2026) 경쟁 부문 핵심 수상작.",
+    "digest": "sha256:d4242898737be4a80a600b0f64022d72325296ba0673756253035eee8505d889",
+    "path": "ko/venice-10-years.page.json",
+    "collection": "awards/venice",
+    "tags": [
+      "award",
+      "venice",
+      "decade"
+    ]
+  },
+  {
+    "title": "베니스 국제 영화제 수상 부문",
+    "description": "베니스 국제 영화제 경쟁 부문 핵심 8개 상의 역대 수상작을 상별로 정리.",
+    "digest": "sha256:49fb826abf9e2d893e11719c9253f3ef4dd2b9185ec0a579458b2f7fd2fec75f",
+    "path": "ko/venice-prizes.page.json",
+    "collection": "awards/venice",
+    "tags": [
+      "award",
+      "venice",
+      "prize"
+    ]
+  },
+  {
+    "title": "CdC — 연간 베스트 10",
+    "description": "《카이에 뒤 시네마》의 1951년부터 2026년까지 연례 톱 10 목록을 기준으로 했습니다. 첫 번째 그룹은 2026년 목록이며, 두 번째 그룹은 2017년부터 2025년까지의 목록을 연도별로 분류해 최신순으로 정렬했습니다.",
+    "digest": "sha256:9fbe0803790850935ffe6c072e28e49323dd3adcf13799501c2a1bbf695d975c",
+    "path": "ko/cahiers-du-cinema-annual-top-10.page.json",
+    "collection": "charts/press",
+    "tags": [
+      "press",
+      "movie",
+      "cahiers"
+    ]
+  },
+  {
+    "title": "뉴욕 타임스 — 21세기 최고의 영화 100편",
+    "description": "뉴욕 타임스 “21세기 최고의 영화 100편” 선정 결과를 기반으로 제작했습니다. 첫 컬렉션은 Top 10, 두 번째 컬렉션은 순위표에 표시된 개봉 연도를 연대별로 최신순으로 묶었습니다.",
+    "digest": "sha256:23e41ed72305c97ec892e9d223d6bf2a3549f4cf177559d4a405074f5a8f9d7a",
+    "path": "ko/nyt-best-movies-21st-century.page.json",
+    "collection": "charts/press",
+    "tags": [
+      "press",
+      "movie",
+      "nytimes"
+    ]
+  },
+  {
+    "title": "S&S — 역대 최고의 영화",
+    "description": "2022년 『Sight & Sound』 역대 최고의 영화 투표 기준. 비평가와 감독 TOP 10을 각각 표시. 동순위는 같은 순위를 공유.",
+    "digest": "sha256:e08b54edbbf8cff3017dc93f816c3d67d2f7bc26795163fdcc593004e096ff37",
+    "path": "ko/sight-and-sound-greatest-films.page.json",
+    "collection": "charts/press",
+    "tags": [
+      "press",
+      "movie",
+      "sight-and-sound"
+    ]
+  },
+  {
+    "title": "글로벌 Top 영화",
+    "description": "매일 바뀌는 인기 변동이 아니라 오랜 평점·시청 데이터에 기반한 안정적인 장기 순위입니다. IMDb, TMDB, Letterboxd, Trakt, Rotten Tomatoes, MDBList를 수록합니다.",
+    "digest": "sha256:6e71eb6178da5a2b74e589f5bc88b2fec34d16f23c02591087239f262116e1b0",
+    "path": "ko/global-top.page.json",
+    "collection": "charts/top",
+    "tags": [
+      "chart",
+      "top",
+      "global"
+    ]
+  },
+  {
+    "title": "라이브러리",
+    "description": "",
+    "digest": "sha256:731fffbcfa7ba3712ca50626136e68309f0667f6e35569a8cae9f1276c0d4315",
+    "path": "ko/library.page.json",
+    "collection": "popular/general"
+  },
+  {
+    "title": "엄선 컬렉션",
+    "description": "",
+    "digest": "sha256:ac967d581e2683c79bf594616809cf0b6ab81650c67d8900130daf79af29ba14",
+    "path": "ko/selected-collections.page.json",
+    "collection": "popular/general"
+  },
+  {
+    "title": "인기",
+    "description": "",
+    "digest": "sha256:e90541cb22ea7258cfe5ec6a519ecfc22d35ac92c337aae506aefb380585a941",
+    "path": "ko/trending.page.json",
+    "collection": "popular/general"
+  },
+  {
+    "title": "글로벌 최신 인기",
+    "description": "매주 바뀌는 단기 순위 — 박스오피스, 현재 상영작, 이번 주 최다 시청 등. IMDb, TMDB, Trakt, Letterboxd, Rotten Tomatoes, MDBList를 수록합니다.",
+    "digest": "sha256:bc64d036b9d3827ab233d7a461154d7b480516c26a0f51cfd95ccdb9dffcc861",
+    "path": "ko/global-recent.page.json",
+    "collection": "popular/recent",
+    "tags": [
+      "chart",
+      "popular",
+      "recent",
+      "global"
+    ]
+  },
+  {
+    "title": "백상예술대상",
+    "description": "2017–2026년 백상예술대상 방송 부문별 수상 기록.",
+    "digest": "sha256:c2a59d1a97c32efb3e6169abde0f7a347afabcf09e19dde2a4c99fada55a8e10",
+    "path": "ko/baeksang.page.json",
+    "collection": "tv/awards",
+    "tags": [
+      "award",
+      "tv"
+    ]
+  },
+  {
+    "title": "프라임타임 에미상",
+    "description": "프라임타임 에미상 부문별·회차별 수상 기록.",
+    "digest": "sha256:81be8daad693acb18a4bbe5d9fb7a8ebb6fa93e23bc07460142f50294e0b8234",
+    "path": "ko/emmys.page.json",
+    "collection": "tv/awards",
+    "tags": [
+      "award",
+      "tv"
+    ]
+  },
+  {
+    "title": "골든 글로브상",
+    "description": "골든 글로브 주요 텔레비전 작품 부문 수상 데이터.",
+    "digest": "sha256:23c8c2ffdcb71724d9d80378585cca9924f44b104f16e92213797e7ceaed64ad",
+    "path": "ko/golden-globes.page.json",
+    "collection": "tv/awards",
+    "tags": [
+      "award",
+      "tv"
+    ]
+  },
+  {
+    "title": "뉴욕 타임스 — 21세기 최고의 TV 시리즈 100편",
+    "description": "뉴욕 타임스가 선정한 21세기 최고의 TV 프로그램 100선. Top 10에 이어 전체 작품을 첫 방영 연대별로 최신순으로 묶었습니다.",
+    "digest": "sha256:17f2fa5f77267442af2b55b36836805e10632e339a6c56da5f9bca7115ed131d",
+    "path": "ko/nyt-best-tv-shows-21st-century.page.json",
+    "collection": "tv/press",
+    "tags": [
+      "press",
+      "tv",
+      "nytimes"
+    ]
+  },
+  {
+    "title": "글로벌 Top 드라마",
+    "description": "일간 인기 변동이 아닌, 오랜 기간의 평점과 시청 데이터로 쌓인 안정적인 장기 드라마 차트입니다.",
+    "digest": "sha256:0a2fad5b17cc3ff6727d3e156e3334c3fd9879412173798b852492f36ea58932",
+    "path": "ko/global-top.page.json",
+    "collection": "tv/top",
+    "tags": [
+      "chart",
+      "top",
+      "global",
+      "tv"
+    ]
+  }
+]

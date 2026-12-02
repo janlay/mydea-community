@@ -1,0 +1,477 @@
+[
+  {
+    "title": "Baeksang Arts Awards 10 Years",
+    "description": "Major film winners of the Baeksang Arts Awards from 2017 to 2026.",
+    "digest": "sha256:11746c56e7ae976ed979fc632d8a0aad7dc028787bac0f78b46c9d2a2667f245",
+    "path": "en/baeksang-10-years.page.json",
+    "collection": "awards/baeksang",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "Baeksang Arts Awards Prizes",
+    "description": "Baeksang Arts Awards winners by major film category from 2017 to 2026.",
+    "digest": "sha256:ca557fbee77ca4bd3b6bbef1ace6c1a9156b9feeb477822395d13a474f6dd2d2",
+    "path": "en/baeksang-prizes.page.json",
+    "collection": "awards/baeksang",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "Ten Years in Berlin",
+    "description": "Competition winners of the last ten Berlinale editions, 2026 back to 2017.",
+    "digest": "sha256:99285be2e23bc6eaece3129aa7526e02ce21117a8137813ec29448000102b73b",
+    "path": "en/berlinale-10-years.page.json",
+    "collection": "awards/berlinale",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "Berlinale Prizes",
+    "description": "Winners of every Berlinale competition award. No awards were given in 1970.",
+    "digest": "sha256:3ec1681419431553353f177a52d2afda35ba7acf575e6de008e81b572e14b55e",
+    "path": "en/berlinale-prizes.page.json",
+    "collection": "awards/berlinale",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "Busan International Film Festival Ten Years",
+    "description": "Core competition winners from the ten most recent completed editions of the Busan International Film Festival, 2016–2025.",
+    "digest": "sha256:dba6e862be6437d26d0d981058f8d4031fa0f1051e2c8b2689b1d4da47ae9027",
+    "path": "en/biff-10-years.page.json",
+    "collection": "awards/biff",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "Busan International Film Festival Awards",
+    "description": "Core Busan International Film Festival competition awards and their historical winners.",
+    "digest": "sha256:b7c4fa9ed1e5cef65924d7276adb176065a46bc716b3f6766a7ff31c11029e5d",
+    "path": "en/biff-prizes.page.json",
+    "collection": "awards/biff",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "Blue Dragon Film Awards — 10 Years",
+    "description": "Ten years of the Blue Dragon Film Awards, 2016 to 2025.",
+    "digest": "sha256:b9ec50a2b3e2217adfdc3bedfcb7e4f9fccf869fa56b635b2f7371bc12bef0f0",
+    "path": "en/blue-dragon-10-years.page.json",
+    "collection": "awards/blue-dragon",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "Blue Dragon Film Awards — Awards",
+    "description": "Winners of every Blue Dragon Film Awards category.",
+    "digest": "sha256:f098367aa2778321b4c31b7743d867c5095096eeba2cbba8e94744da264f091c",
+    "path": "en/blue-dragon-awards.page.json",
+    "collection": "awards/blue-dragon",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "Ten Years in Cannes",
+    "description": "Ten years of the Festival de Cannes. 2020 is absent: the festival was cancelled.",
+    "digest": "sha256:666c42a1802ce4aa8d1e2519d968a9b5d5eb6b8cdfca7a5a9e036de0bd5cbc78",
+    "path": "en/cannes-10-years.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "Cannes — Caméra d’or",
+    "description": "Historical Caméra d’or awards.",
+    "digest": "sha256:091dfc704a3ae171a721c3211af242b85b2d68eab69e9a788d03931856d2aa6f",
+    "path": "en/cannes-camera-dor.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "Cannes — CST Technical Awards",
+    "description": "Historical awards of the Superior Technical Commission (CST).",
+    "digest": "sha256:b8b7ba43c853b31c9a7fb3065303b52955ed4e89dc98e873d4f3669f46c582c7",
+    "path": "en/cannes-cst.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "Cannes — Feature Films",
+    "description": "Historical Cannes Feature Film awards.",
+    "digest": "sha256:22bf843c3ea7ae74fd9836156cc681a70311562bc4b8a5fa439436fdb23be40a",
+    "path": "en/cannes-feature-films.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ],
+    "featured": true
+  },
+  {
+    "title": "Cannes — La Cinef",
+    "description": "Historical Cinéfondation and La Cinef prizes.",
+    "digest": "sha256:df798688805c6f32477817a14c72403971733ea2cf4d8400492ca5a97b6a2baf",
+    "path": "en/cannes-la-cinef.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "Cannes — Short Films",
+    "description": "Historical Cannes Short Film awards.",
+    "digest": "sha256:1d7af90e1072f1fc75bde6e952d5dd49bd3ab5239e7d58866b468dcee6b2828c",
+    "path": "en/cannes-short-films.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "Cannes — Un Certain Regard",
+    "description": "Historical Un Certain Regard awards.",
+    "digest": "sha256:9d4d07f3da24542734dd7b49677ed09c97d06aaeddd7d62449d7145270a977da",
+    "path": "en/cannes-un-certain-regard.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "2026 Awards Season",
+    "description": "",
+    "digest": "sha256:dbd957c65d1357667446f589215d45e32d099c7cb1c25b63c6ceec0d45fce0d4",
+    "path": "en/awards.page.json",
+    "collection": "awards/general"
+  },
+  {
+    "title": "Golden Globes Decade",
+    "description": "Major film winners from the last ten Golden Globe ceremonies.",
+    "digest": "sha256:8123646e3d9aaf9a4c9cb1643310a70afa56f9be16651cc459f1134f914d2690",
+    "path": "en/golden-globes-10-years.page.json",
+    "collection": "awards/golden-globes",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "Golden Globes Awards",
+    "description": "Winners of major Golden Globe film categories.",
+    "digest": "sha256:8ea6969de46064b23d59963ec4f274841b32f3db33f7ae844991eee23ed31a0a",
+    "path": "en/golden-globes-prizes.page.json",
+    "collection": "awards/golden-globes",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "Golden Horse Awards — Recent 10 Editions",
+    "description": "Winner list of the core categories from the last ten Golden Horse Awards ceremonies (2017–2026).",
+    "digest": "sha256:9141ad096c017a77b0064af3a32ee0913cc73e314228c867b490ff24546d723d",
+    "path": "en/golden-horse-10-years.page.json",
+    "collection": "awards/golden-horse",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "Golden Horse Awards — Awards",
+    "description": "Complete winner list of every Golden Horse Award category. 1964 and 1974 were not held.",
+    "digest": "sha256:9cb3554bb77311dbe703363040dfa745e924f0e7101eac61a0836cdfa816b773",
+    "path": "en/golden-horse-prizes.page.json",
+    "collection": "awards/golden-horse",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "Ten Years in Hong Kong",
+    "description": "Ten years of the Hong Kong Film Awards. 2021 is absent: it was merged into 2022.",
+    "digest": "sha256:e731d3202ef684ba3edd2f4aec278ef7ac8be1860c5c1b5abc064e6071f62d1d",
+    "path": "en/hkfa-10-years.page.json",
+    "collection": "awards/hkfa",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "Hong Kong Film Awards",
+    "description": "Winners of every Hong Kong Film Awards category. 2021 was postponed and merged into 2022.",
+    "digest": "sha256:aefbb161b4343af9117ead4183d3533b4b449907a7fcb9932104fc072a87fd93",
+    "path": "en/hkfa-prizes.page.json",
+    "collection": "awards/hkfa",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "Oscars — 10 Years",
+    "description": "Winners in ten core film categories from the ten most recent Academy Awards ceremonies.",
+    "digest": "sha256:4a6c5a55ab028cbfaf530c6776b8f96cb3c42f48579bd73c8bd45b170bc5a173",
+    "path": "en/oscars-10-years.page.json",
+    "collection": "awards/oscars",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "Oscars — Awards",
+    "description": "Ten-year winner histories for core Academy Awards film categories.",
+    "digest": "sha256:1137497391041d00a2e5a83032a1dfbdb8fecd1059f06ff77ad93f7e8ddca384",
+    "path": "en/oscars-prizes.page.json",
+    "collection": "awards/oscars",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "Sundance Decade",
+    "description": "Winners of the four core feature Grand Jury Prizes from the ten most recent Sundance Film Festival editions.",
+    "digest": "sha256:45390ea6ebf378d08133ce40a3338f22653f52100cc36c5d679fff02a2973794",
+    "path": "en/sundance-10-years.page.json",
+    "collection": "awards/sundance",
+    "tags": [
+      "award",
+      "park-city",
+      "decade"
+    ]
+  },
+  {
+    "title": "Sundance Prizes",
+    "description": "Historical winners of the four core Sundance Film Festival feature Grand Jury Prizes.",
+    "digest": "sha256:32bcfcc1193a2a2c3ce02528fb97a61e8173612ccbbc69d7bda81d24fa22a959",
+    "path": "en/sundance-prizes.page.json",
+    "collection": "awards/sundance",
+    "tags": [
+      "award",
+      "park-city",
+      "prize"
+    ]
+  },
+  {
+    "title": "Toronto 10 Years",
+    "description": "Major film awards from the ten most recent completed Toronto International Film Festival editions (2016–2025).",
+    "digest": "sha256:8b381073d3f49f58de16a53a8c8d77f9287ae18594d3a2fefbc1f2e78454852a",
+    "path": "en/tiff-10-years.page.json",
+    "collection": "awards/tiff",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "Toronto Awards",
+    "description": "Historical winners of major Toronto International Film Festival film awards.",
+    "digest": "sha256:fbf3510c6a709ab34048b92e33252e11a32a6a9091f7047d2abe9ee08256f9af",
+    "path": "en/tiff-prizes.page.json",
+    "collection": "awards/tiff",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "Ten Years in Venice",
+    "description": "Competition winners of the last ten Venice editions, 2026 back to 2017.",
+    "digest": "sha256:03649b564ba01b446d7064f73f33c8e3ea3869f37b4d27feda5206a814fb109d",
+    "path": "en/venice-10-years.page.json",
+    "collection": "awards/venice",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "Venice Prizes",
+    "description": "Winners of every Venice competition award. No awards were given from 1969 to 1979.",
+    "digest": "sha256:72932ee231aaaae5c18faecb64f6eea763986a047dc27d4e8c0d24fe1c7d108b",
+    "path": "en/venice-prizes.page.json",
+    "collection": "awards/venice",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "CdC — Annual Top 10 Lists",
+    "description": "Based on Cahiers du Cinéma’s annual top 10 lists, 1951–2026. The first collection shows the 2026 list; the second groups the 2017–2025 lists by year, newest first.",
+    "digest": "sha256:2a3058827074a134dfa76c6b9e160abb2c503d2800dbd7fd63e4f42d5cb5af35",
+    "path": "en/cahiers-du-cinema-annual-top-10.page.json",
+    "collection": "charts/press",
+    "tags": [
+      "press",
+      "movie",
+      "cahiers"
+    ]
+  },
+  {
+    "title": "NYT — The 100 Best Movies of the 21st Century",
+    "description": "Based on The New York Times “The 100 Best Movies of the 21st Century” poll. The first collection shows the Top 10; the second groups every film by the decade of the year shown in the ranking, newest first.",
+    "digest": "sha256:587187c3f1d6e076b4785ea86652ba37c14c00340b210fc35b3277ec66d0a47d",
+    "path": "en/nyt-best-movies-21st-century.page.json",
+    "collection": "charts/press",
+    "tags": [
+      "press",
+      "movie",
+      "nytimes"
+    ]
+  },
+  {
+    "title": "S&S Greatest Films",
+    "description": "Based on the 2022 Sight & Sound greatest films of all time polls. The critics’ and directors’ top ten are shown separately. Ties share a rank.",
+    "digest": "sha256:e96ce4bde5eb9c033ee260c700a1e3cbe292e8f896059fda4813f6d22de4392e",
+    "path": "en/sight-and-sound-greatest-films.page.json",
+    "collection": "charts/press",
+    "tags": [
+      "press",
+      "movie",
+      "sight-and-sound"
+    ]
+  },
+  {
+    "title": "Global Top Movies",
+    "description": "Long-running, stable rankings built from years of ratings and viewing data — not day-to-day popularity swings. Covers IMDb, TMDB, Letterboxd, Trakt, Rotten Tomatoes, and MDBList.",
+    "digest": "sha256:d6ef5c84586e8d23cc36c6d7b654509610717a874bef19d80e981cbefb79b0c3",
+    "path": "en/global-top.page.json",
+    "collection": "charts/top",
+    "tags": [
+      "chart",
+      "top",
+      "global"
+    ]
+  },
+  {
+    "title": "Library",
+    "description": "",
+    "digest": "sha256:8ee3f5641412330dc093e0707ccbb5b1b2a7d3052ffd65d0b34aaff6729b2d99",
+    "path": "en/library.page.json",
+    "collection": "popular/general"
+  },
+  {
+    "title": "Selected Collections",
+    "description": "",
+    "digest": "sha256:33a2b6a07d82183ca2e8b6a5a46e5e6408073feb59919462644f478140585dd8",
+    "path": "en/selected-collections.page.json",
+    "collection": "popular/general"
+  },
+  {
+    "title": "Trending",
+    "description": "",
+    "digest": "sha256:61436eaab54081536956742486893cf017bc5f8fa614b57d593b629446eee976",
+    "path": "en/trending.page.json",
+    "collection": "popular/general"
+  },
+  {
+    "title": "Global Recent Hits",
+    "description": "Short-term charts that change week to week — box office, now playing, and this week's most-watched — from IMDb, TMDB, Trakt, Letterboxd, Rotten Tomatoes, and MDBList.",
+    "digest": "sha256:f46fd94fff7121819205da5f210ee122b5208ee4e1a7431dfb74e8464eb5e0d9",
+    "path": "en/global-recent.page.json",
+    "collection": "popular/recent",
+    "tags": [
+      "chart",
+      "popular",
+      "recent",
+      "global"
+    ]
+  },
+  {
+    "title": "Baeksang Arts Awards",
+    "description": "Baeksang Arts Awards broadcast category winners from 2017 to 2026.",
+    "digest": "sha256:39a294ea53551013633c1f2b83b6477c9253207c25b42f7a8d5dad1af70168ee",
+    "path": "en/baeksang.page.json",
+    "collection": "tv/awards",
+    "tags": [
+      "award",
+      "tv"
+    ]
+  },
+  {
+    "title": "Primetime Emmy Awards",
+    "description": "Primetime Emmy Award winners by category and by ceremony.",
+    "digest": "sha256:85a5f00c0f83ce98e3d30e2a7f672e5a5e1ea089427b89f50d2e55983824022f",
+    "path": "en/emmys.page.json",
+    "collection": "tv/awards",
+    "tags": [
+      "award",
+      "tv"
+    ]
+  },
+  {
+    "title": "Golden Globe Awards",
+    "description": "Golden Globe television category winners.",
+    "digest": "sha256:fd029bbc607a6f6fbbd4b120c2bf2d1f6b5dd189b66911c2a406902439b2a4e9",
+    "path": "en/golden-globes.page.json",
+    "collection": "tv/awards",
+    "tags": [
+      "award",
+      "tv"
+    ]
+  },
+  {
+    "title": "NYT — The 100 Best TV Shows of the 21st Century",
+    "description": "The New York Times ranking of the 100 best TV shows of the 21st century: the Top 10 first, then every entry grouped by the decade it premiered in, newest first.",
+    "digest": "sha256:2edb6390a5e24ae4f2d5492db0b824680984135fc63bf55b3aca025ac1a59204",
+    "path": "en/nyt-best-tv-shows-21st-century.page.json",
+    "collection": "tv/press",
+    "tags": [
+      "press",
+      "tv",
+      "nytimes"
+    ]
+  },
+  {
+    "title": "Global Top TV Shows",
+    "description": "Long-running, stable TV rankings built from years of ratings and viewing data — not day-to-day popularity swings.",
+    "digest": "sha256:324c6cc2b9c0469fc016f6731d923cf842cb0995de2920289a551f394010d8b3",
+    "path": "en/global-top.page.json",
+    "collection": "tv/top",
+    "tags": [
+      "chart",
+      "top",
+      "global",
+      "tv"
+    ]
+  }
+]

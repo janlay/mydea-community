@@ -1,0 +1,456 @@
+[
+  {
+    "title": "百想芸術大賞 10年",
+    "description": "2017年から2026年までの百想芸術大賞における主要な映画部門の受賞作品。",
+    "digest": "sha256:87e895d05ef4e381cbd4abf8e47c75dfebff88022372f496d5407f7e8972622b",
+    "path": "ja/baeksang-10-years.page.json",
+    "collection": "awards/baeksang",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "百想芸術大賞 受賞部門",
+    "description": "百想芸術大賞の主要な映画部門を受賞部門別にまとめたページ。",
+    "digest": "sha256:a1fd51d5aaa5c0f88a69022db00f2ed54ad9ae4f925de8b9ac4cec31f27e30f8",
+    "path": "ja/baeksang-prizes.page.json",
+    "collection": "awards/baeksang",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "釜山国際映画祭 10年",
+    "description": "釜山国際映画祭の直近10回（2016–2025）の主要コンペティション受賞作品。",
+    "digest": "sha256:5f511f2268876111b6a8278b9705b7f06af756cf996941abaddc62ab29605541",
+    "path": "ja/biff-10-years.page.json",
+    "collection": "awards/biff",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "釜山国際映画祭 賞",
+    "description": "釜山国際映画祭の主要コンペティション賞と歴代受賞作品。",
+    "digest": "sha256:8ac1bf0aeb7a5ec9dad664b328fb4d0a75d7de5e3c99a9a1a252e9d834348888",
+    "path": "ja/biff-prizes.page.json",
+    "collection": "awards/biff",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "青龍映画賞 — 直近10年",
+    "description": "青龍映画賞の直近10年の受賞作。",
+    "digest": "sha256:deb1fdbcc50ed31ae01c34901db3dd116e63c7d31921b174ee7da627a314bbd9",
+    "path": "ja/blue-dragon-10-years.page.json",
+    "collection": "awards/blue-dragon",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "青龍映画賞 — 部門別",
+    "description": "青龍映画賞の各部門の全受賞記録。",
+    "digest": "sha256:0a1fc03d077b3c25771c390cd9b3f0a6d3c5f3c2dc6cf638151489ed0ccf0824",
+    "path": "ja/blue-dragon-awards.page.json",
+    "collection": "awards/blue-dragon",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "カンヌ国際映画祭 過去10年",
+    "description": "カンヌ国際映画祭の直近10暦年における開催回の受賞作品。2020年は映画祭が中止されたため含まれません。",
+    "digest": "sha256:47bf108e506b14bd886e77116507b728acbac1967b13248439078431a8e4c2ba",
+    "path": "ja/cannes-10-years.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "カンヌ — カメラ・ドール",
+    "description": "カンヌ国際映画祭カメラ・ドールの歴代受賞作。",
+    "digest": "sha256:bdeb2645b59b3823a5ea771d6da385d9f8558a273894b15ac85ad6bba6ea0ddf",
+    "path": "ja/cannes-camera-dor.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "カンヌ — CST技術賞",
+    "description": "カンヌ国際映画祭CST技術賞の歴代受賞作。",
+    "digest": "sha256:dcb82a366a53ec1e91b284c1ca6d1f3bccf67315ceb19d2d8b55a19389b6a0b2",
+    "path": "ja/cannes-cst.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "カンヌ — 長編映画賞",
+    "description": "カンヌ国際映画祭の長編映画部門における歴代受賞作。",
+    "digest": "sha256:e63263db27559e6c34297c76913b68591043f006588d09236168a2b31449b33d",
+    "path": "ja/cannes-feature-films.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "カンヌ — ラ・シネフ",
+    "description": "カンヌ国際映画祭Cinéfondation／La Cinefの歴代受賞作。",
+    "digest": "sha256:58bbc8a88e20e349b1a16cfcdb2decf1cd34ba53c9d5ac1bee5212586c4b1dec",
+    "path": "ja/cannes-la-cinef.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "カンヌ — 短編映画賞",
+    "description": "カンヌ国際映画祭の短編映画部門における歴代受賞作。",
+    "digest": "sha256:378a40677bceba0bc5d2518ba8a54f6df82135f98fd14b7d1f3c40030291555f",
+    "path": "ja/cannes-short-films.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "カンヌ — ある視点",
+    "description": "カンヌ国際映画祭「ある視点」の歴代受賞作。",
+    "digest": "sha256:5dd9f18c4f4999a650c09375893f7bbb8e247b307cdfb494eeaa34b2f4d35682",
+    "path": "ja/cannes-un-certain-regard.page.json",
+    "collection": "awards/cannes",
+    "tags": [
+      "award",
+      "cannes",
+      "prize"
+    ]
+  },
+  {
+    "title": "2026 アワードシーズン",
+    "description": "",
+    "digest": "sha256:7a65224e42c6bb772ff38907292a999ad52da1f6b8dac5f0d5ad738657d19ea9",
+    "path": "ja/awards.page.json",
+    "collection": "awards/general"
+  },
+  {
+    "title": "ゴールデングローブ賞 10年",
+    "description": "ゴールデングローブ賞の直近10回における主要な映画部門の受賞データ。",
+    "digest": "sha256:cf2c5928ba231bd1d88cb12ee377fe35142d130460513e0f2b0179f23113b5e8",
+    "path": "ja/golden-globes-10-years.page.json",
+    "collection": "awards/golden-globes",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "ゴールデングローブ賞 部門別",
+    "description": "ゴールデングローブ賞の主要な映画部門の受賞データ。",
+    "digest": "sha256:86fe2ee6faad87837d708f79f6a986ec5a5cf99bc1a0e6ce95117314895a416d",
+    "path": "ja/golden-globes-prizes.page.json",
+    "collection": "awards/golden-globes",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "金馬奨 — 直近10回",
+    "description": "直近10回（2017〜2026年）の金馬奨における主要部門の受賞リスト。",
+    "digest": "sha256:456b87412c513ac8893bb35d9de9e52ec0e3c8f92ddd0d0239f108f58432c460",
+    "path": "ja/golden-horse-10-years.page.json",
+    "collection": "awards/golden-horse",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "金馬奨 — 賞別",
+    "description": "金馬奨の全部門にわたる完全な受賞リスト。1964年と1974年は開催されなかった。",
+    "digest": "sha256:a7ca6fc47b01196012e204d42923659c90c6800bd1ea3e9a3bd3a44ac6b905f1",
+    "path": "ja/golden-horse-prizes.page.json",
+    "collection": "awards/golden-horse",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "香港電影金像奨 — 直近10年",
+    "description": "香港電影金像奨の直近10年の受賞作。2021年は2022年に統合され、開催なし。",
+    "digest": "sha256:6bb86d94cc9681f5dc8093939bc2102604783ccf337e3cd1649e2a20fd7e6eb7",
+    "path": "ja/hkfa-10-years.page.json",
+    "collection": "awards/hkfa",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "香港電影金像奨 — 部門別",
+    "description": "香港電影金像奨の各部門の全受賞記録。2021年は2022年に統合され、開催なし。",
+    "digest": "sha256:aa8a98bb77212135699d75f383f82c2409e4511b7624c480542e5d4c9c8a06fd",
+    "path": "ja/hkfa-prizes.page.json",
+    "collection": "awards/hkfa",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "アカデミー賞 10年",
+    "description": "直近10回のアカデミー賞主要映画部門の受賞作品と受賞者。",
+    "digest": "sha256:4481db229403e77d1ba88aa2a6fc142af2352dc8a9fbe886fcc69ff4175b649e",
+    "path": "ja/oscars-10-years.page.json",
+    "collection": "awards/oscars",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "アカデミー賞 部門別",
+    "description": "アカデミー賞主要映画部門の直近10回の受賞記録。",
+    "digest": "sha256:dd92af81136529846629dcf6f2b2cc7d5a8384c72d65ecdd6870048d10db3a50",
+    "path": "ja/oscars-prizes.page.json",
+    "collection": "awards/oscars",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "サンダンス映画祭 10年",
+    "description": "サンダンス映画祭の直近10回における、主要4長編コンペティション審査員大賞の受賞作品。",
+    "digest": "sha256:add21054c67aa44be04ccd7d64691fc79db98c900e629427cd79335eac5186a1",
+    "path": "ja/sundance-10-years.page.json",
+    "collection": "awards/sundance",
+    "tags": [
+      "award",
+      "park-city",
+      "decade"
+    ]
+  },
+  {
+    "title": "サンダンス映画祭 受賞部門",
+    "description": "サンダンス映画祭の主要4長編コンペティション審査員大賞の歴代受賞作品。",
+    "digest": "sha256:f07e3e2ccc577cad6c2c04eb6f1cf6d5f362ee9b4e313d04d48d67d1bb87baed",
+    "path": "ja/sundance-prizes.page.json",
+    "collection": "awards/sundance",
+    "tags": [
+      "award",
+      "park-city",
+      "prize"
+    ]
+  },
+  {
+    "title": "トロント10年",
+    "description": "トロント国際映画祭の直近10回の完結した映画賞（2016–2025）。",
+    "digest": "sha256:1a0870224ec59c532a6407305591ec37af19a34bb76d45bb23f039f5100db77d",
+    "path": "ja/tiff-10-years.page.json",
+    "collection": "awards/tiff",
+    "tags": [
+      "award",
+      "decade"
+    ]
+  },
+  {
+    "title": "トロント映画祭の賞",
+    "description": "トロント国際映画祭の主要な映画賞の歴代受賞作。",
+    "digest": "sha256:fb38e6fae5a20cca0ce29e9dd7906e0346ab15e811b2cc21fe3325ec45d0e37f",
+    "path": "ja/tiff-prizes.page.json",
+    "collection": "awards/tiff",
+    "tags": [
+      "award",
+      "prize"
+    ]
+  },
+  {
+    "title": "ヴェネツィア国際映画祭 10年",
+    "description": "ヴェネツィア国際映画祭の直近10回（2017–2026）におけるコンペティション部門の主要受賞作品。",
+    "digest": "sha256:97adf8622d335ee8652342724221eae8b57080b5f82fa80d0e9557f8ea2d73d3",
+    "path": "ja/venice-10-years.page.json",
+    "collection": "awards/venice",
+    "tags": [
+      "award",
+      "venice",
+      "decade"
+    ]
+  },
+  {
+    "title": "ヴェネツィア国際映画祭 受賞部門",
+    "description": "ヴェネツィア国際映画祭コンペティション部門の主要8賞の歴代受賞作を賞別に掲載。",
+    "digest": "sha256:26451180d22af12c0f14e1603db7f7d7b2da6702d314dd1c0ac8b21e19f5a056",
+    "path": "ja/venice-prizes.page.json",
+    "collection": "awards/venice",
+    "tags": [
+      "award",
+      "venice",
+      "prize"
+    ]
+  },
+  {
+    "title": "CdC — 年間ベスト10",
+    "description": "1951年から2026年までの『カイエ・デュ・シネマ』年間ベスト10に基づく。第1部は2026年のランキング、第2部では2017年から2025年までのランキングを年ごとに新しい順に掲載する。",
+    "digest": "sha256:66568950fe0f45faccb27b56658f3a204c8da41f5155d1bec635c250f7a52464",
+    "path": "ja/cahiers-du-cinema-annual-top-10.page.json",
+    "collection": "charts/press",
+    "tags": [
+      "press",
+      "movie",
+      "cahiers"
+    ]
+  },
+  {
+    "title": "ニューヨーク・タイムズ — 21世紀の最高の映画100本",
+    "description": "ニューヨーク・タイムズ「21世紀のベスト映画100」を基に作成。最初のコレクションは Top 10、次のコレクションはランキングに記載された公開年を年代ごとに新しい順でまとめています。",
+    "digest": "sha256:ed9b8493c7d1ec72270212abc525e4b3708b0639f9f74efeb844cd2dc0495d06",
+    "path": "ja/nyt-best-movies-21st-century.page.json",
+    "collection": "charts/press",
+    "tags": [
+      "press",
+      "movie",
+      "nytimes"
+    ]
+  },
+  {
+    "title": "S&S — 史上最高の映画",
+    "description": "2022年『Sight & Sound』の史上最高の映画投票に基づく。批評家とディレクターのトップ10をそれぞれ表示。同順位は同じ順位を共有。",
+    "digest": "sha256:ccd3ef417d00bfdb53ce9322bf44928f5506f7d95bcaf553c8e3c7df6f3e2b29",
+    "path": "ja/sight-and-sound-greatest-films.page.json",
+    "collection": "charts/press",
+    "tags": [
+      "press",
+      "movie",
+      "sight-and-sound"
+    ]
+  },
+  {
+    "title": "グローバル Top 映画",
+    "description": "日々の人気の変動ではなく、長年の評価・視聴データに基づく安定した長期ランキング。IMDb、TMDB、Letterboxd、Trakt、Rotten Tomatoes、MDBList を収録。",
+    "digest": "sha256:404bde21bffd7a4e71d5c51262794eb3a0eaf8c6d8fb5db7b577a28d5ed0e482",
+    "path": "ja/global-top.page.json",
+    "collection": "charts/top",
+    "tags": [
+      "chart",
+      "top",
+      "global"
+    ]
+  },
+  {
+    "title": "ライブラリ",
+    "description": "",
+    "digest": "sha256:3b43f8934972b63090e3ccf15604215b2d2247db6a4223be5477c1160cd0ae8d",
+    "path": "ja/library.page.json",
+    "collection": "popular/general"
+  },
+  {
+    "title": "厳選コレクション",
+    "description": "",
+    "digest": "sha256:3a348e53b4569f4145d620849f0b9107440a591699d395e2172c01f351799960",
+    "path": "ja/selected-collections.page.json",
+    "collection": "popular/general"
+  },
+  {
+    "title": "トレンド",
+    "description": "",
+    "digest": "sha256:78a9d8ef981e4f3edd282173b962a972816ea6c84cb57b083b1276ed9b90fd73",
+    "path": "ja/trending.page.json",
+    "collection": "popular/general"
+  },
+  {
+    "title": "グローバル最新ヒット",
+    "description": "週ごとに入れ替わる短期ランキング——興行収入、上映中、今週の最多視聴など。IMDb、TMDB、Trakt、Letterboxd、Rotten Tomatoes、MDBList を収録。",
+    "digest": "sha256:1a6fb8f268198445cc0d5b995733b40edbbefc73823751cf34161aae66a21488",
+    "path": "ja/global-recent.page.json",
+    "collection": "popular/recent",
+    "tags": [
+      "chart",
+      "popular",
+      "recent",
+      "global"
+    ]
+  },
+  {
+    "title": "百想芸術大賞",
+    "description": "2017年から2026年までの百想芸術大賞テレビ部門の受賞記録。",
+    "digest": "sha256:c02f506224d03b023680392e22a07306d523d361ee99ba06a9739646f8c943d7",
+    "path": "ja/baeksang.page.json",
+    "collection": "tv/awards",
+    "tags": [
+      "award",
+      "tv"
+    ]
+  },
+  {
+    "title": "プライムタイム・エミー賞",
+    "description": "プライムタイム・エミー賞の部門別・回別の受賞記録。",
+    "digest": "sha256:096490cf6ff2cd5a53d314480acd128e615b22291500286d4aeabd1e650c4dbd",
+    "path": "ja/emmys.page.json",
+    "collection": "tv/awards",
+    "tags": [
+      "award",
+      "tv"
+    ]
+  },
+  {
+    "title": "ゴールデングローブ賞",
+    "description": "ゴールデングローブ賞の主要なテレビ作品部門の受賞データ。",
+    "digest": "sha256:0cafc4c2d41b4f8966d19aadaaf7b16ad30351f59beb6ff4f289ebd395bc14ff",
+    "path": "ja/golden-globes.page.json",
+    "collection": "tv/awards",
+    "tags": [
+      "award",
+      "tv"
+    ]
+  },
+  {
+    "title": "ニューヨーク・タイムズ — 21世紀最高のテレビシリーズ100作品",
+    "description": "ニューヨーク・タイムズが選んだ21世紀のベストTV番組100。Top 10に続き、全作品を初回放送年の年代ごとに新しい順で分類しています。",
+    "digest": "sha256:5a8ee5b01b290b9e480fd0aa4bd02ec9040d9299b63bb1d9fa1e97183e7e414a",
+    "path": "ja/nyt-best-tv-shows-21st-century.page.json",
+    "collection": "tv/press",
+    "tags": [
+      "press",
+      "tv",
+      "nytimes"
+    ]
+  },
+  {
+    "title": "グローバル Top ドラマ",
+    "description": "日々の人気の変動ではなく、長年の評価・視聴データに基づく安定した長期ドラマランキング。",
+    "digest": "sha256:dfc44fd72c36e7233203216642df625d684e4cb3790b564ddcdc41132aad4c07",
+    "path": "ja/global-top.page.json",
+    "collection": "tv/top",
+    "tags": [
+      "chart",
+      "top",
+      "global",
+      "tv"
+    ]
+  }
+]
