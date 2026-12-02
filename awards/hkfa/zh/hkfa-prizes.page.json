@@ -39,7 +39,8 @@
           "field": "award",
           "value": "最佳電影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "香港電影金像獎 — 最佳導演",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "最佳導演"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "香港電影金像獎 — 最佳編劇",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "最佳編劇"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "香港電影金像獎 — 最佳男主角",
@@ -132,7 +135,8 @@
           "field": "award",
           "value": "最佳男主角"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "香港電影金像獎 — 最佳女主角",
@@ -163,7 +167,8 @@
           "field": "award",
           "value": "最佳女主角"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "香港電影金像獎 — 最佳男配角",
@@ -194,7 +199,8 @@
           "field": "award",
           "value": "最佳男配角"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "香港電影金像獎 — 最佳女配角",
@@ -225,7 +231,8 @@
           "field": "award",
           "value": "最佳女配角"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "香港電影金像獎 — 最佳新演員",
@@ -256,7 +263,8 @@
           "field": "award",
           "value": "最佳新演員"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

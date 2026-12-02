@@ -39,7 +39,8 @@
           "field": "award",
           "value": "最佳剧情类剧集"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "黄金时段艾美奖 — 最佳喜剧类剧集",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "最佳喜剧类剧集"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "黄金时段艾美奖 — 最佳限定剧或诗选剧",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "最佳限定剧或诗选剧"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "黄金时段艾美奖 — 剧情类最佳男主角",
@@ -132,7 +135,8 @@
           "field": "award",
           "value": "剧情类最佳男主角"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "黄金时段艾美奖 — 剧情类最佳女主角",
@@ -163,7 +167,8 @@
           "field": "award",
           "value": "剧情类最佳女主角"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "黄金时段艾美奖 — 喜剧类最佳男主角",
@@ -194,7 +199,8 @@
           "field": "award",
           "value": "喜剧类最佳男主角"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "黄金时段艾美奖 — 喜剧类最佳女主角",
@@ -225,7 +231,8 @@
           "field": "award",
           "value": "喜剧类最佳女主角"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "黄金时段艾美奖 2017–2026",
@@ -265,7 +272,8 @@
         "field": "awardYear",
         "buckets": "2026,2025,,2017",
         "label": "{start}"
-      }
+      },
+      "cacheTtlInDays": 365
     }
   ]
 }

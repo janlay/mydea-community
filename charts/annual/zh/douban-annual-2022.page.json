@@ -32,7 +32,8 @@
           "name": "annual_category",
           "value": "评分最高华语电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高外语电影",
@@ -55,7 +56,8 @@
           "name": "annual_category",
           "value": "评分最高外语电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "冷门佳片",
@@ -78,7 +80,8 @@
           "name": "annual_category",
           "value": "冷门佳片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高日本电影",
@@ -101,7 +104,8 @@
           "name": "annual_category",
           "value": "评分最高日本电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高韩国电影",
@@ -124,7 +128,8 @@
           "name": "annual_category",
           "value": "评分最高韩国电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高喜剧片",
@@ -147,7 +152,8 @@
           "name": "annual_category",
           "value": "评分最高喜剧片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高爱情片",
@@ -170,7 +176,8 @@
           "name": "annual_category",
           "value": "评分最高爱情片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高恐怖/惊悚片",
@@ -193,7 +200,8 @@
           "name": "annual_category",
           "value": "评分最高恐怖/惊悚片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高动画片",
@@ -216,7 +224,8 @@
           "name": "annual_category",
           "value": "评分最高动画片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高纪录片",
@@ -239,7 +248,8 @@
           "name": "annual_category",
           "value": "评分最高纪录片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "中国动画百年评分最高华语动画片",
@@ -262,7 +272,8 @@
           "name": "annual_category",
           "value": "中国动画百年评分最高华语动画片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "香港回归25周年评分最高香港电影",
@@ -285,7 +296,8 @@
           "name": "annual_category",
           "value": "香港回归25周年评分最高香港电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "上映10周年电影",
@@ -308,7 +320,8 @@
           "name": "annual_category",
           "value": "上映10周年电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "上映20周年电影",
@@ -331,7 +344,8 @@
           "name": "annual_category",
           "value": "上映20周年电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "上映30周年电影",
@@ -354,7 +368,8 @@
           "name": "annual_category",
           "value": "上映30周年电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "上映40周年电影",
@@ -377,7 +392,8 @@
           "name": "annual_category",
           "value": "上映40周年电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "上映50周年电影",
@@ -400,7 +416,8 @@
           "name": "annual_category",
           "value": "上映50周年电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "最值得期待华语电影",
@@ -423,7 +440,8 @@
           "name": "annual_category",
           "value": "最值得期待华语电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "最值得期待外语电影",
@@ -446,7 +464,8 @@
           "name": "annual_category",
           "value": "最值得期待外语电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高华语剧集",
@@ -469,7 +488,8 @@
           "name": "annual_category",
           "value": "评分最高华语剧集"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高英美新剧",
@@ -492,7 +512,8 @@
           "name": "annual_category",
           "value": "评分最高英美新剧"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高英美续订剧",
@@ -515,7 +536,8 @@
           "name": "annual_category",
           "value": "评分最高英美续订剧"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高日本剧集",
@@ -538,7 +560,8 @@
           "name": "annual_category",
           "value": "评分最高日本剧集"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高韩国剧集",
@@ -561,7 +584,8 @@
           "name": "annual_category",
           "value": "评分最高韩国剧集"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高动画剧集",
@@ -584,7 +608,8 @@
           "name": "annual_category",
           "value": "评分最高动画剧集"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高纪录剧集",
@@ -607,7 +632,8 @@
           "name": "annual_category",
           "value": "评分最高纪录剧集"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "最值得期待剧集",
@@ -630,7 +656,8 @@
           "name": "annual_category",
           "value": "最值得期待剧集"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "最受关注综艺",
@@ -653,7 +680,8 @@
           "name": "annual_category",
           "value": "最受关注综艺"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

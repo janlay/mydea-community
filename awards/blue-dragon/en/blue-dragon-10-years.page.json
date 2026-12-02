@@ -38,7 +38,8 @@
           "field": "awardYear",
           "value": 2025
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Blue Dragon Film Awards 2016–2024",
@@ -78,7 +79,8 @@
         "field": "awardYear",
         "buckets": "2024,2023,,2016",
         "label": "{start}"
-      }
+      },
+      "cacheTtlInDays": 365
     }
   ]
 }

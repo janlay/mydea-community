@@ -41,7 +41,8 @@
           "field": "award",
           "value": "ラ・シネフ第1賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "カンヌ — ラ・シネフ第2賞",
@@ -72,7 +73,8 @@
           "field": "award",
           "value": "ラ・シネフ第2賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "カンヌ — ラ・シネフ第3賞",
@@ -103,7 +105,8 @@
           "field": "award",
           "value": "ラ・シネフ第3賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

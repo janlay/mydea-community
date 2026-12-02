@@ -38,7 +38,8 @@
           "field": "awardYear",
           "value": 2025
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "金鸡奖 2017–2024",
@@ -78,7 +79,8 @@
         "field": "awardYear",
         "buckets": "2024,2023,,2017",
         "label": "{start}"
-      }
+      },
+      "cacheTtlInDays": 365
     }
   ]
 }

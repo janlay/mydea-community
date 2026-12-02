@@ -32,7 +32,8 @@
           "field": "award",
           "value": "Best Narrative Feature"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Golden Horse Awards — Best Director",
@@ -62,7 +63,8 @@
           "field": "award",
           "value": "Best Director"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Golden Horse Awards — Best Leading Actor",
@@ -92,7 +94,8 @@
           "field": "award",
           "value": "Best Leading Actor"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Golden Horse Awards — Best Leading Actress",
@@ -122,7 +125,8 @@
           "field": "award",
           "value": "Best Leading Actress"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Golden Horse Awards — Best Supporting Actor",
@@ -152,7 +156,8 @@
           "field": "award",
           "value": "Best Supporting Actor"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Golden Horse Awards — Best Supporting Actress",
@@ -182,7 +187,8 @@
           "field": "award",
           "value": "Best Supporting Actress"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Golden Horse Awards — Best New Director",
@@ -212,7 +218,8 @@
           "field": "award",
           "value": "Best New Director"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Golden Horse Awards — Best New Performer",
@@ -242,7 +249,8 @@
           "field": "award",
           "value": "Best New Performer"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ],
   "description": "Complete winner list of every Golden Horse Award category. 1964 and 1974 were not held.",

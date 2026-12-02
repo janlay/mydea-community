@@ -41,7 +41,8 @@
           "field": "award",
           "value": "カメラ・ドール"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "カンヌ — カメラ・ドール特別賞",
@@ -72,7 +73,8 @@
           "field": "award",
           "value": "カメラ・ドール特別賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

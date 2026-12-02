@@ -39,7 +39,8 @@
           "field": "award",
           "value": "관객상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "토론토 — 다큐멘터리 관객상",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "다큐멘터리 관객상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "토론토 — 미드나잇 매드니스 관객상",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "미드나잇 매드니스 관객상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "토론토 — 플랫폼상",
@@ -132,7 +135,8 @@
           "field": "award",
           "value": "플랫폼상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "토론토 — 캐나다 장편영화상",
@@ -163,7 +167,8 @@
           "field": "award",
           "value": "캐나다 장편영화상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "토론토 — 캐나다 디스커버리상",
@@ -194,7 +199,8 @@
           "field": "award",
           "value": "캐나다 디스커버리상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

@@ -41,7 +41,8 @@
           "field": "award",
           "value": "CST芸術技術賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "カンヌ — CST若手女性映画技術者賞",
@@ -72,7 +73,8 @@
           "field": "award",
           "value": "CST若手女性映画技術者賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

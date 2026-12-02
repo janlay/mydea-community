@@ -44,7 +44,8 @@
       "bindings": [
         "Title with Year",
         "ranking"
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Directors’ Top 10 (2022)",
@@ -78,7 +79,8 @@
       "bindings": [
         "Title with Year",
         "ranking"
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Critics’ Top 10 by Decade",
@@ -112,7 +114,8 @@
         "field": "listYear",
         "buckets": "2012,2002,,1952",
         "label": "{start}s"
-      }
+      },
+      "cacheTtlInDays": 365
     },
     {
       "title": "Directors’ Top 10 by Decade",
@@ -146,7 +149,8 @@
         "field": "listYear",
         "buckets": "2012,2002,1992",
         "label": "{start}s"
-      }
+      },
+      "cacheTtlInDays": 365
     }
   ]
 }

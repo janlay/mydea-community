@@ -39,7 +39,8 @@
           "field": "award",
           "value": "观众选择奖"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "多伦多 — 纪录片观众选择奖",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "纪录片观众选择奖"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "多伦多 — 午夜疯狂观众选择奖",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "午夜疯狂观众选择奖"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "多伦多 — Platform 奖",
@@ -132,7 +135,8 @@
           "field": "award",
           "value": "Platform 奖"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "多伦多 — 最佳加拿大长片",
@@ -163,7 +167,8 @@
           "field": "award",
           "value": "最佳加拿大长片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "多伦多 — 最佳加拿大新发现",
@@ -194,7 +199,8 @@
           "field": "award",
           "value": "最佳加拿大新发现"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

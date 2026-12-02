@@ -41,7 +41,8 @@
           "field": "award",
           "value": "CST艺术技术奖"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "戛纳 — CST青年女性电影技术奖",
@@ -72,7 +73,8 @@
           "field": "award",
           "value": "CST青年女性电影技术奖"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

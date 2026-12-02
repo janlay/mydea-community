@@ -39,7 +39,8 @@
           "field": "award",
           "value": "最佳影片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "青龙电影奖 — 最佳导演",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "最佳导演"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "青龙电影奖 — 最佳男主角",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "最佳男主角"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "青龙电影奖 — 最佳女主角",
@@ -132,7 +135,8 @@
           "field": "award",
           "value": "最佳女主角"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "青龙电影奖 — 最佳男配角",
@@ -163,7 +167,8 @@
           "field": "award",
           "value": "最佳男配角"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "青龙电影奖 — 最佳女配角",
@@ -194,7 +199,8 @@
           "field": "award",
           "value": "最佳女配角"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "青龙电影奖 — 最佳新人导演",
@@ -225,7 +231,8 @@
           "field": "award",
           "value": "最佳新人导演"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "青龙电影奖 — 最佳新人男演员",
@@ -256,7 +263,8 @@
           "field": "award",
           "value": "最佳新人男演员"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "青龙电影奖 — 最佳新人女演员",
@@ -287,7 +295,8 @@
           "field": "award",
           "value": "最佳新人女演员"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "青龙电影奖 — 最佳剧本",
@@ -318,7 +327,8 @@
           "field": "award",
           "value": "最佳剧本"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

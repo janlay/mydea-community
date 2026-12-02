@@ -41,7 +41,8 @@
           "field": "award",
           "value": "황금카메라상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "칸 — 황금카메라 특별언급",
@@ -72,7 +73,8 @@
           "field": "award",
           "value": "황금카메라 특별언급"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

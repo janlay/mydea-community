@@ -32,7 +32,8 @@
           "name": "annual_category",
           "value": "评分最高华语电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高外语电影",
@@ -55,7 +56,8 @@
           "name": "annual_category",
           "value": "评分最高外语电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "冷门佳片",
@@ -78,7 +80,8 @@
           "name": "annual_category",
           "value": "冷门佳片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高日本电影",
@@ -101,7 +104,8 @@
           "name": "annual_category",
           "value": "评分最高日本电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高韩国电影",
@@ -124,7 +128,8 @@
           "name": "annual_category",
           "value": "评分最高韩国电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高喜剧片",
@@ -147,7 +152,8 @@
           "name": "annual_category",
           "value": "评分最高喜剧片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高爱情片",
@@ -170,7 +176,8 @@
           "name": "annual_category",
           "value": "评分最高爱情片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高恐怖片",
@@ -193,7 +200,8 @@
           "name": "annual_category",
           "value": "评分最高恐怖片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高动画片",
@@ -216,7 +224,8 @@
           "name": "annual_category",
           "value": "评分最高动画片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高纪录片",
@@ -239,7 +248,8 @@
           "name": "annual_category",
           "value": "评分最高纪录片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高LGBT片",
@@ -262,7 +272,8 @@
           "name": "annual_category",
           "value": "评分最高LGBT片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "疫情期间最受关注电影",
@@ -285,7 +296,8 @@
           "name": "annual_category",
           "value": "疫情期间最受关注电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "最值得期待华语电影",
@@ -308,7 +320,8 @@
           "name": "annual_category",
           "value": "最值得期待华语电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "最值得期待外语电影",
@@ -331,7 +344,8 @@
           "name": "annual_category",
           "value": "最值得期待外语电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高华语剧集",
@@ -354,7 +368,8 @@
           "name": "annual_category",
           "value": "评分最高华语剧集"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高英美新剧",
@@ -377,7 +392,8 @@
           "name": "annual_category",
           "value": "评分最高英美新剧"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高英美续订剧",
@@ -400,7 +416,8 @@
           "name": "annual_category",
           "value": "评分最高英美续订剧"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高日本剧集",
@@ -423,7 +440,8 @@
           "name": "annual_category",
           "value": "评分最高日本剧集"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高韩国剧集",
@@ -446,7 +464,8 @@
           "name": "annual_category",
           "value": "评分最高韩国剧集"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "疫情期间最受关注剧集",
@@ -469,7 +488,8 @@
           "name": "annual_category",
           "value": "疫情期间最受关注剧集"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "最值得期待剧集",
@@ -492,7 +512,8 @@
           "name": "annual_category",
           "value": "最值得期待剧集"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "热门搜索影视",
@@ -515,7 +536,8 @@
           "name": "annual_category",
           "value": "热门搜索影视"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

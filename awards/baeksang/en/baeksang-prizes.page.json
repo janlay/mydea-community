@@ -39,7 +39,8 @@
           "field": "award",
           "value": "Film Grand Prize"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Baeksang Arts Awards — Best Film",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "Best Film"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Baeksang Arts Awards — Best Director Film",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "Best Director Film"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Baeksang Arts Awards — Best Actor Film",
@@ -132,7 +135,8 @@
           "field": "award",
           "value": "Best Actor Film"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Baeksang Arts Awards — Best Actress Film",
@@ -163,7 +167,8 @@
           "field": "award",
           "value": "Best Actress Film"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

@@ -42,7 +42,8 @@
           "field": "awardYear",
           "value": 2026
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "奧斯卡 2017–2025",
@@ -86,7 +87,8 @@
         "field": "awardYear",
         "buckets": "2025,2024,,2017",
         "label": "{start}"
-      }
+      },
+      "cacheTtlInDays": 365
     }
   ]
 }

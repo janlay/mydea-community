@@ -41,7 +41,8 @@
           "field": "award",
           "value": "ある視点賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "カンヌ — ある視点 審査員賞",
@@ -72,7 +73,8 @@
           "field": "award",
           "value": "ある視点 審査員賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "カンヌ — ある視点 監督賞",
@@ -103,7 +105,8 @@
           "field": "award",
           "value": "ある視点 監督賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "カンヌ — ある視点 脚本賞",
@@ -134,7 +137,8 @@
           "field": "award",
           "value": "ある視点 脚本賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "カンヌ — ある視点 女優賞",
@@ -165,7 +169,8 @@
           "field": "award",
           "value": "ある視点 女優賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "カンヌ — ある視点 男優賞",
@@ -196,7 +201,8 @@
           "field": "award",
           "value": "ある視点 男優賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "カンヌ — ある視点 演技賞",
@@ -227,7 +233,8 @@
           "field": "award",
           "value": "ある視点 演技賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "カンヌ — ある視点 審査員特別賞",
@@ -258,7 +265,8 @@
           "field": "award",
           "value": "ある視点 審査員特別賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "カンヌ — ある視点 クー・ド・クール賞",
@@ -289,7 +297,8 @@
           "field": "award",
           "value": "ある視点 クー・ド・クール賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "カンヌ — ある視点 特別賞",
@@ -320,7 +329,8 @@
           "field": "award",
           "value": "ある視点 特別賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "カンヌ — ある視点 その他特別賞",
@@ -351,7 +361,8 @@
           "field": "award",
           "value": "ある視点 その他特別賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

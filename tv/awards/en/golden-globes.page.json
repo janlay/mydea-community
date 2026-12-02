@@ -39,7 +39,8 @@
           "field": "award",
           "value": "Best Television Series – Drama"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Golden Globes — Best Television Series – Musical or Comedy",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "Best Television Series – Musical or Comedy"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Golden Globes — Best Television Limited Series, Anthology Series or Motion Picture Made for Television",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "Best Television Limited Series, Anthology Series or Motion Picture Made for Television"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

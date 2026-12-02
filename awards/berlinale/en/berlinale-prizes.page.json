@@ -38,7 +38,8 @@
           "field": "award",
           "value": "Golden Bear for Best Film"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Berlinale — Silver Bear Grand Jury Prize",
@@ -68,7 +69,8 @@
           "field": "award",
           "value": "Silver Bear Grand Jury Prize"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Berlinale — Silver Bear Jury Prize",
@@ -98,7 +100,8 @@
           "field": "award",
           "value": "Silver Bear Jury Prize"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Berlinale — Silver Bear for Best Director",
@@ -128,7 +131,8 @@
           "field": "award",
           "value": "Silver Bear for Best Director"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Berlinale — Silver Bear for Best Screenplay",
@@ -158,7 +162,8 @@
           "field": "award",
           "value": "Silver Bear for Best Screenplay"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Berlinale — Silver Bear for Outstanding Artistic Contribution",
@@ -188,7 +193,8 @@
           "field": "award",
           "value": "Silver Bear for Outstanding Artistic Contribution"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Berlinale — Silver Bear for Best Leading Performance",
@@ -218,7 +224,8 @@
           "field": "award",
           "value": "Silver Bear for Best Leading Performance"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Berlinale — Silver Bear for Best Supporting Performance",
@@ -248,7 +255,8 @@
           "field": "award",
           "value": "Silver Bear for Best Supporting Performance"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Berlinale — Silver Bear for Best Actress (Historical)",
@@ -278,7 +286,8 @@
           "field": "award",
           "value": "Silver Bear for Best Actress (Historical)"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Berlinale — Silver Bear for Best Actor (Historical)",
@@ -308,7 +317,8 @@
           "field": "award",
           "value": "Silver Bear for Best Actor (Historical)"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Berlinale — Alfred Bauer Prize (Historical)",
@@ -338,7 +348,8 @@
           "field": "award",
           "value": "Alfred Bauer Prize (Historical)"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Berlinale — Silver Bear – 70th Berlinale",
@@ -368,7 +379,8 @@
           "field": "award",
           "value": "Silver Bear – 70th Berlinale"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

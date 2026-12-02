@@ -39,7 +39,8 @@
           "field": "award",
           "value": "영화부문 대상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "백상예술대상 — 영화부문 작품상",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "영화부문 작품상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "백상예술대상 — 영화부문 감독상",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "영화부문 감독상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "백상예술대상 — 영화부문 남자 최우수 연기상",
@@ -132,7 +135,8 @@
           "field": "award",
           "value": "영화부문 남자 최우수 연기상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "백상예술대상 — 영화부문 여자 최우수 연기상",
@@ -163,7 +167,8 @@
           "field": "award",
           "value": "영화부문 여자 최우수 연기상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

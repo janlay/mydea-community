@@ -39,7 +39,8 @@
           "field": "award",
           "value": "电视大奖"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "百想艺术大赏 — 最佳电视剧",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "最佳电视剧"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "百想艺术大赏 — 电视最佳导演",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "电视最佳导演"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "百想艺术大赏 — 电视最佳男主角",
@@ -132,7 +135,8 @@
           "field": "award",
           "value": "电视最佳男主角"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "百想艺术大赏 — 电视最佳女主角",
@@ -163,7 +167,8 @@
           "field": "award",
           "value": "电视最佳女主角"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

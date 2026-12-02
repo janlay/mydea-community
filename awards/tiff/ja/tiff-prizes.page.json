@@ -39,7 +39,8 @@
           "field": "award",
           "value": "観客賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "トロント — ドキュメンタリー観客賞",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "ドキュメンタリー観客賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "トロント — ミッドナイト・マッドネス観客賞",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "ミッドナイト・マッドネス観客賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "トロント — プラットフォーム賞",
@@ -132,7 +135,8 @@
           "field": "award",
           "value": "プラットフォーム賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "トロント — 最優秀カナダ長編映画賞",
@@ -163,7 +167,8 @@
           "field": "award",
           "value": "最優秀カナダ長編映画賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "トロント — 最優秀カナダ・ディスカバリー賞",
@@ -194,7 +199,8 @@
           "field": "award",
           "value": "最優秀カナダ・ディスカバリー賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

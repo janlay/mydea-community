@@ -41,7 +41,8 @@
           "field": "award",
           "value": "Un Certain Regard Prize"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Cannes — Un Certain Regard Jury Prize",
@@ -72,7 +73,8 @@
           "field": "award",
           "value": "Un Certain Regard Jury Prize"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Cannes — Un Certain Regard Best Director",
@@ -103,7 +105,8 @@
           "field": "award",
           "value": "Un Certain Regard Best Director"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Cannes — Un Certain Regard Best Screenplay",
@@ -134,7 +137,8 @@
           "field": "award",
           "value": "Un Certain Regard Best Screenplay"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Cannes — Un Certain Regard Best Actress",
@@ -165,7 +169,8 @@
           "field": "award",
           "value": "Un Certain Regard Best Actress"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Cannes — Un Certain Regard Best Actor",
@@ -196,7 +201,8 @@
           "field": "award",
           "value": "Un Certain Regard Best Actor"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Cannes — Un Certain Regard Best Performance",
@@ -227,7 +233,8 @@
           "field": "award",
           "value": "Un Certain Regard Best Performance"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Cannes — Un Certain Regard Special Jury Prize",
@@ -258,7 +265,8 @@
           "field": "award",
           "value": "Un Certain Regard Special Jury Prize"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Cannes — Un Certain Regard Coup de Cœur",
@@ -289,7 +297,8 @@
           "field": "award",
           "value": "Un Certain Regard Coup de Cœur"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Cannes — Un Certain Regard Special Mention",
@@ -320,7 +329,8 @@
           "field": "award",
           "value": "Un Certain Regard Special Mention"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Cannes — Un Certain Regard Special Distinctions",
@@ -351,7 +361,8 @@
           "field": "award",
           "value": "Un Certain Regard Special Distinctions"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

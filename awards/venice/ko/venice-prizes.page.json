@@ -40,7 +40,8 @@
           "field": "award",
           "value": "황금사자상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "베니스 국제 영화제 — 심사위원대상",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "심사위원대상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "베니스 국제 영화제 — 은사자상 감독상",
@@ -100,7 +102,8 @@
           "field": "award",
           "value": "은사자상 감독상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "베니스 국제 영화제 — 볼피컵 여우주연상",
@@ -130,7 +133,8 @@
           "field": "award",
           "value": "볼피컵 여우주연상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "베니스 국제 영화제 — 볼피컵 남우주연상",
@@ -160,7 +164,8 @@
           "field": "award",
           "value": "볼피컵 남우주연상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "베니스 국제 영화제 — 각본상",
@@ -190,7 +195,8 @@
           "field": "award",
           "value": "각본상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "베니스 국제 영화제 — 심사위원 특별상",
@@ -220,7 +226,8 @@
           "field": "award",
           "value": "심사위원 특별상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "베니스 국제 영화제 — 마르첼로 마스트로야니상",
@@ -250,7 +257,8 @@
           "field": "award",
           "value": "마르첼로 마스트로야니상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

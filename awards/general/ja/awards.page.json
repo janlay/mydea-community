@@ -37,7 +37,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "carousel"
+      "layout": "carousel",
+      "cacheTtlInDays": 365
     },
     {
       "title": "ゴールデングローブ賞",
@@ -71,7 +72,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     },
     {
       "title": "カンヌ国際映画祭",
@@ -105,7 +107,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     },
     {
       "title": "ヴェネツィア国際映画祭",
@@ -139,7 +142,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     },
     {
       "title": "プライムタイム・エミー賞",
@@ -173,7 +177,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     },
     {
       "title": "百想芸術大賞",
@@ -207,7 +212,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     },
     {
       "title": "香港電影金像奨",
@@ -241,7 +247,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     },
     {
       "title": "サンダンス映画祭",
@@ -275,7 +282,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     }
   ]
 }

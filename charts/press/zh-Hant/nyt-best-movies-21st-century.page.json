@@ -40,7 +40,8 @@
       "bindings": [
         "Title with Year",
         "ranking"
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "各年代電影",
@@ -67,7 +68,8 @@
         "field": "releaseYear",
         "buckets": "2020,2010,,2000",
         "label": "{start} 年代"
-      }
+      },
+      "cacheTtlInDays": 365
     }
   ]
 }

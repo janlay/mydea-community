@@ -39,7 +39,8 @@
           "field": "award",
           "value": "TV 드라마 작품상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "골든 글로브 — TV 뮤지컬·코미디 작품상",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "TV 뮤지컬·코미디 작품상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "골든 글로브 — 리미티드 시리즈·앤솔러지·TV 영화상",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "리미티드 시리즈·앤솔러지·TV 영화상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

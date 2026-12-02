@@ -44,7 +44,8 @@
       "bindings": [
         "Title with Year",
         "ranking"
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "導演十佳（2022）",
@@ -78,7 +79,8 @@
       "bindings": [
         "Title with Year",
         "ranking"
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "各年代評論家十佳",
@@ -112,7 +114,8 @@
         "field": "listYear",
         "buckets": "2012,2002,,1952",
         "label": "{start} 年"
-      }
+      },
+      "cacheTtlInDays": 365
     },
     {
       "title": "各年代導演十佳",
@@ -146,7 +149,8 @@
         "field": "listYear",
         "buckets": "2012,2002,1992",
         "label": "{start} 年"
-      }
+      },
+      "cacheTtlInDays": 365
     }
   ]
 }

@@ -39,7 +39,8 @@
           "field": "award",
           "value": "People's Choice Award"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Toronto — People's Choice Documentary Award",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "People's Choice Documentary Award"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Toronto — People's Choice Midnight Madness Award",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "People's Choice Midnight Madness Award"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Toronto — Platform Prize",
@@ -132,7 +135,8 @@
           "field": "award",
           "value": "Platform Prize"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Toronto — Best Canadian Feature Film",
@@ -163,7 +167,8 @@
           "field": "award",
           "value": "Best Canadian Feature Film"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Toronto — Best Canadian Discovery",
@@ -194,7 +199,8 @@
           "field": "award",
           "value": "Best Canadian Discovery"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

@@ -39,7 +39,8 @@
           "field": "award",
           "value": "テレビ部門 大賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "百想芸術大賞 — テレビ部門 作品賞",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "テレビ部門 作品賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "百想芸術大賞 — テレビ部門 演出賞",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "テレビ部門 演出賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "百想芸術大賞 — テレビ部門 男性最優秀演技賞",
@@ -132,7 +135,8 @@
           "field": "award",
           "value": "テレビ部門 男性最優秀演技賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "百想芸術大賞 — テレビ部門 女性最優秀演技賞",
@@ -163,7 +167,8 @@
           "field": "award",
           "value": "テレビ部門 女性最優秀演技賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

@@ -39,7 +39,8 @@
           "field": "award",
           "value": "釜山奖 最佳影片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "釜山国际电影节 — 新浪潮奖",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "新浪潮奖"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "釜山国际电影节 — 金智奭奖",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "金智奭奖"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "釜山国际电影节 — BIFF Mecenat奖",
@@ -132,7 +135,8 @@
           "field": "award",
           "value": "BIFF Mecenat奖"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "釜山国际电影节 — Sonje奖",
@@ -163,7 +167,8 @@
           "field": "award",
           "value": "Sonje奖"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

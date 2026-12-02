@@ -41,7 +41,8 @@
           "field": "award",
           "value": "一种关注大奖"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "戛纳 — 一种关注评审团奖",
@@ -72,7 +73,8 @@
           "field": "award",
           "value": "一种关注评审团奖"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "戛纳 — 一种关注最佳导演",
@@ -103,7 +105,8 @@
           "field": "award",
           "value": "一种关注最佳导演"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "戛纳 — 一种关注最佳编剧",
@@ -134,7 +137,8 @@
           "field": "award",
           "value": "一种关注最佳编剧"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "戛纳 — 一种关注最佳女演员",
@@ -165,7 +169,8 @@
           "field": "award",
           "value": "一种关注最佳女演员"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "戛纳 — 一种关注最佳男演员",
@@ -196,7 +201,8 @@
           "field": "award",
           "value": "一种关注最佳男演员"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "戛纳 — 一种关注最佳表演",
@@ -227,7 +233,8 @@
           "field": "award",
           "value": "一种关注最佳表演"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "戛纳 — 一种关注评审团特别奖",
@@ -258,7 +265,8 @@
           "field": "award",
           "value": "一种关注评审团特别奖"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "戛纳 — 一种关注心动奖",
@@ -289,7 +297,8 @@
           "field": "award",
           "value": "一种关注心动奖"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "戛纳 — 一种关注特别提及",
@@ -320,7 +329,8 @@
           "field": "award",
           "value": "一种关注特别提及"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "戛纳 — 一种关注其他特别奖",
@@ -351,7 +361,8 @@
           "field": "award",
           "value": "一种关注其他特别奖"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

@@ -39,7 +39,8 @@
           "field": "award",
           "value": "Best Motion Picture – Drama"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Golden Globes — Best Motion Picture – Musical or Comedy",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "Best Motion Picture – Musical or Comedy"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Golden Globes — Best Motion Picture – Animated",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "Best Motion Picture – Animated"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Golden Globes — Best Motion Picture – Non-English Language",
@@ -132,7 +135,8 @@
           "field": "award",
           "value": "Best Motion Picture – Non-English Language"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Golden Globes — Cinematic and Box Office Achievement",
@@ -163,7 +167,8 @@
           "field": "award",
           "value": "Cinematic and Box Office Achievement"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

@@ -41,7 +41,8 @@
           "field": "award",
           "value": "金攝影機獎"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "坎城 — 金攝影機特別提及",
@@ -72,7 +73,8 @@
           "field": "award",
           "value": "金攝影機特別提及"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

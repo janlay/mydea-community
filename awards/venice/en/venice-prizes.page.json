@@ -39,7 +39,8 @@
           "field": "award",
           "value": "Golden Lion"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Venice — Silver Lion – Grand Jury Prize",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "Silver Lion – Grand Jury Prize"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Venice — Silver Lion – Best Director",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "Silver Lion – Best Director"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Venice — Volpi Cup for Best Actress",
@@ -132,7 +135,8 @@
           "field": "award",
           "value": "Volpi Cup for Best Actress"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Venice — Volpi Cup for Best Actor",
@@ -163,7 +167,8 @@
           "field": "award",
           "value": "Volpi Cup for Best Actor"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Venice — Best Screenplay",
@@ -194,7 +199,8 @@
           "field": "award",
           "value": "Best Screenplay"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Venice — Special Jury Prize",
@@ -225,7 +231,8 @@
           "field": "award",
           "value": "Special Jury Prize"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Venice — Marcello Mastroianni Award",
@@ -256,7 +263,8 @@
           "field": "award",
           "value": "Marcello Mastroianni Award"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

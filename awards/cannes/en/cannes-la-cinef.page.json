@@ -41,7 +41,8 @@
           "field": "award",
           "value": "La Cinef First Prize"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Cannes — La Cinef Second Prize",
@@ -72,7 +73,8 @@
           "field": "award",
           "value": "La Cinef Second Prize"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Cannes — La Cinef Third Prize",
@@ -103,7 +105,8 @@
           "field": "award",
           "value": "La Cinef Third Prize"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

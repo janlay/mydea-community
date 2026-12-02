@@ -39,7 +39,8 @@
           "field": "award",
           "value": "최우수 드라마 시리즈"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "프라임타임 에미상 — 최우수 코미디 시리즈",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "최우수 코미디 시리즈"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "프라임타임 에미상 — 최우수 리미티드 또는 앤솔러지 시리즈",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "최우수 리미티드 또는 앤솔러지 시리즈"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "프라임타임 에미상 — 드라마 시리즈 남우주연상",
@@ -132,7 +135,8 @@
           "field": "award",
           "value": "드라마 시리즈 남우주연상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "프라임타임 에미상 — 드라마 시리즈 여우주연상",
@@ -163,7 +167,8 @@
           "field": "award",
           "value": "드라마 시리즈 여우주연상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "프라임타임 에미상 — 코미디 시리즈 남우주연상",
@@ -194,7 +199,8 @@
           "field": "award",
           "value": "코미디 시리즈 남우주연상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "프라임타임 에미상 — 코미디 시리즈 여우주연상",
@@ -225,7 +231,8 @@
           "field": "award",
           "value": "코미디 시리즈 여우주연상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "프라임타임 에미상 2017–2026",
@@ -265,7 +272,8 @@
         "field": "awardYear",
         "buckets": "2026,2025,,2017",
         "label": "{start}"
-      }
+      },
+      "cacheTtlInDays": 365
     }
   ]
 }

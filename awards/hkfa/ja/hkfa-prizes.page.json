@@ -39,7 +39,8 @@
           "field": "award",
           "value": "最優秀作品賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "香港電影金像奨 — 最優秀監督賞",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "最優秀監督賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "香港電影金像奨 — 最優秀脚本賞",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "最優秀脚本賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "香港電影金像奨 — 最優秀主演男優賞",
@@ -132,7 +135,8 @@
           "field": "award",
           "value": "最優秀主演男優賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "香港電影金像奨 — 最優秀主演女優賞",
@@ -163,7 +167,8 @@
           "field": "award",
           "value": "最優秀主演女優賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "香港電影金像奨 — 最優秀助演男優賞",
@@ -194,7 +199,8 @@
           "field": "award",
           "value": "最優秀助演男優賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "香港電影金像奨 — 最優秀助演女優賞",
@@ -225,7 +231,8 @@
           "field": "award",
           "value": "最優秀助演女優賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "香港電影金像奨 — 最優秀新人賞",
@@ -256,7 +263,8 @@
           "field": "award",
           "value": "最優秀新人賞"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

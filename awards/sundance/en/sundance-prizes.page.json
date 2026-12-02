@@ -41,7 +41,8 @@
           "field": "award",
           "value": "U.S. Grand Jury Prize: Dramatic"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Sundance — U.S. Grand Jury Prize: Documentary",
@@ -72,7 +73,8 @@
           "field": "award",
           "value": "U.S. Grand Jury Prize: Documentary"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Sundance — World Cinema Grand Jury Prize: Dramatic",
@@ -103,7 +105,8 @@
           "field": "award",
           "value": "World Cinema Grand Jury Prize: Dramatic"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Sundance — World Cinema Grand Jury Prize: Documentary",
@@ -134,7 +137,8 @@
           "field": "award",
           "value": "World Cinema Grand Jury Prize: Documentary"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

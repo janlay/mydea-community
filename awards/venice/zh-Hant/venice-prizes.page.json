@@ -39,7 +39,8 @@
           "field": "award",
           "value": "金獅獎"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "威尼斯 — 銀獅獎·評審團大獎",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "銀獅獎·評審團大獎"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "威尼斯 — 銀獅獎·最佳導演",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "銀獅獎·最佳導演"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "威尼斯 — 沃爾皮杯·最佳女演員",
@@ -132,7 +135,8 @@
           "field": "award",
           "value": "沃爾皮杯·最佳女演員"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "威尼斯 — 沃爾皮杯·最佳男演員",
@@ -163,7 +167,8 @@
           "field": "award",
           "value": "沃爾皮杯·最佳男演員"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "威尼斯 — 最佳編劇獎",
@@ -194,7 +199,8 @@
           "field": "award",
           "value": "最佳編劇獎"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "威尼斯 — 評審團特別獎",
@@ -225,7 +231,8 @@
           "field": "award",
           "value": "評審團特別獎"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "威尼斯 — 馬塞洛·馬斯楚安尼獎",
@@ -256,7 +263,8 @@
           "field": "award",
           "value": "馬塞洛·馬斯楚安尼獎"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

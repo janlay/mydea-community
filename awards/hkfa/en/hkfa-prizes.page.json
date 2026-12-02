@@ -39,7 +39,8 @@
           "field": "award",
           "value": "Best Film"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Hong Kong Film Awards — Best Director",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "Best Director"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Hong Kong Film Awards — Best Screenplay",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "Best Screenplay"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Hong Kong Film Awards — Best Actor",
@@ -132,7 +135,8 @@
           "field": "award",
           "value": "Best Actor"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Hong Kong Film Awards — Best Actress",
@@ -163,7 +167,8 @@
           "field": "award",
           "value": "Best Actress"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Hong Kong Film Awards — Best Supporting Actor",
@@ -194,7 +199,8 @@
           "field": "award",
           "value": "Best Supporting Actor"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Hong Kong Film Awards — Best Supporting Actress",
@@ -225,7 +231,8 @@
           "field": "award",
           "value": "Best Supporting Actress"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Hong Kong Film Awards — Best New Performer",
@@ -256,7 +263,8 @@
           "field": "award",
           "value": "Best New Performer"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

@@ -39,7 +39,8 @@
           "field": "award",
           "value": "부산 어워드 작품상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "부산국제영화제 — 뉴 커런츠상",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "뉴 커런츠상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "부산국제영화제 — 지석상",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "지석상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "부산국제영화제 — 비프메세나상",
@@ -132,7 +135,8 @@
           "field": "award",
           "value": "비프메세나상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "부산국제영화제 — 선재상",
@@ -163,7 +167,8 @@
           "field": "award",
           "value": "선재상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

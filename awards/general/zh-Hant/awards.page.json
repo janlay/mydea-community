@@ -37,7 +37,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "carousel"
+      "layout": "carousel",
+      "cacheTtlInDays": 365
     },
     {
       "title": "金球獎",
@@ -71,7 +72,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     },
     {
       "title": "坎城影展",
@@ -105,7 +107,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     },
     {
       "title": "威尼斯影展",
@@ -139,7 +142,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     },
     {
       "title": "柏林影展",
@@ -173,7 +177,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     },
     {
       "title": "黃金時段艾美獎",
@@ -207,7 +212,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     },
     {
       "title": "百想藝術大賞",
@@ -241,7 +247,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     },
     {
       "title": "香港電影金像獎",
@@ -275,7 +282,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     },
     {
       "title": "日舞影展",
@@ -309,7 +317,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     }
   ]
 }

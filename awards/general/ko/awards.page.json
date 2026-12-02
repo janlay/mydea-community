@@ -37,7 +37,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "carousel"
+      "layout": "carousel",
+      "cacheTtlInDays": 365
     },
     {
       "title": "골든 글로브상",
@@ -71,7 +72,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     },
     {
       "title": "칸 영화제",
@@ -105,7 +107,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     },
     {
       "title": "베니스 국제 영화제",
@@ -139,7 +142,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     },
     {
       "title": "프라임타임 에미상",
@@ -173,7 +177,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     },
     {
       "title": "백상예술대상",
@@ -207,7 +212,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     },
     {
       "title": "홍콩 영화 금상장",
@@ -241,7 +247,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     },
     {
       "title": "선댄스 영화제",
@@ -275,7 +282,8 @@
         }
       ],
       "filterMatchMode": "any",
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 365
     }
   ]
 }

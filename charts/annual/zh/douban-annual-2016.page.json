@@ -32,7 +32,8 @@
           "name": "annual_category",
           "value": "评分最高华语电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高外语电影",
@@ -55,7 +56,8 @@
           "name": "annual_category",
           "value": "评分最高外语电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "冷门佳片",
@@ -78,7 +80,8 @@
           "name": "annual_category",
           "value": "冷门佳片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高日本电影",
@@ -101,7 +104,8 @@
           "name": "annual_category",
           "value": "评分最高日本电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高韩国电影",
@@ -124,7 +128,8 @@
           "name": "annual_category",
           "value": "评分最高韩国电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高欧洲电影",
@@ -147,7 +152,8 @@
           "name": "annual_category",
           "value": "评分最高欧洲电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高喜剧片",
@@ -170,7 +176,8 @@
           "name": "annual_category",
           "value": "评分最高喜剧片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高爱情片",
@@ -193,7 +200,8 @@
           "name": "annual_category",
           "value": "评分最高爱情片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高恐怖片",
@@ -216,7 +224,8 @@
           "name": "annual_category",
           "value": "评分最高恐怖片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高科幻/动作片",
@@ -239,7 +248,8 @@
           "name": "annual_category",
           "value": "评分最高科幻/动作片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高动画片",
@@ -262,7 +272,8 @@
           "name": "annual_category",
           "value": "评分最高动画片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高纪录片",
@@ -285,7 +296,8 @@
           "name": "annual_category",
           "value": "评分最高纪录片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高短片",
@@ -308,7 +320,8 @@
           "name": "annual_category",
           "value": "评分最高短片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "LGBT电影",
@@ -331,7 +344,8 @@
           "name": "annual_category",
           "value": "LGBT电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "最受关注院线电影",
@@ -354,7 +368,8 @@
           "name": "annual_category",
           "value": "最受关注院线电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "最受关注非院线电影",
@@ -377,7 +392,8 @@
           "name": "annual_category",
           "value": "最受关注非院线电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "大陆独立佳作",
@@ -400,7 +416,8 @@
           "name": "annual_category",
           "value": "大陆独立佳作"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "北美颁奖季热门佳片",
@@ -423,7 +440,8 @@
           "name": "annual_category",
           "value": "北美颁奖季热门佳片"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "上映10周年电影",
@@ -446,7 +464,8 @@
           "name": "annual_category",
           "value": "上映10周年电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "上映20周年电影",
@@ -469,7 +488,8 @@
           "name": "annual_category",
           "value": "上映20周年电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "上映30周年电影",
@@ -492,7 +512,8 @@
           "name": "annual_category",
           "value": "上映30周年电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "上映40周年电影",
@@ -515,7 +536,8 @@
           "name": "annual_category",
           "value": "上映40周年电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "上映50周年电影",
@@ -538,7 +560,8 @@
           "name": "annual_category",
           "value": "上映50周年电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "1月最热门电影",
@@ -561,7 +584,8 @@
           "name": "annual_category",
           "value": "1月最热门电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "2月最热门电影",
@@ -584,7 +608,8 @@
           "name": "annual_category",
           "value": "2月最热门电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "3月最热门电影",
@@ -607,7 +632,8 @@
           "name": "annual_category",
           "value": "3月最热门电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "4月最热门电影",
@@ -630,7 +656,8 @@
           "name": "annual_category",
           "value": "4月最热门电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "5月最热门电影",
@@ -653,7 +680,8 @@
           "name": "annual_category",
           "value": "5月最热门电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "6月最热门电影",
@@ -676,7 +704,8 @@
           "name": "annual_category",
           "value": "6月最热门电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "7月最热门电影",
@@ -699,7 +728,8 @@
           "name": "annual_category",
           "value": "7月最热门电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "8月最热门电影",
@@ -722,7 +752,8 @@
           "name": "annual_category",
           "value": "8月最热门电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "9月最热门电影",
@@ -745,7 +776,8 @@
           "name": "annual_category",
           "value": "9月最热门电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "10月最热门电影",
@@ -768,7 +800,8 @@
           "name": "annual_category",
           "value": "10月最热门电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "11月最热门电影",
@@ -791,7 +824,8 @@
           "name": "annual_category",
           "value": "11月最热门电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "12月最热门电影",
@@ -814,7 +848,8 @@
           "name": "annual_category",
           "value": "12月最热门电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "最值得期待华语电影",
@@ -837,7 +872,8 @@
           "name": "annual_category",
           "value": "最值得期待华语电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "最值得期待外语电影",
@@ -860,7 +896,8 @@
           "name": "annual_category",
           "value": "最值得期待外语电影"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高大陆电视剧",
@@ -883,7 +920,8 @@
           "name": "annual_category",
           "value": "评分最高大陆电视剧"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高英美剧(新剧)",
@@ -906,7 +944,8 @@
           "name": "annual_category",
           "value": "评分最高英美剧(新剧)"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高英美剧(非新剧)",
@@ -929,7 +968,8 @@
           "name": "annual_category",
           "value": "评分最高英美剧(非新剧)"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高日剧",
@@ -952,7 +992,8 @@
           "name": "annual_category",
           "value": "评分最高日剧"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高韩剧",
@@ -975,7 +1016,8 @@
           "name": "annual_category",
           "value": "评分最高韩剧"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高其他地区剧集",
@@ -998,7 +1040,8 @@
           "name": "annual_category",
           "value": "评分最高其他地区剧集"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高动画剧集",
@@ -1021,7 +1064,8 @@
           "name": "annual_category",
           "value": "评分最高动画剧集"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "评分最高纪录剧集",
@@ -1044,7 +1088,8 @@
           "name": "annual_category",
           "value": "评分最高纪录剧集"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "开播10周年剧集",
@@ -1067,7 +1112,8 @@
           "name": "annual_category",
           "value": "开播10周年剧集"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "开播20周年剧集",
@@ -1090,7 +1136,8 @@
           "name": "annual_category",
           "value": "开播20周年剧集"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "开播30周年剧集",
@@ -1113,7 +1160,8 @@
           "name": "annual_category",
           "value": "开播30周年剧集"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "最受关注大陆电视综艺",
@@ -1136,7 +1184,8 @@
           "name": "annual_category",
           "value": "最受关注大陆电视综艺"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "最受关注大陆网络综艺",
@@ -1159,7 +1208,8 @@
           "name": "annual_category",
           "value": "最受关注大陆网络综艺"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

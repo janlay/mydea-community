@@ -39,7 +39,8 @@
       "bindings": [
         "Title with Year",
         "ranking"
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "年別（2017–2025）",
@@ -82,7 +83,8 @@
         "field": "listYear",
         "buckets": "2025,2024,,2017",
         "label": "{start}"
-      }
+      },
+      "cacheTtlInDays": 365
     }
   ]
 }

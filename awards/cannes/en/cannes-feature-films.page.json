@@ -41,7 +41,8 @@
           "field": "award",
           "value": "Palme d'Or"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Cannes — Grand Prix",
@@ -72,7 +73,8 @@
           "field": "award",
           "value": "Grand Prix"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Cannes — Jury Prize",
@@ -103,7 +105,8 @@
           "field": "award",
           "value": "Jury Prize"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Cannes — Best Director",
@@ -134,7 +137,8 @@
           "field": "award",
           "value": "Best Director"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Cannes — Best Screenplay",
@@ -165,7 +169,8 @@
           "field": "award",
           "value": "Best Screenplay"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Cannes — Best Actress",
@@ -196,7 +201,8 @@
           "field": "award",
           "value": "Best Actress"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "Cannes — Best Actor",
@@ -227,7 +233,8 @@
           "field": "award",
           "value": "Best Actor"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }

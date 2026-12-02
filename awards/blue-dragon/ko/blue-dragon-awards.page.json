@@ -39,7 +39,8 @@
           "field": "award",
           "value": "최우수작품상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "청룡영화상 — 감독상",
@@ -70,7 +71,8 @@
           "field": "award",
           "value": "감독상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "청룡영화상 — 남우주연상",
@@ -101,7 +103,8 @@
           "field": "award",
           "value": "남우주연상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "청룡영화상 — 여우주연상",
@@ -132,7 +135,8 @@
           "field": "award",
           "value": "여우주연상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "청룡영화상 — 남우조연상",
@@ -163,7 +167,8 @@
           "field": "award",
           "value": "남우조연상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "청룡영화상 — 여우조연상",
@@ -194,7 +199,8 @@
           "field": "award",
           "value": "여우조연상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "청룡영화상 — 신인감독상",
@@ -225,7 +231,8 @@
           "field": "award",
           "value": "신인감독상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "청룡영화상 — 신인남우상",
@@ -256,7 +263,8 @@
           "field": "award",
           "value": "신인남우상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "청룡영화상 — 신인여우상",
@@ -287,7 +295,8 @@
           "field": "award",
           "value": "신인여우상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     },
     {
       "title": "청룡영화상 — 각본상",
@@ -318,7 +327,8 @@
           "field": "award",
           "value": "각본상"
         }
-      ]
+      ],
+      "cacheTtlInDays": 365
     }
   ]
 }
