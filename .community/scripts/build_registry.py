@@ -172,7 +172,7 @@ def build_extension_catalog(featured: object, metadata: object, baseline: dict, 
             permissions["uses"] = capabilities["uses"]
         permissions["capabilities"] = [key for key in capabilities if key != "uses"]
         item = {"title": meta["name"],
-                "description": extra.get("description", script["description"] or ""),
+                "description": extra.get("description", meta.get("description", "")),
                 "digest": "sha256:" + hashlib.sha256(raw).hexdigest(),
                 "path": f"extensions/{path.name}",
                 "version": meta["version"],

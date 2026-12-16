@@ -1,7 +1,7 @@
 """Read an Extension script's exports without running it.
 
 An Extension is a Mydea service script. Validation and the Registry need only its literal exports
-(`schemaVersion`, `meta`, `description`, `capabilities`) and the presence of `queries`, so this module
+(`schemaVersion`, `meta`, `capabilities`) and the presence of `queries`, so this module
 parses a JavaScript literal subset and rejects anything else.
 """
 from __future__ import annotations
@@ -139,9 +139,9 @@ def _export(text: str, name: str) -> _Reader | None:
 
 def read_extension(text: str) -> dict:
     """Return the Extension exports. A missing export is None; a non-literal export raises LiteralError."""
-    result: dict = {"schemaVersion": None, "meta": None, "description": None, "capabilities": None,
+    result: dict = {"schemaVersion": None, "meta": None, "capabilities": None,
                     "has_queries": re.search(r"^export\s+const\s+queries\s*=", text, re.M) is not None}
-    for name in ("schemaVersion", "meta", "description"):
+    for name in ("schemaVersion", "meta"):
         reader = _export(text, name)
         if reader is not None:
             result[name] = reader.value()

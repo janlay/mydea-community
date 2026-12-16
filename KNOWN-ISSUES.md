@@ -10,6 +10,5 @@
   transliteration and punctuation). The merge folded those pairs with fuzzy matching; every
   original List still reproduces exactly from the pool, but new contributions should keep one
   spelling per record.
-- The Mydea app cannot install Extensions yet: it has no `mydea://import/extension/` route and no user
-  module store. The site hides the Extensions tab inside the app until the app opts in via
-  `window.__mydea.tabs`.
+- Released Mydea apps cannot install Extensions yet. The app has the `mydea://import/extension/`
+  route and the user module store, but that version has not shipped. Remove this entry when it ships.

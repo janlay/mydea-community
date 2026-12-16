@@ -38,12 +38,12 @@ SHARED_DIRS = {"themes", "extensions"}
 EXTENSIONS = ROOT / "extensions"
 EXTENSION_SCRIPT = re.compile(r"^([a-z0-9][a-z0-9-]*)\.extension\.js$")
 EXTENSION_ICON = re.compile(r"^([a-z0-9][a-z0-9-]*)\.png$")
-EXTENSION_META_KEYS = {"id", "version", "name", "title", "description", "icon", "author", "url", "updateURL",
+EXTENSION_META_KEYS = {"id", "version", "name", "title", "description", "icon", "author", "url",
                        "concurrentRequests", "domains", "requiresMetadataCompletion", "requiresCredential",
                        "playsInBackground", "designatedLanguage"}
 # Service identifiers of the app's built-in scripts (source.rs::BUILTINS) and its other providers.
 RESERVED_SERVICE_IDS = {"tmdb", "imdb", "trakt", "letterboxd", "rottentomatoes", "mdblist", "mdblistsimulated",
-                        "nuvio", "douban", "tvdb", "hackertube", "youtube", "mydea", "library", "plex", "emby",
+                        "nuvio", "douban", "tvdb", "mydea", "library", "plex", "emby",
                         "jellyfin", "arr", "catalog"}
 SUPPORTED_SCHEMA_VERSIONS = {1}
 CAPABILITY_KEYS = {"query", "search", "lookup", "metadata", "account", "activity", "subtitles", "uses"}
@@ -161,8 +161,8 @@ def check_extension(path: Path, node: str | None) -> int:
         problem(f"export schemaVersion must be one of {sorted(SUPPORTED_SCHEMA_VERSIONS)}; {REEXPORT}")
     if not script["has_queries"]:
         problem(f"missing export queries; {REEXPORT}")
-    if script["description"] is not None and not isinstance(script["description"], str):
-        problem("export description must be a string")
+    if not isinstance((script["meta"] or {}).get("description", ""), str):
+        problem("field meta.description must be a string")
     capabilities = script["capabilities"]
     if capabilities is None:
         problem(f"missing export capabilities; {REEXPORT}")
@@ -185,8 +185,8 @@ def check_extension(path: Path, node: str | None) -> int:
     for key in ("name", "author"):
         if not isinstance(meta.get(key), str) or not meta[key].strip():
             problem(f"field meta.{key} must be a non-empty string")
-    if not isinstance(meta.get("version"), str) or not re.fullmatch(r"[0-9]+", meta["version"]):
-        problem("field meta.version must be a string of digits")
+    if not isinstance(meta.get("version"), str) or not re.fullmatch(r"[0-9]+(\.[0-9]+)*", meta["version"]):
+        problem("field meta.version must be digits, optionally in dot-separated parts")
     domains = meta.get("domains")
     if not isinstance(domains, list) or not domains or not all(
             isinstance(domain, str) and HOST.fullmatch(domain) for domain in domains):
@@ -194,8 +194,6 @@ def check_extension(path: Path, node: str | None) -> int:
     if "url" in meta and not (isinstance(meta["url"], str) and urlparse(meta["url"]).scheme == "https"
                               and urlparse(meta["url"]).netloc):
         problem("field meta.url must be an https URL")
-    if "updateURL" in meta and meta["updateURL"] != f"{RAW_BASE}extensions/{identifier}.extension.js":
-        problem(f"field meta.updateURL must be {RAW_BASE}extensions/{identifier}.extension.js")
     if "icon" in meta:
         icon = meta["icon"]
         if not (isinstance(icon, str) and (BUILTIN_ICON.fullmatch(icon) or (
@@ -204,7 +202,8 @@ def check_extension(path: Path, node: str | None) -> int:
     for key in ("requiresMetadataCompletion", "requiresCredential"):
         if meta.get(key) is not None and not isinstance(meta[key], bool):
             problem(f"field meta.{key} must be true, false, or null")
-    if meta.get("playsInBackground", False) is not False:
+    # Only youtube has a playback adapter in the app; it ignores the field of any other script.
+    if meta.get("playsInBackground", False) not in ((True, False) if identifier == "youtube" else (False,)):
         problem("field meta.playsInBackground must be false when present")
     if "concurrentRequests" in meta and not (type(meta["concurrentRequests"]) is int
                                              and 1 <= meta["concurrentRequests"] <= 60):
