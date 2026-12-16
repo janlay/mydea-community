@@ -1,21 +1,21 @@
 export const schemaVersion = 1;
 export const meta = {
-  description: "How YouTube channel and playlist browsing works",
+  description: "Search YouTube and follow your subscriptions, channels, and playlists.",
   version: "1",
   id: "youtube",
   name: "YouTube",
   author: "Mydea",
-  url: "https://www.youtube.com/",
-  icon: "builtin:youtube",
+  url: "https://www.youtube.com",
+  icon: "http://youtube.com",
   designatedLanguage: "en-US",
   domains: ["www.youtube.com", "i.ytimg.com", "i2.ytimg.com"],
-  // 普通 YouTube 视频不是 Movie / TV Show，不走 TMDB 身份补全。
+  // Regular YouTube videos are not movies or TV shows, so skip metadata identification.
   requiresMetadataCompletion: false,
   playsInBackground: true,
 };
 
-// 网页登录（ARCH-script-runtime §5）：已登录 Google 时 `passive` 直接跳回 YouTube。
-// cookie 进账号 jar，只有 `account: true` 的请求带这份身份。
+// Web sign-in: when already signed in to Google, `passive` redirects straight back to YouTube.
+// Only requests with `account: true` carry the signed-in cookies.
 export const signIn = {
   url:
     "https://accounts.google.com/ServiceLogin?service=youtube&passive=true&continue=" +
@@ -41,7 +41,7 @@ export const config = [
 ];
 
 const paramPool = {
-  // 订阅源：频道（链接可带标签页）、`@handle`、频道 ID、`/c/` 与 `/user/` 地址，或播放列表。
+  // Sources: a channel (the link may include a tab), `@handle`, channel ID, `/c/` or `/user/` URL, or a playlist.
   subscription: {
     title: "Subscription",
     type: "input",
@@ -51,7 +51,7 @@ const paramPool = {
     paste: true,
     lookup: "subscriptionName",
   },
-  // 从登录用户的订阅频道 / 自己的播放列表里挑一个，选中项的 ID 填进 subscription。
+  // Pick from the subscribed channels or own playlists; the selected ID goes into subscription.
   channel_shortcut: {
     title: "Subscriptions",
     icon: "person.2",
@@ -80,14 +80,14 @@ const paramPool = {
   },
   exclude_streams: { title: "Excludes streams", type: "boolean", defaultValue: false },
   hide_members_only: { title: "Hide Member Only", type: "boolean", defaultValue: true },
-  // 仅音频（PRD-youtube「仅音频」）：脚本不读取它。
+  // Audio only: the script does not read this.
   audio_only: {
     title: "Open to Listen",
     description: "Start playback in audio mode; you can switch to video at any time during playback.",
     type: "boolean",
     defaultValue: false,
   },
-  // 只有订阅查询使用。
+  // Used by the subscription query only.
   removePattern: {
     title: "Remove from Title",
     description: "Case-insensitive Regular Expression. Every match is removed from the video titles.",
@@ -102,7 +102,7 @@ function youtubeParams() {
   });
 }
 
-// 过滤字段 = 查询函数产出的扁平源键（native 在映射前读源字段）。ID 类不声明。
+// Filter fields are the flat source keys returned by the query functions. ID fields are not declared.
 const FILTERS = [
   { key: "title", title: "Title", type: "text" },
   { key: "channelTitle", title: "Channel", type: "text" },
@@ -113,8 +113,7 @@ const FILTERS = [
     description: "Approximate: YouTube gives a relative time on these pages",
   },
   { key: "duration", title: "Duration (sec)", type: "number" },
-  // The channel or playlist input of the collection that gave the row. An offline download
-  // keeps it: when no collection uses the input, the download goes (ARCH-offline §2 item 7).
+  // The channel or playlist input of the collection that gave the row.
   { key: "sourceInput", title: "Source", type: "text" },
 ];
 
@@ -122,10 +121,10 @@ function youtubeQuery(query) {
   return Object.assign({ isPrivate: true, resultType: "youtube", map: "map", filters: FILTERS }, query);
 }
 
-// 登录用户自己的列表：没登录时报错说明，而不是给一个空列表（见 ownListRows）。
-function ownListQuery(name, ownList, title, symbol) {
+// The signed-in user's own lists: report an error when signed out instead of returning an empty list.
+function ownListQuery(name, ownList, title, icon) {
   return youtubeQuery({
-    function: name, ownList: ownList, requiresCredential: true, title: title, cacheTtlInDays: 0, symbol: symbol,
+    function: name, ownList: ownList, requiresCredential: true, title: title, cacheTtlInDays: 0, icon: icon,
     params: youtubeParams("hide_members_only", "audio_only", "page", "page_size"),
   });
 }
@@ -134,17 +133,17 @@ export const queries = [
   youtubeQuery({
     function: "search",
     title: "Search",
-    symbol: "magnifyingglass",
+    icon: "magnifyingglass",
     params: [{ name: "query", title: "Query", type: "input", required: true }].concat(youtubeParams("page_size", "audio_only")),
   }),
   youtubeQuery({
     function: "subscription",
     title: "Subscription",
     cacheTtlInDays: 0,
-    symbol: "person.crop.rectangle.stack",
+    icon: "person.crop.rectangle.stack",
     params: youtubeParams("channel_shortcut", "playlist_shortcut", "subscription", "sort_by", "exclude_streams", "hide_members_only", "audio_only", "removePattern", "page", "page_size"),
     preserveOrder: true,
-    // `$channel.title` / `$channel.icon`：选中订阅源时随 ID 一起写入。
+    // `$channel.title` / `$channel.icon`: written together with the ID when a source is selected.
     variables: [{ name: "channel", title: "Channel", param: "subscription" }],
     defaultTitle: "$channel.title",
   }),
@@ -159,7 +158,7 @@ export async function subscription(params) {
   return removeTitlePattern(await subscriptionPage(p), p.removePattern);
 }
 
-// 删除标题中匹配 removePattern 的片段；清空后保留原标题。
+// Remove the title parts that match removePattern; keep the original title if nothing is left.
 function removeTitlePattern(rows, pattern) {
   var text = _mydea.text(pattern);
   if (!text) return rows;
@@ -320,7 +319,7 @@ function isBrowsePage(data) {
 }
 
 async function subscriptionSourceRows(source, sort, start, end, params, needsFacts) {
-  // 带账号时 YouTube 偶尔给一个只有 responseContext 的空壳页（重取也一样）：退回匿名读取。
+  // With an account, YouTube sometimes returns an empty page that has only responseContext: read anonymously.
   var html = await youtubePage(source.url, PARSE_LANGUAGE, true, false, true);
   var data = parseInitialData(html);
   if (!data || !data.contents) data = parseInitialData(html = await youtubePage(source.url, PARSE_LANGUAGE, false, false, true));
@@ -331,8 +330,8 @@ async function subscriptionSourceRows(source, sort, start, end, params, needsFac
   var owner = pageOwnerTitle(data), ownerId = source.playlist ? "" : pageChannelId(data), currentToken = "";
   // The Streams tab has no reliable Latest sort chip. Sort its rows by the video's exact
   // publish date below instead of trying to apply a Videos-tab chip to the Streams page.
-  var nativeSort = sort !== "latest" || !/\/streams\/?$/i.test(source.url);
-  if (!source.playlist && sort !== "default" && nativeSort) {
+  var useSortChip = sort !== "latest" || !/\/streams\/?$/i.test(source.url);
+  if (!source.playlist && sort !== "default" && useSortChip) {
     var chip = subscriptionSortToken(data, sort);
     if (!chip) {
       // A signed-in account can override hl=en; the anonymous page gives English chip labels.
@@ -379,8 +378,7 @@ async function subscriptionSourceRows(source, sort, start, end, params, needsFac
   return end === null ? collected : collected.slice(start, end);
 }
 
-// Fetch only missing facts, through the native parallel queue. Promise.all around
-// individual bridge calls is still serial; a small POST batch makes real parallel requests.
+// Fetch only missing facts. A small POST batch makes the requests run in parallel.
 async function subscriptionVideoFacts(rows, sort) {
   var missing = [], resolved = [];
   function valid(facts) {
@@ -438,7 +436,7 @@ function channelInputs(value) {
   }).filter(Boolean);
 }
 
-// 登录用户的页面及其 browse 续页（最多 20 次）。没登录返回 null，由界面提示登录。
+// A signed-in page and its browse continuations (at most 20). Returns null when signed out.
 async function accountPages(url) {
   var html = await youtubePage(url, PARSE_LANGUAGE, true);
   if (html.indexOf('"LOGGED_IN":true') < 0) return null;
@@ -454,7 +452,7 @@ async function accountPages(url) {
   return pages;
 }
 
-// 登录用户订阅的频道（`lookup`）：订阅管理页的 `channelRenderer`，按名称排序。
+// Subscribed channels (`lookup`): `channelRenderer` items of the subscription page, sorted by name.
 export async function subscriptions() {
   var pages = await accountPages("https://www.youtube.com/feed/channels");
   if (!pages) return [];
@@ -487,14 +485,14 @@ function subscriptionRows(root) {
   return rows;
 }
 
-// 登录用户自己的播放列表（`lookup`），保持页面顺序。
+// The user's own playlists (`lookup`), in page order.
 export async function myPlaylists() {
   var pages = await accountPages("https://www.youtube.com/feed/playlists");
   return pages ? playlistRows(pages) : [];
 }
 
-// 频道公开信息（`lookup`）：读取频道导航与公开播放列表。
-// `subtitle` 是导航标签列表；播放列表行的 `subtitle` 是视频数。
+// Public channel information (`lookup`): the channel navigation and public playlists.
+// `subtitle` is the list of tabs; for a playlist row, `subtitle` is the video count.
 export async function channelPlaylists(request) {
   var channel = await resolveChannel(_mydea.text((request || {}).keyword).trim());
   if (!channel.path) return [];
@@ -586,7 +584,7 @@ async function channelForYouRows(input, resolvedChannel, channelTitle) {
   return rows;
 }
 
-// 页面里的播放列表卡片，按出现顺序去重。
+// Playlist cards on the page, deduplicated in order of appearance.
 function playlistRows(data) {
   var rows = [], seen = {};
   walk(data, function (node) {
@@ -610,9 +608,9 @@ function playlistRows(data) {
   return rows;
 }
 
-// 手填的订阅源没有名称与头像（`$channel.title` / `$channel.icon`）：编辑器在编辑结束时按输入值调
-// 这个 `lookup`。名称取原语言那份（见 `TITLE_LANGUAGE`）。多个源时名称用 ", " 连起来、头像取第一个
-// 源的；有一个查不出名称就不给。播放列表带账号读，否则私有列表读不到。
+// A typed source has no name or avatar (`$channel.title` / `$channel.icon`), so this `lookup` resolves them.
+// The name is in the original language (see `TITLE_LANGUAGE`). Multiple sources: names are joined with ", " and
+// the first avatar is used; if any name is missing, return none. Playlists are read with the account for private ones.
 export async function subscriptionName(request) {
   var input = _mydea.text((request || {}).keyword).trim();
   var sources = await Promise.all(channelInputs(input).map(async function (part) {
@@ -646,14 +644,14 @@ function avatarURL(thumbnails) {
   return image ? image.replace(/^\/\//, "https://") : undefined;
 }
 
-// 频道标签页是 URL 的最后一段。去掉标签页后按频道输入解析；只有 videos / shorts / streams 列视频，其余读 `videos`。
+// The channel tab is the last URL segment. Only videos / shorts / streams list videos; others read `videos`.
 var CHANNEL_TABS = /\/(videos|shorts|streams|playlists|community|channels|featured|releases|podcasts|store|about)$/i;
 
 async function resolveSource(input) {
   var raw = _mydea.text(input).trim();
   var text = raw.replace(/[?#].*$/, "").replace(/\/+$/, "");
   var tab = CHANNEL_TABS.exec(text);
-  // 视频链接的 `v=` 在去掉查询串之前取出，交给 resolveChannel 反查频道。
+  // Take `v=` from a video link before the query string is removed, so resolveChannel can find the channel.
   var resolved = await resolveChannel(parseVideoId(raw) ? raw : tab ? text.slice(0, -tab[0].length) : text);
   if (!resolved.path) return null;
   var name = tab ? tab[1].toLowerCase() : "videos";
@@ -664,7 +662,7 @@ async function resolveSource(input) {
   };
 }
 
-// 频道输入可以是频道链接、`@handle`、频道 ID，或者该频道任意一个视频的链接（观看页带着频道 ID）。
+// A channel input is a channel link, `@handle`, channel ID, or a link to any video of the channel.
 async function resolveChannel(input) {
   var direct = channelPath(input);
   if (direct) return { path: direct, channelId: parseChannelId(input) };
@@ -679,7 +677,7 @@ async function resolveChannel(input) {
   return { path: "/channel/" + channelId, channelId: channelId };
 }
 
-// watch 链接、短链、embed、Shorts 与裸 11 位 id（与 native 侧 `YouTubePlayerHost.videoId` 同口径）。
+// Watch links, short links, embed, Shorts and bare 11-character IDs.
 function parseVideoId(value) {
   var text = _mydea.text(value).trim();
   if (/^[\w-]{11}$/.test(text)) return text;
@@ -689,8 +687,8 @@ function parseVideoId(value) {
   return path ? path[1] : "";
 }
 
-// 只取结果页的第一页：视频、直播（没有时长）、频道、播放列表，保持 YouTube 的结果顺序；
-// Shorts 与会员专享的视频播不了，丢掉。
+// Only the first result page: videos, live streams (no duration), channels and playlists, in YouTube order.
+// Shorts and members-only videos cannot be played and are dropped.
 export async function search(params) {
   var p = params || {};
   var query = _mydea.text(p.query).trim();
@@ -717,14 +715,14 @@ export async function watch_later(params) {
   return await ownListRows("https://www.youtube.com/playlist?list=WL", params || {}, true);
 }
 
-// 赞过的视频：YouTube 本身按点赞时间倒序，不需要反转。
+// Liked videos: YouTube already orders them by like time, newest first.
 export async function liked_videos(params) {
   return await ownListRows("https://www.youtube.com/playlist?list=LL", params || {});
 }
 
-// 登录用户自己的列表取自页面里的 `ytInitialData`：首页直接解 HTML，第二页起用页面自带的 InnerTube key 走
-// browse continuation。请求带账号身份，没登录就报错说明。`newestFirst`：新加的在末尾（Watch Later）——
-// 读完全部续页（最多 20 次）后反转，再按页切。
+// The user's own lists come from `ytInitialData`: page one from HTML, later pages from browse continuations.
+// Requests carry the account; signed out is an error. `newestFirst`: new items are at the end (Watch Later),
+// so read all continuations (at most 20), reverse, then slice by page.
 async function ownListRows(url, params, newestFirst) {
   var page = pageNumber(params), size = pageSize(params);
   var html = await youtubePage(url, PARSE_LANGUAGE, true, true);
@@ -737,7 +735,7 @@ async function ownListRows(url, params, newestFirst) {
   var data = parseInitialData(html);
   var rows = data ? lockupRows(data) : [];
   if (!rows.length) return [];
-  // 条目行里不带频道名时按页面所有者补齐。
+  // Fill in the page owner when a row has no channel name.
   var owner = pageOwnerTitle(data);
   fillOwner(rows, owner);
 
@@ -759,7 +757,7 @@ async function ownListRows(url, params, newestFirst) {
       if (!next) throw new Error("Could not load the next YouTube page.");
       var known = dedupeByVideoId(rows).length;
       rows = rows.concat(fillOwner(lockupRows(next), owner));
-      // 续页只重复已有视频时停下：删掉历史条目后分页会错位，每页都带新 token，不停就一直翻下去。
+      // Stop when a page only repeats known videos: deleting history entries shifts paging and never ends.
       if (dedupeByVideoId(rows).length === known) break;
       token = continuationToken(next);
     }
@@ -772,14 +770,14 @@ async function ownListRows(url, params, newestFirst) {
   return rows;
 }
 
-// 解析用英文页面：相对时间与播放量只按英文认。显式给 `hl`，否则登录账号的界面语言会盖过来。
+// Parse English pages: relative times and view counts are only recognized in English. Set `hl` explicitly.
 var PARSE_LANGUAGE = "en";
-// 取原始标题用的界面语言。YouTube 按界面语言给译名或机翻标题；祖鲁语几乎没有上传者译名，也不机翻，
-// 实测给的都是原始标题。这一份不带账号：登录后 `hl` 与 Accept-Language 都不起作用（实测）。
+// UI language for original titles. YouTube translates titles per UI language; Zulu has almost no translations,
+// so it returns original titles. No account here: when signed in, `hl` and Accept-Language have no effect.
 var TITLE_LANGUAGE = "zu";
 
-// 当前账号：桌面版账号切换器的接口。没登录时拿到的不是 JSON。多账号取选中的那个；名字依次退到
-// Google 账号头与频道 handle。
+// Current account: the desktop account switcher endpoint (not JSON when signed out). Use the selected account;
+// the name falls back to the Google account header, then the channel handle.
 export async function getAccount() {
   var membership = youtubePage("https://www.youtube.com/paid_memberships", PARSE_LANGUAGE, true, true)
     .then(parseMembership).catch(function () { return ""; });
@@ -814,14 +812,14 @@ export async function getAccount() {
   };
 }
 
-// 服务页账号行的计数：稍后观看列表头部的视频数。读不出数量时抛错，交给核心报告。
+// Count for the account row: the number of videos in Watch Later. Throw if it cannot be read.
 export async function getAccountStats() {
   var count = parseWatchLaterCount(await youtubePage("https://www.youtube.com/playlist?list=WL", PARSE_LANGUAGE, true, true));
   if (!count) throw new Error("The Watch Later count is not on the page.");
   return { stats: [{ key: "watchLater", value: Number(count) }] };
 }
 
-// 先找 `playlistHeaderRenderer.numVideosText`，再退到任意「N videos」文案（头部 stats / byline）。
+// Try `playlistHeaderRenderer.numVideosText`, then any "N videos" text (header stats / byline).
 function parseWatchLaterCount(html) {
   var data = parseInitialData(html);
   if (!data) return "";
@@ -832,13 +830,13 @@ function parseWatchLaterCount(html) {
   return count.replace(/,/g, "");
 }
 
-// 会员状态：顶栏 logo 的 iconType 带 PREMIUM，或会员列表里有 YouTube Premium。读不出返回空。
+// Membership: the logo iconType has PREMIUM, or the memberships list has YouTube Premium. Empty if unknown.
 function parseMembership(html) {
   var text = JSON.stringify(parseInitialData(html));
   return /"iconType":"[A-Z_]*PREMIUM[A-Z_]*"/.test(text) || /YouTube Premium/.test(text) ? "Premium" : "";
 }
 
-// 取桌面页面 HTML。保留平台 UA；app=desktop 防止 iPhone UA 重定向到移动站。
+// Fetch desktop HTML. Keep the platform UA; app=desktop avoids a redirect to the mobile site.
 async function youtubePage(url, hl, account, requireSuccess, failOnConnectionError) {
   var response;
   try {
@@ -863,8 +861,8 @@ function youtubeConnectionFailure() {
   return error;
 }
 
-// 用同一页的匿名 hl=zu 版本按视频 ID 换上原始标题；`pageToken` 为空表示第一页。取不到时保留英文页
-// 的标题（请求失败已由 native 记日志）。
+// Replace titles by video ID with the originals from the anonymous hl=zu page; empty `pageToken` is page one.
+// If that fails, keep the titles from the English page.
 async function withOriginalTitles(rows, url, html, pageToken) {
   var data = null;
   try {
@@ -882,7 +880,7 @@ async function withOriginalTitles(rows, url, html, pageToken) {
   return rows;
 }
 
-// 账号列表本身不可匿名读取：只为原始合集缓存中没有的视频匿名读取观看页的原始标题。
+// Account lists cannot be read anonymously: read original titles from watch pages only for uncached videos.
 async function withOriginalAccountListTitles(rows, previousVideoIds) {
   if (!Array.isArray(previousVideoIds) || !previousVideoIds.length) return rows;
   var previous = {};
@@ -933,8 +931,8 @@ async function continuationPage(html, token, hl, account) {
   return isOk(response) && response.data && typeof response.data === "object" ? response.data : null;
 }
 
-// `var ytInitialData = {...};` 里的那段 JSON：按花括号配平切出来（跳过字符串里的括号），
-// 不用正则跨 1 MB 文本回溯。`_mydea.jsonFromScript` 不认字符串，标题里的括号会切错。
+// Cut the JSON out of `var ytInitialData = {...};` by matching braces (skipping braces inside strings),
+// instead of a backtracking regex. `_mydea.jsonFromScript` ignores strings and breaks on braces in titles.
 function parseInitialData(html) {
   var marker = html ? html.indexOf("ytInitialData") : -1;
   var start = marker < 0 ? -1 : html.indexOf("{", marker);
@@ -954,8 +952,8 @@ function parseInitialData(html) {
   return null;
 }
 
-// 当前的卡片模型是 `lockupViewModel`（取代了早先的 `videoRenderer`，两种都认）。
-// `withEntities`：搜索结果页还认频道与播放列表（行带 `kind`，没有 `videoId`，以 `entityId` 去重）。
+// The current card model is `lockupViewModel` (the older `videoRenderer` is also accepted).
+// `withEntities`: also accept channels and playlists (rows with `kind`, no `videoId`, deduplicated by `entityId`).
 function lockupRows(root, withEntities) {
   var rows = [], position = 0;
   function add(row) {
@@ -971,7 +969,7 @@ function lockupRows(root, withEntities) {
     if (lockup && lockup.contentType === "LOCKUP_CONTENT_TYPE_VIDEO") {
       return add(markMembersOnly(rowFromLockup(lockup, position), lockup));
     }
-    // 播放列表页（含 Watch Later）的条目。
+    // Items of a playlist page (including Watch Later).
     if (node.playlistVideoRenderer) {
       return add(markMembersOnly(rowFromPlaylistVideoRenderer(node.playlistVideoRenderer, position), node.playlistVideoRenderer));
     }
@@ -980,7 +978,7 @@ function lockupRows(root, withEntities) {
   return rows;
 }
 
-// 搜索结果里的频道（`channelRenderer`）与播放列表（`lockupViewModel`，旧写法 `playlistRenderer`）。
+// Channels (`channelRenderer`) and playlists (`lockupViewModel`, or `playlistRenderer`) in search results.
 function entityRow(node, position) {
   var channel = node.channelRenderer;
   if (channel) {
@@ -1038,12 +1036,12 @@ function entityRow(node, position) {
   return row;
 }
 
-// 封面角标「28 videos」（`PARSE_LANGUAGE` 下的英文）。
+// Thumbnail badge "28 videos" (English, `PARSE_LANGUAGE`).
 function playlistCount(image) {
   return _mydea.firstMatch(JSON.stringify(image || {}), /"text":"([\d,]+) (?:videos?|episodes?|lessons?)"/);
 }
 
-// 会员专享视频带一个徽标：新卡片是 `BADGE_MEMBERS_ONLY`，旧卡片是 `BADGE_STYLE_TYPE_MEMBERS_ONLY`。
+// Members-only badge: `BADGE_MEMBERS_ONLY` on new cards, `BADGE_STYLE_TYPE_MEMBERS_ONLY` on old ones.
 function markMembersOnly(row, node) {
   if (row && /"(BADGE_MEMBERS_ONLY|BADGE_STYLE_TYPE_MEMBERS_ONLY)"/.test(JSON.stringify(node))) {
     row.membersOnly = true;
@@ -1082,7 +1080,7 @@ function rowFromLockup(lockup, position) {
   };
 }
 
-// 播放列表页的条目：时长给秒数，相对时间在 `videoInfo` 里（"1.2M views • 2 years ago"）。
+// Playlist items: duration in seconds; relative time is in `videoInfo` ("1.2M views • 2 years ago").
 function rowFromPlaylistVideoRenderer(renderer, position) {
   var videoId = _mydea.text(renderer.videoId);
   var title = label(renderer.title);
@@ -1104,7 +1102,7 @@ function rowFromPlaylistVideoRenderer(renderer, position) {
   };
 }
 
-// 旧卡片模型，保留以免一改版两头都断。
+// Old card model, kept as a fallback.
 function rowFromVideoRenderer(renderer, position) {
   var videoId = _mydea.text(renderer.videoId);
   var title = label(renderer.title);
@@ -1124,7 +1122,7 @@ function rowFromVideoRenderer(renderer, position) {
   };
 }
 
-// 页面所有者（频道页的频道名 / 播放列表页的列表作者）：`pageHeaderViewModel` 或旧的 `c4TabbedHeaderRenderer`。
+// Page owner (channel name or playlist author): `pageHeaderViewModel` or the old `c4TabbedHeaderRenderer`.
 function pageOwnerTitle(root) {
   var title = "";
   walk(root, function (node) {
@@ -1136,7 +1134,7 @@ function pageOwnerTitle(root) {
   return title;
 }
 
-// 补上整页共用的频道名与频道 ID。
+// Fill in the channel name and ID shared by the whole page.
 function fillOwner(rows, owner, ownerId) {
   rows.forEach(function (row) {
     if (owner && !row.channelTitle) row.channelTitle = owner;
@@ -1145,7 +1143,7 @@ function fillOwner(rows, owner, ownerId) {
   return rows;
 }
 
-// 频道名不是播放量、相对时间或时长；按形状排除掉，剩下的第一个才当频道名。
+// A channel name is not a view count, relative time or duration; the first remaining part is the name.
 function isChannelNamePart(text) {
   return !/ago$/i.test(text) && !/^[\d.,]+\s*[KMB]?(\s*views?)?$/i.test(text) && !/^\d+(:\d+)+$/.test(text);
 }
@@ -1165,7 +1163,7 @@ function pageChannelId(root) {
   return /^UC[\w-]{20,}$/.test(id) ? id : "";
 }
 
-// 频道名是第一个像名字的 part；相对时间是唯一带 "ago" 的 part（取 accessibilityLabel 的完整写法）。
+// The channel name is the first name-like part; relative time is the only part with "ago".
 function metadataParts(metadata) {
   var result = { channelTitle: "", channelId: "", publishedText: "" };
   ((((metadata.metadata || {}).contentMetadataViewModel || {}).metadataRows) || []).forEach(function (row) {
@@ -1201,8 +1199,8 @@ function durationSeconds(text) {
   }, 0);
 }
 
-// 频道页与列表页只给相对时间（"2 weeks ago" 或 "2w ago"）。卡片与 Filter 要日期，故倒推一个近似的
-// 时刻（带时间，「3 hours ago」才不会变成「今天」）；排序仍以页面顺序为准。`mo` 先于 `m` 判断。
+// Channel and list pages give only relative times. Cards and filters need dates, so derive an approximate
+// time (with clock time, so "3 hours ago" stays accurate). Page order still decides sorting. Match `mo` before `m`.
 function approximateDate(text) {
   var match = _mydea.text(text).toLowerCase().match(/(\d+)\s*([a-z]+)/);
   if (!match) return "";
@@ -1238,13 +1236,13 @@ function runsText(runs) {
   return (Array.isArray(runs) ? runs : []).map(function (run) { return _mydea.text(run.text); }).join("");
 }
 
-// 纯文本或 `{simpleText}` / `{runs}` 形式的文字。
+// Plain text or `{simpleText}` / `{runs}` text.
 function label(value) {
   if (typeof value === "string") return value;
   return _mydea.text((value || {}).simpleText) || runsText((value || {}).runs);
 }
 
-// 缩略图上那条红色进度：登录用户自己的列表才有，是账号在所有设备上的观看进度。
+// The red progress bar on thumbnails: the account's watch progress, only on the user's own lists.
 function firstNumber(root, key) {
   var value = null;
   walk(root, function (node) {
@@ -1288,7 +1286,7 @@ function dedupeByVideoId(rows) {
   });
 }
 
-// native 在源字段上过滤后对存活行调用此映射（见 query 的 map 声明）。
+// Maps a source row to a card (see `map` in the query).
 export function map(rows) {
   return (Array.isArray(rows) ? rows : []).filter(function(row) { return !row._hideMemberOnly; }).map(function(row) {
     var item = row.entityId ? entityItem(row) : _mydea.youtubeItem(row);
@@ -1305,7 +1303,7 @@ export function map(rows) {
   }).filter(function (item) { return item !== null && item !== undefined; });
 }
 
-// 频道与播放列表的卡片：没有 `videoUrl`，不能直接起播。
+// Channel and playlist cards have no `videoUrl` and cannot be played directly.
 function entityItem(row) {
   return _mydea.mediaItem({
     id: row.entityId,
@@ -1318,8 +1316,8 @@ function entityItem(row) {
   });
 }
 
-// 频道页路径：`@handle`（handle 里也可能有点号）、`UC…` 频道 ID 与旧式 `/c/`、`/user/`。
-// 其余带协议、带斜杠的一律认不出，交给上层提示，否则会拼出 `/@https://youtu.be/xxx` 这种路径。
+// Channel paths: `@handle` (may contain dots), `UC…` channel ID, and legacy `/c/`, `/user/`.
+// Other inputs with a protocol or slash are rejected, to avoid paths like `/@https://youtu.be/xxx`.
 function channelPath(value) {
   var text = _mydea.text(value).trim().replace(/\/+$/, "");
   if (!text) return "";
@@ -1330,14 +1328,14 @@ function channelPath(value) {
   return match ? "/" + match : "";
 }
 
-// feed 只认 channel_id：解不出就返回空串。
+// The feed accepts channel_id only; return an empty string if it cannot be resolved.
 function parseChannelId(value) {
   var text = _mydea.text(value).trim().replace(/\/+$/, "");
   if (/^[\w-]+$/.test(text)) return text;
   return _mydea.firstMatch(text, /youtube\.com\/channel\/(UC[\w-]+)/i);
 }
 
-// 播放列表：`list=` 链接，或播放列表前缀的 ID（`WL` 为稍后观看）。频道 ID 以 `UC` 开头，不在这里认。
+// Playlist: a `list=` link or a playlist-prefixed ID (`WL` is Watch Later). `UC` channel IDs are not matched.
 function parsePlaylistId(value) {
   var text = _mydea.text(value).trim().replace(/\/+$/, "");
   var match = _mydea.firstMatch(text, /[?&]list=([\w-]+)/i);
@@ -1353,7 +1351,7 @@ function enc(value) {
   return encodeURIComponent(_mydea.text(value));
 }
 
-// Service contract, schemaVersion 1 (ARCH-service-contract §3.2): what the core may ask this module for.
+// Service contract, schemaVersion 1.
 export const capabilities = {
   query: true,
   search: { query: "search", type: "youtube" },

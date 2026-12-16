@@ -9,6 +9,8 @@ import os
 import re
 import subprocess
 import urllib.request
+from html.parser import HTMLParser
+from urllib.parse import urljoin
 from pathlib import Path
 
 from extension_meta import read_extension
@@ -16,7 +18,41 @@ from extension_meta import read_extension
 ROOT = Path(__file__).resolve().parents[2]
 KINDS = {"pages": "page", "lists": "list", "themes": "theme", "extensions": "extension"}
 # Shared directories hold language-independent resources, stored flat instead of by collection.
+RAW_BASE = "https://raw.githubusercontent.com/janlay/mydea-community/main/"
 SHARED_DIRS = {"themes", "extensions"}
+
+
+class _IconLinks(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.base = None
+        self.links: list[tuple[bool, int, str]] = []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "base" and a.get("href") and self.base is None:
+            self.base = a["href"]
+        elif tag == "link" and a.get("href") and {"icon", "apple-touch-icon"} & set((a.get("rel") or "").lower().split()):
+            size = max([int(n) for n in re.findall(r"\d+(?=x)", a.get("sizes") or "")] or [0])
+            svg = "svg" in (a.get("type") or "").lower() or bool(re.search(r"\.svg(?:[?#]|$)", a["href"], re.I))
+            self.links.append((svg, size, a["href"]))
+
+
+def resolve_icon(url: str) -> str | None:
+    """Follow redirects. An image URL is kept as its final URL; for an HTML page take its icon, SVG first."""
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "mydea-community-registry"}), timeout=15) as response:
+            final = response.geturl()
+            if response.headers.get_content_type().startswith("image/"):
+                return final
+            parser = _IconLinks()
+            parser.feed(response.read(1 << 20).decode(response.headers.get_content_charset() or "utf-8", "replace"))
+    except Exception as error:
+        print(f"warning: icon {url} unavailable: {error}")
+        return None
+    root = urljoin(final, parser.base) if parser.base else final
+    best = next((link for link in parser.links if link[0]), None) or max(parser.links, key=lambda link: link[1], default=None)
+    return urljoin(root, best[2] if best else "/favicon.ico")
 
 
 def localized_paths(pattern: str) -> list[Path]:
@@ -185,7 +221,13 @@ def build_extension_catalog(featured: object, metadata: object, baseline: dict, 
         if "url" in meta:
             item["homepage"] = meta["url"]
         if "icon" in meta:
-            item["icon"] = meta["icon"] if meta["icon"].startswith("builtin:") else f"extensions/{identifier}.png"
+            icon = meta["icon"]
+            if icon.startswith(("http://", "https://")) and not icon.startswith(RAW_BASE):
+                icon = resolve_icon(icon)
+            elif not icon.startswith("builtin:"):
+                icon = f"extensions/{identifier}.png"
+            if icon:
+                item["icon"] = icon
         if is_featured(featured, "extensions", None, identifier):
             item["featured"] = True
         attach_pull_request(item, path, baseline.get(("extensions", None, "", item["path"])), stats)

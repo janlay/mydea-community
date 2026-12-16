@@ -1,8 +1,8 @@
 export const schemaVersion = 1;
 export const meta = {
-  description: "Videos recommended by Hacker News",
+  description: "Videos recommended by Hacker News.",
   version: "1", id: "hackertube", name: "HackerTube", author: "Mydea",
-  url: "https://hackertube.org/", icon: "builtin:hackertube",
+  url: "https://hackertube.org/", icon: "http://hackertube.org",
   domains: ["hackertube.org"], requiresMetadataCompletion: false,
 };
 export const config = [{name:"requestTimeout", title:"Timeout in seconds", type:"count", defaultValue:30}];
@@ -19,7 +19,7 @@ const filters = [
 ];
 export const queries = [
   {
-    function:"videos", title:"Videos by Filter", symbol:"line.3.horizontal.decrease.circle",
+    function:"videos", title:"Videos by Filter", icon:"line.3.horizontal.decrease.circle",
     resultType:"youtube", preserveOrder:true, map:"map", filters:filters,
     params:[
       {name:"category", title:"Category", icon:"square.grid.2x2", type:"enumeration", lookup:"categories", enumOptions:options([all])},
@@ -34,7 +34,7 @@ export const queries = [
     ],
   },
   {
-    function:"playlist", title:"Playlist", symbol:"list.bullet.rectangle",
+    function:"playlist", title:"Playlist", icon:"list.bullet.rectangle",
     resultType:"youtube", preserveOrder:true, map:"map", filters:filters,
     params:[
       {name:"playlist_shortcut", title:"Playlists", icon:"list.bullet", type:"enumeration", shortcut:"playlist", lookup:"playlists"},
@@ -103,7 +103,7 @@ export async function playlist(params) {
 }
 export function map(data) { return array(data).map(function(row) { if (!row || !_mydea.text(row.videoId)) { return null; } return _mydea.youtubeItem(row); }).filter(function(item) { return item != null; }); }
 
-// Service contract, schemaVersion 1 (ARCH-service-contract §3.2): what the core may ask this module for.
+// Service contract, schemaVersion 1.
 export const capabilities = {
   query: true,
   lookup: {

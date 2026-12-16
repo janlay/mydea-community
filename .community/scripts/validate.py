@@ -196,9 +196,12 @@ def check_extension(path: Path, node: str | None) -> int:
         problem("field meta.url must be an https URL")
     if "icon" in meta:
         icon = meta["icon"]
-        if not (isinstance(icon, str) and (BUILTIN_ICON.fullmatch(icon) or (
-                icon == f"{RAW_BASE}extensions/{identifier}.png" and (EXTENSIONS / f"{identifier}.png").is_file()))):
-            problem(f"field meta.icon must be builtin:<Name> or {RAW_BASE}extensions/{identifier}.png with that file present")
+        if icon == f"{RAW_BASE}extensions/{identifier}.png":
+            if not (EXTENSIONS / f"{identifier}.png").is_file():
+                problem(f"field meta.icon points at {icon} but that file is missing")
+        elif not (isinstance(icon, str) and (BUILTIN_ICON.fullmatch(icon) or (
+                urlparse(icon).scheme in ("http", "https") and urlparse(icon).netloc))):
+            problem(f"field meta.icon must be builtin:<Name>, an http(s) URL of an image or page, or {RAW_BASE}extensions/{identifier}.png")
     for key in ("requiresMetadataCompletion", "requiresCredential"):
         if meta.get(key) is not None and not isinstance(meta[key], bool):
             problem(f"field meta.{key} must be true, false, or null")
