@@ -1259,11 +1259,16 @@ function continuationToken(root) {
   return token;
 }
 
-function walk(node, visit) {
-  if (!node || typeof node !== "object") return;
-  if (Array.isArray(node)) return node.forEach(function (item) { walk(item, visit); });
-  visit(node);
-  Object.keys(node).forEach(function (key) { walk(node[key], visit); });
+// Pre-order walk with an explicit stack: page data can be deeper than the script stack allows.
+function walk(root, visit) {
+  var stack = [root];
+  while (stack.length) {
+    var node = stack.pop();
+    if (!node || typeof node !== "object") continue;
+    var children = Array.isArray(node) ? node : Object.keys(node).map(function (key) { return node[key]; });
+    if (!Array.isArray(node)) visit(node);
+    for (var i = children.length - 1; i >= 0; i--) stack.push(children[i]);
+  }
 }
 
 function pageNumber(params) {
