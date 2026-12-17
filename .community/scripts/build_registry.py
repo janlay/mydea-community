@@ -39,7 +39,9 @@ class _IconLinks(HTMLParser):
 
 
 def resolve_icon(url: str) -> str | None:
-    """Follow redirects. An image URL is kept as its final URL; for an HTML page take its icon, SVG first."""
+    """Follow redirects. An image URL is kept as its final URL; for an HTML page take its icon, SVG first.
+    When the page cannot be fetched (e.g. blocked by bot protection), fall back to the site's /favicon.ico."""
+    fallback = urljoin(url, "/favicon.ico")
     try:
         with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "mydea-community-registry"}), timeout=15) as response:
             final = response.geturl()
@@ -48,8 +50,8 @@ def resolve_icon(url: str) -> str | None:
             parser = _IconLinks()
             parser.feed(response.read(1 << 20).decode(response.headers.get_content_charset() or "utf-8", "replace"))
     except Exception as error:
-        print(f"warning: icon {url} unavailable: {error}")
-        return None
+        print(f"warning: icon {url} unavailable, falling back to {fallback}: {error}")
+        return fallback
     root = urljoin(final, parser.base) if parser.base else final
     best = next((link for link in parser.links if link[0]), None) or max(parser.links, key=lambda link: link[1], default=None)
     return urljoin(root, best[2] if best else "/favicon.ico")
