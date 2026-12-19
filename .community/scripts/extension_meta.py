@@ -94,10 +94,10 @@ class _Reader:
         return key, self.value()
 
     def capability(self) -> tuple[str, object]:
-        """A capability entry: `uses` is read as a literal, any other value is only skipped."""
+        """Read the literals the validator needs; skip the other handler declarations."""
         key = self.key()
         self.expect(":")
-        if key == "uses":
+        if key in {"uses", "playback"}:
             return key, self.value()
         self.skip_value()
         return key, None

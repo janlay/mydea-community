@@ -1314,7 +1314,7 @@ function entityItem(row) {
     id: row.entityId,
     sourceType: "youtube",
     title: row.title,
-    posterPath: row.thumbnail,
+    poster: row.thumbnail,
     description: row.description,
     mediaType: "video",
     link: row.link,

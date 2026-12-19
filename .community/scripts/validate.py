@@ -46,7 +46,7 @@ RESERVED_SERVICE_IDS = {"tmdb", "imdb", "trakt", "letterboxd", "rottentomatoes",
                         "nuvio", "douban", "tvdb", "mydea", "library", "plex", "emby",
                         "jellyfin", "arr", "catalog"}
 SUPPORTED_SCHEMA_VERSIONS = {1}
-CAPABILITY_KEYS = {"query", "search", "lookup", "metadata", "account", "activity", "subtitles", "uses"}
+CAPABILITY_KEYS = {"query", "search", "lookup", "metadata", "account", "activity", "subtitles", "playback", "uses"}
 RAW_BASE = "https://raw.githubusercontent.com/janlay/mydea-community/main/"
 HOST = re.compile(r"(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?")
 BUILTIN_ICON = re.compile(r"builtin:[A-Za-z][A-Za-z0-9]*")
@@ -169,6 +169,11 @@ def check_extension(path: Path, node: str | None) -> int:
     else:
         for key in sorted(set(capabilities) - CAPABILITY_KEYS):
             problem(f"field capabilities.{key} is not a Mydea capability; {REEXPORT}")
+        if "playback" in capabilities:
+            playback = capabilities["playback"]
+            if (not isinstance(playback, dict) or set(playback) != {"resolve"}
+                    or not isinstance(playback["resolve"], str) or not playback["resolve"].strip()):
+                problem("field capabilities.playback must be an object with a non-empty resolve handler")
         if "uses" in capabilities and not (isinstance(capabilities["uses"], list)
                                            and all(isinstance(use, str) for use in capabilities["uses"])):
             problem("field capabilities.uses must be a list of strings")
@@ -205,7 +210,7 @@ def check_extension(path: Path, node: str | None) -> int:
     for key in ("requiresMetadataCompletion", "requiresCredential"):
         if meta.get(key) is not None and not isinstance(meta[key], bool):
             problem(f"field meta.{key} must be true, false, or null")
-    # Only youtube has a playback adapter in the app; it ignores the field of any other script.
+    # Only YouTube uses this legacy background-playback flag.
     if meta.get("playsInBackground", False) not in ((True, False) if identifier == "youtube" else (False,)):
         problem("field meta.playsInBackground must be false when present")
     if "concurrentRequests" in meta and not (type(meta["concurrentRequests"]) is int
