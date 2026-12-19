@@ -1,0 +1,67 @@
+[
+  {
+    "title": "HackerTube",
+    "description": "Videos recommended by Hacker News.",
+    "digest": "sha256:177ba164c4f193fc9d3f26b12473c48c9f13754289ff0aed476df991a788be6a",
+    "path": "extensions/hackertube.extension.js",
+    "version": "1",
+    "author": "Mydea",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "hackertube.org"
+      ],
+      "capabilities": [
+        "query",
+        "lookup"
+      ]
+    },
+    "homepage": "https://hackertube.org/",
+    "icon": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff6600'/%3E%3Ctext x='16' y='23.5' text-anchor='middle' font-family='Helvetica,Arial,sans-serif' font-weight='700' font-size='22' fill='white'%3EH%3C/text%3E%3C/svg%3E"
+  },
+  {
+    "title": "NASA Videos",
+    "description": "Search and play public NASA videos by keyword. Requires Mydea with external video playback support.",
+    "digest": "sha256:1d7890e900b8dca9d6f92738099b08a6fbde241cea4f0bfa29337da235b39c4e",
+    "path": "extensions/nasa-videos.extension.js",
+    "version": "1",
+    "author": "Mydea",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "images-api.nasa.gov",
+        "images-assets.nasa.gov"
+      ],
+      "capabilities": [
+        "query",
+        "playback"
+      ]
+    },
+    "homepage": "https://images.nasa.gov/",
+    "icon": "https://www.nasa.gov/wp-content/plugins/nasa-hds-core-setup/assets/favicons/favicon-228x228.png"
+  },
+  {
+    "title": "YouTube",
+    "description": "Search YouTube and follow your subscriptions, channels, and playlists.",
+    "digest": "sha256:3336431aedb67956c21fdfa0057d1ffabbc50436df2fd8b4f5de350796420f4d",
+    "path": "extensions/youtube.extension.js",
+    "version": "1",
+    "author": "Mydea",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "www.youtube.com",
+        "i.ytimg.com",
+        "i2.ytimg.com"
+      ],
+      "capabilities": [
+        "query",
+        "search",
+        "lookup",
+        "account"
+      ]
+    },
+    "homepage": "https://www.youtube.com",
+    "icon": "https://www.youtube.com/s/desktop/3692d572/img/favicon_144x144.png"
+  }
+]
