@@ -35,6 +35,13 @@
       "cacheTtlInDays": 7
     },
     {
+      "title": "播放佇列",
+      "service": "mydea",
+      "query": "queue",
+      "params": [],
+      "layout": "hero"
+    },
+    {
       "title": "媒體庫",
       "service": "media.library",
       "query": "libraries",

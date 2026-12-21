@@ -35,6 +35,13 @@
       "cacheTtlInDays": 7
     },
     {
+      "title": "キュー",
+      "service": "mydea",
+      "query": "queue",
+      "params": [],
+      "layout": "hero"
+    },
+    {
       "title": "ライブラリ",
       "service": "media.library",
       "query": "libraries",

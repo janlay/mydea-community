@@ -35,6 +35,13 @@
       "cacheTtlInDays": 7
     },
     {
+      "title": "Queue",
+      "service": "mydea",
+      "query": "queue",
+      "params": [],
+      "layout": "hero"
+    },
+    {
       "title": "Library",
       "service": "media.library",
       "query": "libraries",

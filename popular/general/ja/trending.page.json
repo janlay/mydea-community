@@ -9,32 +9,22 @@
   },
   "collections": [
     {
-      "title": "配信ランキング",
-      "service": "mdblistsimulated",
-      "query": "mdblist_simulated_official",
+      "title": "今週のトレンド",
+      "service": "tmdb",
+      "query": "trending",
       "params": [
         {
-          "name": "official_slug",
-          "value": "streaming-charts"
-        },
-        {
-          "name": "official_mediatype",
-          "value": "movies"
-        },
-        {
-          "name": "page_size",
-          "value": "20"
+          "name": "media_type",
+          "value": ""
         }
       ],
-      "excludedRegions": [
-        "CN"
-      ],
-      "layout": "carousel"
+      "layout": "carousel",
+      "cacheTtlInDays": 1
     },
     {
       "title": "上映中の映画",
       "service": "imdb",
-      "query": "imdb_showtimes",
+      "query": "showtimes",
       "params": [
         {
           "name": "region",
@@ -55,39 +45,59 @@
       "layout": "film"
     },
     {
-      "title": "公開予定",
-      "service": "imdb",
-      "query": "imdb_coming_soon",
+      "title": "上映中の映画",
+      "service": "tmdb",
+      "query": "now_playing",
       "params": [
         {
           "name": "region",
           "value": "{{region}}"
         }
       ],
-      "bindings": [
-        "Title with Year",
-        "regionalReleaseDate"
+      "includedRegions": [
+        "CN"
       ],
-      "layout": "grid"
+      "layout": "film",
+      "cacheTtlInDays": 1
     },
     {
-      "title": "Netflix 人気映画",
-      "service": "nuvio",
-      "query": "netflix_top10",
+      "title": "配信ランキング",
+      "service": "mdblistsimulated",
+      "query": "official",
       "params": [
         {
-          "name": "media_type",
-          "value": "movie"
+          "name": "official_slug",
+          "value": "streaming-charts"
         },
         {
-          "name": "region",
-          "value": "{{region}}"
+          "name": "official_mediatype",
+          "value": "movies"
+        },
+        {
+          "name": "page_size",
+          "value": "20"
         }
       ],
       "excludedRegions": [
         "CN"
       ],
       "layout": "itunes"
+    },
+    {
+      "title": "人気の映画",
+      "service": "tmdb",
+      "query": "popular",
+      "params": [
+        {
+          "name": "media_type",
+          "value": "movie"
+        }
+      ],
+      "includedRegions": [
+        "CN"
+      ],
+      "layout": "itunes",
+      "cacheTtlInDays": 1
     },
     {
       "title": "Netflix 人気ドラマ",
@@ -106,12 +116,44 @@
       "excludedRegions": [
         "CN"
       ],
-      "layout": "itunes"
+      "layout": "grid"
+    },
+    {
+      "title": "人気のドラマ",
+      "service": "tmdb",
+      "query": "trending",
+      "params": [
+        {
+          "name": "media_type",
+          "value": "tv"
+        }
+      ],
+      "includedRegions": [
+        "CN"
+      ],
+      "layout": "grid",
+      "cacheTtlInDays": 1
+    },
+    {
+      "title": "公開予定",
+      "service": "imdb",
+      "query": "coming_soon",
+      "params": [
+        {
+          "name": "region",
+          "value": "{{region}}"
+        }
+      ],
+      "bindings": [
+        "Title with Year",
+        "regionalReleaseDate"
+      ],
+      "layout": "grid"
     },
     {
       "title": "今週の人気映画",
       "service": "letterboxd",
-      "query": "letterboxd_custom_list",
+      "query": "custom_list",
       "params": [
         {
           "name": "list_shortcut",
@@ -125,25 +167,9 @@
       "layout": "grid"
     },
     {
-      "title": "人気映画ランキング",
-      "service": "imdb",
-      "query": "imdb_custom_list",
-      "params": [
-        {
-          "name": "chart_shortcut",
-          "value": "moviemeter"
-        },
-        {
-          "name": "list_url",
-          "value": "moviemeter"
-        }
-      ],
-      "layout": "grid"
-    },
-    {
       "title": "IMDb トップ250",
       "service": "imdb",
-      "query": "imdb_custom_list",
+      "query": "custom_list",
       "params": [
         {
           "name": "chart_shortcut",

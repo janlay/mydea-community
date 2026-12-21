@@ -11,7 +11,7 @@
     {
       "title": "",
       "service": "rottentomatoes",
-      "query": "rotten_tomatoes_browse",
+      "query": "browse",
       "params": [
         {
           "name": "category",
@@ -32,7 +32,7 @@
     {
       "title": "현재 상영작",
       "service": "tmdb",
-      "query": "tmdb_now_playing",
+      "query": "now_playing",
       "params": [
         {
           "name": "region",
@@ -43,21 +43,22 @@
       "cacheTtlInDays": 1
     },
     {
-      "title": "$channel.icon $channel.title",
-      "service": "youtube",
-      "query": "youtube_subscription",
+      "title": "높은 평점 시리즈",
+      "service": "tmdb",
+      "query": "top_rated",
       "params": [
         {
-          "name": "subscription",
-          "value": "@mkbhd, @lexfridman"
+          "name": "media_type",
+          "value": "tv"
         }
       ],
-      "layout": "hero"
+      "layout": "hero",
+      "cacheTtlInDays": 7
     },
     {
       "title": "인기 영화",
       "service": "mdblistsimulated",
-      "query": "mdblist_simulated_official",
+      "query": "official",
       "params": [
         {
           "name": "official_shortcut",
@@ -73,7 +74,7 @@
     {
       "title": "아카데미 감독상",
       "service": "tvdb",
-      "query": "tvdb_award_categories",
+      "query": "award_categories",
       "params": [
         {
           "name": "award_category",
@@ -142,7 +143,8 @@
           "value": 11
         }
       ],
-      "layout": "itunes"
+      "layout": "itunes",
+      "cacheTtlInDays": 360
     }
   ],
   "showsCollectionServiceIcons": true

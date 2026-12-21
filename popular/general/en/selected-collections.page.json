@@ -11,7 +11,7 @@
     {
       "title": "",
       "service": "rottentomatoes",
-      "query": "rotten_tomatoes_browse",
+      "query": "browse",
       "params": [
         {
           "name": "category",
@@ -32,7 +32,7 @@
     {
       "title": "Now Playing",
       "service": "tmdb",
-      "query": "tmdb_now_playing",
+      "query": "now_playing",
       "params": [
         {
           "name": "region",
@@ -43,21 +43,22 @@
       "cacheTtlInDays": 1
     },
     {
-      "title": "$channel.icon $channel.title",
-      "service": "youtube",
-      "query": "youtube_subscription",
+      "title": "Top Rated TV Shows",
+      "service": "tmdb",
+      "query": "top_rated",
       "params": [
         {
-          "name": "subscription",
-          "value": "@mkbhd, @lexfridman"
+          "name": "media_type",
+          "value": "tv"
         }
       ],
-      "layout": "hero"
+      "layout": "hero",
+      "cacheTtlInDays": 7
     },
     {
       "title": "Popular Movies",
       "service": "mdblistsimulated",
-      "query": "mdblist_simulated_official",
+      "query": "official",
       "params": [
         {
           "name": "official_shortcut",
@@ -73,7 +74,7 @@
     {
       "title": "Academy Award for Best Director",
       "service": "tvdb",
-      "query": "tvdb_award_categories",
+      "query": "award_categories",
       "params": [
         {
           "name": "award_category",
@@ -142,7 +143,8 @@
           "value": 11
         }
       ],
-      "layout": "itunes"
+      "layout": "itunes",
+      "cacheTtlInDays": 360
     }
   ],
   "showsCollectionServiceIcons": true

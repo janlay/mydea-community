@@ -9,32 +9,22 @@
   },
   "collections": [
     {
-      "title": "Streaming Charts",
-      "service": "mdblistsimulated",
-      "query": "mdblist_simulated_official",
+      "title": "Trending This Week",
+      "service": "tmdb",
+      "query": "trending",
       "params": [
         {
-          "name": "official_slug",
-          "value": "streaming-charts"
-        },
-        {
-          "name": "official_mediatype",
-          "value": "movies"
-        },
-        {
-          "name": "page_size",
-          "value": "20"
+          "name": "media_type",
+          "value": ""
         }
       ],
-      "excludedRegions": [
-        "CN"
-      ],
-      "layout": "carousel"
+      "layout": "carousel",
+      "cacheTtlInDays": 1
     },
     {
       "title": "Movies in Theaters",
       "service": "imdb",
-      "query": "imdb_showtimes",
+      "query": "showtimes",
       "params": [
         {
           "name": "region",
@@ -55,39 +45,59 @@
       "layout": "film"
     },
     {
-      "title": "Coming Soon",
-      "service": "imdb",
-      "query": "imdb_coming_soon",
+      "title": "Movies in Theaters",
+      "service": "tmdb",
+      "query": "now_playing",
       "params": [
         {
           "name": "region",
           "value": "{{region}}"
         }
       ],
-      "bindings": [
-        "Title with Year",
-        "regionalReleaseDate"
+      "includedRegions": [
+        "CN"
       ],
-      "layout": "grid"
+      "layout": "film",
+      "cacheTtlInDays": 1
     },
     {
-      "title": "Netflix Top Movies",
-      "service": "nuvio",
-      "query": "netflix_top10",
+      "title": "Streaming Charts",
+      "service": "mdblistsimulated",
+      "query": "official",
       "params": [
         {
-          "name": "media_type",
-          "value": "movie"
+          "name": "official_slug",
+          "value": "streaming-charts"
         },
         {
-          "name": "region",
-          "value": "{{region}}"
+          "name": "official_mediatype",
+          "value": "movies"
+        },
+        {
+          "name": "page_size",
+          "value": "20"
         }
       ],
       "excludedRegions": [
         "CN"
       ],
       "layout": "itunes"
+    },
+    {
+      "title": "Popular Movies",
+      "service": "tmdb",
+      "query": "popular",
+      "params": [
+        {
+          "name": "media_type",
+          "value": "movie"
+        }
+      ],
+      "includedRegions": [
+        "CN"
+      ],
+      "layout": "itunes",
+      "cacheTtlInDays": 1
     },
     {
       "title": "Netflix Top Shows",
@@ -106,12 +116,44 @@
       "excludedRegions": [
         "CN"
       ],
-      "layout": "itunes"
+      "layout": "grid"
+    },
+    {
+      "title": "Trending TV Shows",
+      "service": "tmdb",
+      "query": "trending",
+      "params": [
+        {
+          "name": "media_type",
+          "value": "tv"
+        }
+      ],
+      "includedRegions": [
+        "CN"
+      ],
+      "layout": "grid",
+      "cacheTtlInDays": 1
+    },
+    {
+      "title": "Coming Soon",
+      "service": "imdb",
+      "query": "coming_soon",
+      "params": [
+        {
+          "name": "region",
+          "value": "{{region}}"
+        }
+      ],
+      "bindings": [
+        "Title with Year",
+        "regionalReleaseDate"
+      ],
+      "layout": "grid"
     },
     {
       "title": "Popular This Week",
       "service": "letterboxd",
-      "query": "letterboxd_custom_list",
+      "query": "custom_list",
       "params": [
         {
           "name": "list_shortcut",
@@ -125,25 +167,9 @@
       "layout": "grid"
     },
     {
-      "title": "Most Popular Movies",
-      "service": "imdb",
-      "query": "imdb_custom_list",
-      "params": [
-        {
-          "name": "chart_shortcut",
-          "value": "moviemeter"
-        },
-        {
-          "name": "list_url",
-          "value": "moviemeter"
-        }
-      ],
-      "layout": "grid"
-    },
-    {
       "title": "IMDb Top 250",
       "service": "imdb",
-      "query": "imdb_custom_list",
+      "query": "custom_list",
       "params": [
         {
           "name": "chart_shortcut",

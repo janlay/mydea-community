@@ -35,6 +35,13 @@
       "cacheTtlInDays": 7
     },
     {
+      "title": "대기열",
+      "service": "mydea",
+      "query": "queue",
+      "params": [],
+      "layout": "hero"
+    },
+    {
       "title": "라이브러리",
       "service": "media.library",
       "query": "libraries",
