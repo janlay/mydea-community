@@ -159,11 +159,12 @@ def check_extension(path: Path, node: str | None) -> int:
         return errors
     if type(script["schemaVersion"]) is not int or script["schemaVersion"] not in SUPPORTED_SCHEMA_VERSIONS:
         problem(f"export schemaVersion must be one of {sorted(SUPPORTED_SCHEMA_VERSIONS)}; {REEXPORT}")
-    if not script["has_queries"]:
+    capabilities = script["capabilities"]
+    # A subtitle provider has no query (the app loads it for the online subtitle search).
+    if not script["has_queries"] and "subtitles" not in (capabilities or {}):
         problem(f"missing export queries; {REEXPORT}")
     if not isinstance((script["meta"] or {}).get("description", ""), str):
         problem("field meta.description must be a string")
-    capabilities = script["capabilities"]
     if capabilities is None:
         problem(f"missing export capabilities; {REEXPORT}")
     else:
@@ -174,6 +175,11 @@ def check_extension(path: Path, node: str | None) -> int:
             if (not isinstance(playback, dict) or set(playback) != {"resolve"}
                     or not isinstance(playback["resolve"], str) or not playback["resolve"].strip()):
                 problem("field capabilities.playback must be an object with a non-empty resolve handler")
+        if "subtitles" in capabilities:
+            subtitles = capabilities["subtitles"]
+            if (not isinstance(subtitles, dict) or set(subtitles) != {"search", "fetch"}
+                    or not all(isinstance(subtitles[key], str) and subtitles[key].strip() for key in ("search", "fetch"))):
+                problem("field capabilities.subtitles must be an object with non-empty search and fetch handlers")
         if "uses" in capabilities and not (isinstance(capabilities["uses"], list)
                                            and all(isinstance(use, str) for use in capabilities["uses"])):
             problem("field capabilities.uses must be a list of strings")
