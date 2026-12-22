@@ -23,29 +23,6 @@
     },
     {
       "title": "上映中の映画",
-      "service": "imdb",
-      "query": "showtimes",
-      "params": [
-        {
-          "name": "region",
-          "value": "{{region}}"
-        },
-        {
-          "name": "showtimes_sort",
-          "value": "rating"
-        }
-      ],
-      "excludedRegions": [
-        "CN"
-      ],
-      "bindings": [
-        "Title with Year",
-        "regionalReleaseDate"
-      ],
-      "layout": "film"
-    },
-    {
-      "title": "上映中の映画",
       "service": "tmdb",
       "query": "now_playing",
       "params": [
@@ -53,9 +30,6 @@
           "name": "region",
           "value": "{{region}}"
         }
-      ],
-      "includedRegions": [
-        "CN"
       ],
       "layout": "film",
       "cacheTtlInDays": 1
@@ -136,8 +110,8 @@
     },
     {
       "title": "公開予定",
-      "service": "imdb",
-      "query": "coming_soon",
+      "service": "tmdb",
+      "query": "upcoming",
       "params": [
         {
           "name": "region",
@@ -146,9 +120,10 @@
       ],
       "bindings": [
         "Title with Year",
-        "regionalReleaseDate"
+        "releaseDate"
       ],
-      "layout": "grid"
+      "layout": "grid",
+      "cacheTtlInDays": 1
     },
     {
       "title": "今週の人気映画",
@@ -162,6 +137,10 @@
         {
           "name": "list_url",
           "value": "this/week"
+        },
+        {
+          "name": "page_size",
+          "value": "20"
         }
       ],
       "layout": "grid"
@@ -181,7 +160,7 @@
         },
         {
           "name": "page_size",
-          "value": "100"
+          "value": "30"
         }
       ],
       "layout": "hive",
