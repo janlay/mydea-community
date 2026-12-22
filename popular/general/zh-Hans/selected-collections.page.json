@@ -57,18 +57,15 @@
     },
     {
       "title": "热门电影",
-      "service": "mdblistsimulated",
-      "query": "official",
+      "service": "tmdb",
+      "query": "popular",
       "params": [
         {
-          "name": "official_shortcut",
-          "value": "popular"
-        },
-        {
-          "name": "official_slug",
-          "value": "popular"
+          "name": "media_type",
+          "value": "movie"
         }
       ],
+      "cacheTtlInDays": 1,
       "layout": "grid"
     },
     {

@@ -42,7 +42,7 @@ EXTENSION_META_KEYS = {"id", "version", "name", "title", "description", "icon", 
                        "concurrentRequests", "domains", "requiresMetadataCompletion", "requiresCredential",
                        "playsInBackground", "designatedLanguage"}
 # Service identifiers of the app's built-in scripts (source.rs::BUILTINS) and its other providers.
-RESERVED_SERVICE_IDS = {"tmdb", "imdb", "trakt", "letterboxd", "rottentomatoes", "mdblist", "mdblistsimulated",
+RESERVED_SERVICE_IDS = {"tmdb", "imdb", "trakt", "letterboxd", "rottentomatoes", "mdblist",
                         "nuvio", "douban", "tvdb", "mydea", "library", "plex", "emby",
                         "jellyfin", "arr", "catalog"}
 SUPPORTED_SCHEMA_VERSIONS = {1}

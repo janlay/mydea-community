@@ -36,22 +36,23 @@
     },
     {
       "title": "스트리밍 차트",
-      "service": "mdblistsimulated",
-      "query": "official",
+      "service": "tmdb",
+      "query": "regional",
       "params": [
         {
-          "name": "official_slug",
-          "value": "streaming-charts"
+          "name": "media_type",
+          "value": "movie"
         },
         {
-          "name": "official_mediatype",
-          "value": "movies"
+          "name": "regional_scope",
+          "value": "streaming"
         },
         {
-          "name": "page_size",
-          "value": "20"
+          "name": "region",
+          "value": "{{region}}"
         }
       ],
+      "cacheTtlInDays": 1,
       "excludedRegions": [
         "CN"
       ],
