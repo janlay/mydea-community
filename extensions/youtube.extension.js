@@ -1,7 +1,7 @@
 export const schemaVersion = 1;
 export const meta = {
   description: "Search YouTube and follow your subscriptions, channels, and playlists.",
-  version: "1",
+  version: "1.1",
   id: "youtube",
   name: "YouTube",
   author: "Mydea",
@@ -1326,11 +1326,20 @@ function entityItem(row) {
 function channelPath(value) {
   var text = _mydea.text(value).trim().replace(/\/+$/, "");
   if (!text) return "";
-  if (/^@[\w.-]+$/.test(text)) return "/" + text;
+  if (/^@[^\/?#\s]+$/.test(text)) return "/" + handlePath(text);
   if (/^[\w-]+$/.test(text)) return "/channel/" + text;
-  var match = _mydea.firstMatch(text, /youtube\.com\/(channel\/UC[\w-]+)/i) || _mydea.firstMatch(text, /youtube\.com\/(@[\w.-]+)/i)
+  var handle = _mydea.firstMatch(text, /youtube\.com\/(@[^\/?#\s]+)/i);
+  if (handle) return "/" + handlePath(handle);
+  var match = _mydea.firstMatch(text, /youtube\.com\/(channel\/UC[\w-]+)/i)
     || _mydea.firstMatch(text, /youtube\.com\/((?:c|user)\/[\w.-]+)/i);
   return match ? "/" + match : "";
+}
+
+// Handles can be Unicode, raw or percent-encoded (`@%E6%9D%8E…`); encode once either way.
+function handlePath(handle) {
+  var name = handle.slice(1);
+  try { name = decodeURIComponent(name); } catch (e) {}
+  return "@" + encodeURIComponent(name);
 }
 
 // The feed accepts channel_id only; return an empty string if it cannot be resolved.
