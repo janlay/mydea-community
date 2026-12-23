@@ -9,7 +9,6 @@ export const meta = {
   icon: "builtin:MDBList",
   designatedLanguage: "en-US",
   domains: ["mdblist.com"],
-  requiresMetadataCompletion: true,
 };
 // mdblist 的 Radarr / Sonarr 兼容 feed 只认 UA 前缀；版本号取两者当前正式版。
 const RADARR_USER_AGENT = "Radarr/6.4.4.10685";
