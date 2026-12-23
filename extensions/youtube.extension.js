@@ -10,7 +10,6 @@ export const meta = {
   designatedLanguage: "en-US",
   domains: ["www.youtube.com", "i.ytimg.com", "i2.ytimg.com"],
   // Regular YouTube videos are not movies or TV shows, so skip metadata identification.
-  requiresMetadataCompletion: false,
   playsInBackground: true,
 };
 

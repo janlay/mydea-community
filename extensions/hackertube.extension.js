@@ -3,7 +3,7 @@ export const meta = {
   description: "Videos recommended by Hacker News.",
   version: "1", id: "hackertube", name: "HackerTube", author: "Mydea",
   url: "https://hackertube.org/", icon: "http://hackertube.org",
-  domains: ["hackertube.org"], requiresMetadataCompletion: false,
+  domains: ["hackertube.org"],
 };
 export const config = [{name:"requestTimeout", title:"Timeout in seconds", type:"count", defaultValue:30}];
 

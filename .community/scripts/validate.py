@@ -39,7 +39,7 @@ EXTENSIONS = ROOT / "extensions"
 EXTENSION_SCRIPT = re.compile(r"^([a-z0-9][a-z0-9-]*)\.extension\.js$")
 EXTENSION_ICON = re.compile(r"^([a-z0-9][a-z0-9-]*)\.png$")
 EXTENSION_META_KEYS = {"id", "version", "name", "title", "description", "icon", "author", "url",
-                       "concurrentRequests", "domains", "requiresMetadataCompletion", "requiresCredential",
+                       "concurrentRequests", "domains", "requiresCredential",
                        "playsInBackground", "designatedLanguage"}
 # Service identifiers of the app's built-in scripts (source.rs::BUILTINS) and its other providers.
 RESERVED_SERVICE_IDS = {"tmdb", "imdb", "trakt", "letterboxd", "rottentomatoes", "mdblist",
@@ -172,9 +172,9 @@ def check_extension(path: Path, node: str | None) -> int:
             problem(f"field capabilities.{key} is not a Mydea capability; {REEXPORT}")
         if "playback" in capabilities:
             playback = capabilities["playback"]
-            if (not isinstance(playback, dict) or set(playback) != {"resolve"}
-                    or not isinstance(playback["resolve"], str) or not playback["resolve"].strip()):
-                problem("field capabilities.playback must be an object with a non-empty resolve handler")
+            if (not isinstance(playback, dict) or not {"resolve"} <= set(playback) <= {"resolve", "detail"}
+                    or not all(isinstance(handler, str) and handler.strip() for handler in playback.values())):
+                problem("field capabilities.playback must be an object with a non-empty resolve handler and an optional detail handler")
         if "subtitles" in capabilities:
             subtitles = capabilities["subtitles"]
             if (not isinstance(subtitles, dict) or set(subtitles) != {"search", "fetch"}
@@ -213,9 +213,8 @@ def check_extension(path: Path, node: str | None) -> int:
         elif not (isinstance(icon, str) and (BUILTIN_ICON.fullmatch(icon) or (
                 urlparse(icon).scheme in ("http", "https") and urlparse(icon).netloc))):
             problem(f"field meta.icon must be builtin:<Name>, an http(s) URL of an image or page, or {RAW_BASE}extensions/{identifier}.png")
-    for key in ("requiresMetadataCompletion", "requiresCredential"):
-        if meta.get(key) is not None and not isinstance(meta[key], bool):
-            problem(f"field meta.{key} must be true, false, or null")
+    if meta.get("requiresCredential") is not None and not isinstance(meta["requiresCredential"], bool):
+        problem("field meta.requiresCredential must be true, false, or null")
     # Only YouTube uses this legacy background-playback flag.
     if meta.get("playsInBackground", False) not in ((True, False) if identifier == "youtube" else (False,)):
         problem("field meta.playsInBackground must be false when present")
