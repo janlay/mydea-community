@@ -1,0 +1,87 @@
+[
+  {
+    "title": "HackerTube",
+    "description": "Videos recommended by Hacker News.",
+    "digest": "sha256:b93e4585d20e377c4556d88e29616188e41ba168b05b56834524b8b55d75d37d",
+    "path": "extensions/hackertube.extension.js",
+    "version": "1",
+    "author": "Mydea",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "hackertube.org"
+      ],
+      "capabilities": [
+        "query",
+        "lookup"
+      ]
+    },
+    "homepage": "https://hackertube.org/",
+    "icon": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff6600'/%3E%3Ctext x='16' y='23.5' text-anchor='middle' font-family='Helvetica,Arial,sans-serif' font-weight='700' font-size='22' fill='white'%3EH%3C/text%3E%3C/svg%3E"
+  },
+  {
+    "title": "MDBList Simulated",
+    "description": "Import public MDBList lists without an API key.",
+    "digest": "sha256:7e6a5ec647f21249a99e67aa14cc2c4dd73191dcbbe0cd3850cafbf8a9217d88",
+    "path": "extensions/mdblistsimulated.extension.js",
+    "version": "1",
+    "author": "Mydea",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "mdblist.com"
+      ],
+      "capabilities": [
+        "query"
+      ]
+    },
+    "homepage": "https://mdblist.com/",
+    "icon": "builtin:MDBList"
+  },
+  {
+    "title": "NASA",
+    "description": "Search and play public NASA videos by keyword. Requires Mydea with external video playback support.",
+    "digest": "sha256:d968bc496b292f1002408fb7a16bb36524b387d5a22d667a8e34a99054887b6f",
+    "path": "extensions/nasa.extension.js",
+    "version": "1",
+    "author": "Mydea",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "images-api.nasa.gov",
+        "images-assets.nasa.gov"
+      ],
+      "capabilities": [
+        "query",
+        "search",
+        "playback"
+      ]
+    },
+    "homepage": "https://images.nasa.gov/",
+    "icon": "https://www.nasa.gov/wp-content/plugins/nasa-hds-core-setup/assets/favicons/favicon-228x228.png"
+  },
+  {
+    "title": "YouTube",
+    "description": "Search YouTube and follow your subscriptions, channels, and playlists.",
+    "digest": "sha256:f160bdb3ff0999ce6ce2568348afc3b4e8f5c914a268217cfe21daa7fa72d83f",
+    "path": "extensions/youtube.extension.js",
+    "version": "1.2",
+    "author": "Mydea",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "www.youtube.com",
+        "i.ytimg.com",
+        "i2.ytimg.com"
+      ],
+      "capabilities": [
+        "query",
+        "search",
+        "lookup",
+        "account"
+      ]
+    },
+    "homepage": "https://www.youtube.com",
+    "icon": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon_144x144.png"
+  }
+]

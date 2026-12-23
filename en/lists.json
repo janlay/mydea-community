@@ -1,0 +1,153 @@
+[
+  {
+    "title": "Baeksang Arts Awards",
+    "description": "Mydea Community's record of films and series that won at the Baeksang Arts Awards since 2017. Each entry names its prize and edition year, so a Collection can pick out one prize or one year.",
+    "digest": "sha256:ad396fa23998a559f90c23572fbc4d650f7f07d3cc4356d116bb47c990fa65d3",
+    "path": "en/baeksang.list.json",
+    "collection": "pool/awards"
+  },
+  {
+    "title": "Berlin International Film Festival",
+    "description": "Mydea Community's record of films that won at the Berlin International Film Festival since 1951. Each entry names its prize and edition year, so a Collection can pick out one prize or one year.",
+    "digest": "sha256:30e88ec2d119685d5f7d4564dd0d29d872e6e6b6926cf99630c5b4294b3f52ac",
+    "path": "en/berlinale.list.json",
+    "collection": "pool/awards"
+  },
+  {
+    "title": "Busan International Film Festival",
+    "description": "Mydea Community's record of films that won at the Busan International Film Festival since 1996. Each entry names its prize and edition year, so a Collection can pick out one prize or one year.",
+    "digest": "sha256:743adfde5cf7e613b819ceb40f9dcfe65850eebf8fd9d01d661b9adde8feec57",
+    "path": "en/biff.list.json",
+    "collection": "pool/awards"
+  },
+  {
+    "title": "Blue Dragon Film Awards",
+    "description": "Mydea Community's record of films that won at the Blue Dragon Film Awards since 2016. Each entry names its prize and edition year, so a Collection can pick out one prize or one year.",
+    "digest": "sha256:f004b45ec2e68fa408254ba522087f7be734b54bed9fba62c9043648a4e29ab7",
+    "path": "en/blue-dragon.list.json",
+    "collection": "pool/awards"
+  },
+  {
+    "title": "Cannes Film Festival",
+    "description": "Mydea Community's record of films that won at the Cannes Film Festival since 1946. Each entry names its prize and edition year, so a Collection can pick out one prize or one year.",
+    "digest": "sha256:7e149772470e3f1f8b070a83cf555915fd085e71e8d4fcebda4f84125adf91cd",
+    "path": "en/cannes.list.json",
+    "collection": "pool/awards"
+  },
+  {
+    "title": "Primetime Emmy Awards",
+    "description": "Mydea Community's record of series that won at the Primetime Emmy Awards since 2017. Each entry names its prize and edition year, so a Collection can pick out one prize or one year.",
+    "digest": "sha256:ccebdd4cc414f91afbe9e47f9673d6c34d90574c0feb9b0b2b165fbee5bf7bb7",
+    "path": "en/emmys.list.json",
+    "collection": "pool/awards"
+  },
+  {
+    "title": "Golden Globe Awards",
+    "description": "Mydea Community's record of films and series that won at the Golden Globe Awards since 2017. Each entry names its prize and edition year, so a Collection can pick out one prize or one year.",
+    "digest": "sha256:37154a7c36e8a2ada69c4cc640bcd4a6cbc6809ec5e1a80b9c04a38299e6c5bb",
+    "path": "en/golden-globes.list.json",
+    "collection": "pool/awards"
+  },
+  {
+    "title": "Golden Horse Awards",
+    "description": "Mydea Community's record of films that won at the Golden Horse Awards since 1962. Each entry names its prize and edition year, so a Collection can pick out one prize or one year.",
+    "digest": "sha256:db26b43435c3da2a40b05a4164f753f6292e264a1bfde035f5ab01172f15df6c",
+    "path": "en/golden-horse.list.json",
+    "collection": "pool/awards"
+  },
+  {
+    "title": "Hong Kong Film Awards",
+    "description": "Mydea Community's record of films that won at the Hong Kong Film Awards since 1982. Each entry names its prize and edition year, so a Collection can pick out one prize or one year.",
+    "digest": "sha256:2753e9a4e112a60e3ec6aba17e1296a8b6c81ae6ed3250502b4268471333c4ba",
+    "path": "en/hkfa.list.json",
+    "collection": "pool/awards"
+  },
+  {
+    "title": "Academy Awards",
+    "description": "Mydea Community's record of films that won at the Academy Awards since 2017. Each entry names its prize and edition year, so a Collection can pick out one prize or one year.",
+    "digest": "sha256:aa8e36375c12694c4418854fbd1d62bf7db38766cfbb52bca81168f06df4eee6",
+    "path": "en/oscars.list.json",
+    "collection": "pool/awards"
+  },
+  {
+    "title": "Sundance Film Festival",
+    "description": "Mydea Community's record of films that won at the Sundance Film Festival since 1985. Each entry names its prize and edition year, so a Collection can pick out one prize or one year.",
+    "digest": "sha256:19e16b34c2a285f6d2c8e387d6e0ceaf6f1ebb5c298f06168596b55b02600ecf",
+    "path": "en/sundance.list.json",
+    "collection": "pool/awards"
+  },
+  {
+    "title": "Toronto International Film Festival",
+    "description": "Mydea Community's record of films that won at the Toronto International Film Festival since 1978. Each entry names its prize and edition year, so a Collection can pick out one prize or one year.",
+    "digest": "sha256:77a3871baf0ce4cc3394091e1c7f79718d8ea12e46f595bcb358f424274a10e8",
+    "path": "en/tiff.list.json",
+    "collection": "pool/awards"
+  },
+  {
+    "title": "Venice International Film Festival",
+    "description": "Mydea Community's record of films that won at the Venice International Film Festival since 1932. Each entry names its prize and edition year, so a Collection can pick out one prize or one year.",
+    "digest": "sha256:3f8aa71b7ee3c6e5cf5252542ec44722e9e98af0937a689a9451bfc417b1e807",
+    "path": "en/venice.list.json",
+    "collection": "pool/awards"
+  },
+  {
+    "title": "CdC — Annual Top 10 Lists",
+    "description": "Cahiers du Cinéma’s annual top 10 lists from 1951 to 2026, preserving each list’s published ranking (ties marked with =) and the list year.",
+    "digest": "sha256:351686e1da9648dc71bb545e59d3ff99f76a13c94394be323af45d1368b7d660",
+    "path": "en/cahiers-du-cinema-annual-top-10.list.json",
+    "collection": "pool/press",
+    "tags": [
+      "press",
+      "movie",
+      "cahiers"
+    ]
+  },
+  {
+    "title": "NYT — The 100 Best Movies of the 21st Century",
+    "description": "The complete New York Times “The 100 Best Movies of the 21st Century” ranking, preserving the original ranking order and the release year shown by the list.",
+    "digest": "sha256:c057eebd1e9ee1b23fe8b00f5d9552305c139a114be047fac84b505ce10e2ff7",
+    "path": "en/nyt-best-movies-21st-century.list.json",
+    "collection": "pool/press",
+    "tags": [
+      "press",
+      "movie",
+      "nytimes"
+    ]
+  },
+  {
+    "title": "NYT — The 100 Best TV Shows of the 21st Century",
+    "description": "The 100 television shows ranked by The New York Times in “The 100 Best TV Shows of the 21st Century,” ordered by the published ranking.",
+    "digest": "sha256:7429390c5d062bb375c8164998349220320c11764ca715bda8fab2143eed2831",
+    "path": "en/nyt-best-tv-shows-21st-century.list.json",
+    "collection": "pool/press",
+    "tags": [
+      "press",
+      "tv",
+      "nytimes"
+    ]
+  },
+  {
+    "title": "S&S Greatest Films — Critics’ Poll",
+    "description": "Sight & Sound greatest films of all time, critics’ poll, editions 1952–2022, as published on Wikipedia; ties share a rank.",
+    "digest": "sha256:05f51c7bebeb2393aeec5f6b6798027ea93d00610d8a050e16f3930aae704aae",
+    "path": "en/sight-and-sound-critics.list.json",
+    "collection": "pool/press",
+    "tags": [
+      "press",
+      "movie",
+      "sight-and-sound"
+    ]
+  },
+  {
+    "title": "S&S Greatest Films — Directors’ Poll",
+    "description": "Sight & Sound greatest films of all time, directors’ poll, editions 1992–2022 (2022 ranks per BFI); ties share a rank.",
+    "digest": "sha256:dadb7c72918fb216fed2898d7e0b5a6b64716d83253b45a0c7e0e1204b49d2a8",
+    "path": "en/sight-and-sound-directors.list.json",
+    "collection": "pool/press",
+    "tags": [
+      "press",
+      "movie",
+      "sight-and-sound"
+    ]
+  }
+]
