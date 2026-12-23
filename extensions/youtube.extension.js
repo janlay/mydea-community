@@ -1,7 +1,7 @@
 export const schemaVersion = 1;
 export const meta = {
   description: "Search YouTube and follow your subscriptions, channels, and playlists.",
-  version: "1.1",
+  version: "1.2",
   id: "youtube",
   name: "YouTube",
   author: "Mydea",
@@ -285,7 +285,7 @@ async function subscriptionSource(input, excludeStreams) {
     urls: ["https://www.youtube.com/playlist?list=" + enc(playlistId)], input: input,
   };
   var source = await resolveSource(input);
-  if (!source) throw new Error("A YouTube source is unavailable or invalid.");
+  if (!source) throw new Error("Could not identify the YouTube channel or playlist. Check the subscription link.");
   var explicit = /\/(videos|streams|shorts)\/?$/i.test(_mydea.text(input).trim().replace(/[?#].*$/, ""));
   var tabs = excludeStreams ? ["videos"] : explicit ? [source.tab] : ["videos", "streams"];
   return {playlist: false, urls: tabs.map(function(tab) { return "https://www.youtube.com" + source.path + "/" + tab; }), input: input};
@@ -707,32 +707,37 @@ export async function search(params) {
 }
 
 export async function history(params) {
-  return await ownListRows("https://www.youtube.com/feed/history", params || {});
+  return await ownListRows("https://www.youtube.com/feed/history", "YouTube watch history", params || {});
 }
 
 export async function watch_later(params) {
-  return await ownListRows("https://www.youtube.com/playlist?list=WL", params || {}, true);
+  return await ownListRows("https://www.youtube.com/playlist?list=WL", "YouTube Watch Later", params || {}, true);
 }
 
 // Liked videos: YouTube already orders them by like time, newest first.
 export async function liked_videos(params) {
-  return await ownListRows("https://www.youtube.com/playlist?list=LL", params || {});
+  return await ownListRows("https://www.youtube.com/playlist?list=LL", "YouTube Liked Videos", params || {});
 }
 
 // The user's own lists come from `ytInitialData`: page one from HTML, later pages from browse continuations.
 // Requests carry the account; signed out is an error. `newestFirst`: new items are at the end (Watch Later),
 // so read all continuations (at most 20), reverse, then slice by page.
-async function ownListRows(url, params, newestFirst) {
+async function ownListRows(url, name, params, newestFirst) {
   var page = pageNumber(params), size = pageSize(params);
-  var html = await youtubePage(url, PARSE_LANGUAGE, true, true);
-  if (html.indexOf('"LOGGED_IN":true') < 0) {
-    if (html.indexOf('"LOGGED_IN":false') >= 0) {
-      throw new Error("Sign in to YouTube in Services to see this list.");
-    }
-    throw new Error("Could not read the YouTube list.");
+  var html;
+  try {
+    html = await youtubePage(url, PARSE_LANGUAGE, true, true);
+  } catch (_) {
+    throw new Error("Could not load " + name + ". Try again later.");
+  }
+  if (/"LOGGED_IN"\s*:\s*false/.test(html)) {
+    throw new Error("Sign in to YouTube in Services to view " + name + ".");
   }
   var data = parseInitialData(html);
-  var rows = data ? lockupRows(data) : [];
+  if (!/"LOGGED_IN"\s*:\s*true/.test(html) || !isBrowsePage(data)) {
+    throw new Error("Could not read " + name + ". Try again later.");
+  }
+  var rows = lockupRows(data);
   if (!rows.length) return [];
   // Fill in the page owner when a row has no channel name.
   var owner = pageOwnerTitle(data);
@@ -750,10 +755,10 @@ async function ownListRows(url, params, newestFirst) {
   } else {
     var seenTokens = {};
     while (token && dedupeByVideoId(rows).length < page * size) {
-      if (seenTokens[token]) throw new Error("YouTube pagination repeated a page.");
+      if (seenTokens[token]) throw new Error("YouTube returned the same page twice for " + name + ".");
       seenTokens[token] = true;
-      var next = await continuationPage(html, token, PARSE_LANGUAGE, true);
-      if (!next) throw new Error("Could not load the next YouTube page.");
+      var next = await continuationPage(html, token, PARSE_LANGUAGE, true).catch(function () { return null; });
+      if (!next || next.error) throw new Error("Could not load the next page of " + name + ".");
       var known = dedupeByVideoId(rows).length;
       rows = rows.concat(fillOwner(lockupRows(next), owner));
       // Stop when a page only repeats known videos: deleting history entries shifts paging and never ends.
