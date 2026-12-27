@@ -43,7 +43,7 @@ By opening a pull request you confirm that you have the right to contribute the 
 
 ## Attribution and the `author` Field
 
-A resource's `author` field is free-form display text. It is what a credit line shows, and it is not verified by CI.
+A resource's `author` field is optional free-form display text. It is what a credit line shows, and it is not verified by CI.
 
 Authorship for the purposes of the terms above is determined by this repository's Git history — the GitHub account that opened the pull request — not by the `author` field. Set `author` to your own name or handle, or to the project or organization you contribute on behalf of, so the display credit matches who stands behind the resource. Do not set it to someone else's name, and do not set it to the name of a tool that generated the content; if a tool helped you produce a resource, you are still the contributor and you are responsible for the result.
 

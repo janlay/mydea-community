@@ -194,6 +194,8 @@ def check_extension(path: Path, node: str | None) -> int:
     elif identifier in RESERVED_SERVICE_IDS:
         problem("field meta.id is reserved for a built-in service")
     for key in ("name", "author"):
+        if key == "author" and key not in meta:
+            continue
         if not isinstance(meta.get(key), str) or not meta[key].strip():
             problem(f"field meta.{key} must be a non-empty string")
     if not isinstance(meta.get("version"), str) or not re.fullmatch(r"[0-9]+(\.[0-9]+)*", meta["version"]):

@@ -214,12 +214,13 @@ def build_extension_catalog(featured: object, metadata: object, baseline: dict, 
                 "digest": "sha256:" + hashlib.sha256(raw).hexdigest(),
                 "path": f"extensions/{path.name}",
                 "version": meta["version"],
-                "author": meta["author"],
                 "schemaVersion": script["schemaVersion"],
                 "permissions": permissions}
         tags = extra.get("tags", [])
         if tags:
             item["tags"] = tags
+        if "author" in meta:
+            item["author"] = meta["author"]
         if "url" in meta:
             item["homepage"] = meta["url"]
         if "icon" in meta:
