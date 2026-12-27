@@ -35,7 +35,7 @@ export const config = [
     title: "Data-Saving Background Playback on iPhone and iPad",
     description: "Playback may pause briefly when switching to or from the background.",
     type: "boolean",
-    defaultValue: false,
+    defaultValue: true,
   },
 ];
 
