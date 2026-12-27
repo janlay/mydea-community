@@ -10,6 +10,8 @@ Mydea Community is the content, collaboration, and review repository for native 
 2. Upload exported files to the matching collection directory: `<category>/<collection>/<language>/` (Pages, Collections, and Lists), `themes/`, or `extensions/` (Extension scripts).
 3. Open a Pull Request.
 
+For Extensions, review [network permissions](./CONTRIBUTING.md#extension-network-permissions) before choosing the hosts and wildcards in `meta.domains`.
+
 Keep the original JSON format exported by Mydea. Do not manually maintain the Registry, digest, PR number, or Featured metadata.
 
 Read [CONTRIBUTING.md](./CONTRIBUTING.md) before opening a pull request: it carries the contributor terms, including how authorship is determined and what rights you keep.

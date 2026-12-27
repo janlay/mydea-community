@@ -10,6 +10,8 @@ Mydea Community 是 Mydea 原生资源的内容、协作与审核仓库。
 2. 将导出的文件上传到对应集合目录：`<category>/<collection>/<language>/`（页面、区块、列表）、`themes/` 或 `extensions/`（扩展脚本）。
 3. 创建 Pull Request。
 
+扩展脚本在 `meta.domains` 中声明网络权限。`["example.com"]` 包含主域名和子域名，`["*.example.com"]` 仅允许子域名，`["*"]` 允许通过 HTTP 或 HTTPS 访问任意域名。安装时 Mydea 会警示用户通配符的访问范围。详见[扩展网络权限](./CONTRIBUTING.md#extension-network-permissions)。
+
 文件必须保留 Mydea 导出的原始 JSON 格式。不要手工编辑 Registry、digest、PR 编号或 Featured 信息。
 
 提交 PR 前请先阅读 [CONTRIBUTING.md](./CONTRIBUTING.md)，其中写明了贡献条款，包括作者身份如何认定，以及贡献者保留哪些权利。

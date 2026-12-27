@@ -200,8 +200,9 @@ def check_extension(path: Path, node: str | None) -> int:
         problem("field meta.version must be digits, optionally in dot-separated parts")
     domains = meta.get("domains")
     if not isinstance(domains, list) or not domains or not all(
-            isinstance(domain, str) and HOST.fullmatch(domain) for domain in domains):
-        problem("field meta.domains must be a non-empty list of lowercase host names without scheme, port, or wildcard")
+            isinstance(domain, str) and (domain == "*" or HOST.fullmatch(domain.removeprefix("*.")))
+            for domain in domains):
+        problem("field meta.domains must be a non-empty list of lowercase hosts, *.host patterns, or * without a scheme or port")
     if "url" in meta and not (isinstance(meta["url"], str) and urlparse(meta["url"]).scheme == "https"
                               and urlparse(meta["url"]).netloc):
         problem("field meta.url must be an https URL")
