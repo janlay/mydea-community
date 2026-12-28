@@ -223,8 +223,8 @@ def build_extension_catalog(featured: object, metadata: object, baseline: dict, 
             item["author"] = meta["author"]
         if "url" in meta:
             item["homepage"] = meta["url"]
-        if "icon" in meta:
-            icon = meta["icon"]
+        icon = meta.get("icon") or meta.get("url")  # Without an icon, use the icon of the page at `url`.
+        if icon:
             if icon.startswith(("http://", "https://")) and not icon.startswith(RAW_BASE):
                 icon = resolve_icon(icon)
             elif not icon.startswith("builtin:"):
