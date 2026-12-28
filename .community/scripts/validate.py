@@ -163,6 +163,9 @@ def check_extension(path: Path, node: str | None) -> int:
     # A subtitle provider has no query (the app loads it for the online subtitle search).
     if not script["has_queries"] and "subtitles" not in (capabilities or {}):
         problem(f"missing export queries; {REEXPORT}")
+    for index, handler in enumerate(script["query_images"]):
+        if handler is not None and not (isinstance(handler, str) and handler.strip()):
+            problem(f"field queries[{index}].resolveImage must be a non-empty handler name or null")
     if not isinstance((script["meta"] or {}).get("description", ""), str):
         problem("field meta.description must be a string")
     if capabilities is None:
@@ -170,6 +173,16 @@ def check_extension(path: Path, node: str | None) -> int:
     else:
         for key in sorted(set(capabilities) - CAPABILITY_KEYS):
             problem(f"field capabilities.{key} is not a Mydea capability; {REEXPORT}")
+        if "query" in capabilities:
+            query = capabilities["query"]
+            if isinstance(query, dict):
+                for key in sorted(set(query) - {"resolveImage"}):
+                    problem(f"field capabilities.query.{key} is not a query option")
+                handler = query.get("resolveImage")
+                if "resolveImage" in query and not (isinstance(handler, str) and handler.strip()):
+                    problem("field capabilities.query.resolveImage must be a non-empty handler name")
+            elif not isinstance(query, bool):
+                problem("field capabilities.query must be a boolean or an object")
         if "playback" in capabilities:
             playback = capabilities["playback"]
             if (not isinstance(playback, dict) or not {"resolve"} <= set(playback) <= {"resolve", "detail"}

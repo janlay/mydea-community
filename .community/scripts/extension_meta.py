@@ -1,8 +1,7 @@
 """Read an Extension script's exports without running it.
 
-An Extension is a Mydea service script. Validation and the Registry need only its literal exports
-(`schemaVersion`, `meta`, `capabilities`) and the presence of `queries`, so this module
-parses a JavaScript literal subset and rejects anything else.
+Read literal metadata, selected capabilities, and the poster handler on each literal query.
+Skip query factories and unrelated expressions such as parameter builders.
 """
 from __future__ import annotations
 
@@ -12,6 +11,7 @@ IDENTIFIER = re.compile(r"[A-Za-z_$][\w$]*")
 NUMBER = re.compile(r"-?\d+(?:\.\d+)?")
 KEYWORD = re.compile(r"(true|false|null)(?![\w$])")
 STRING = re.compile(r"\"((?:\\.|[^\"\\\n])*)\"|'((?:\\.|[^'\\\n])*)'", re.S)
+TEMPLATE = re.compile(r"`(?:\\.|[^`\\])*`", re.S)
 SPACE = re.compile(r"(?:\s+|//[^\n]*|/\*.*?\*/)+", re.S)
 ESCAPE = re.compile(r"\\(u[0-9a-fA-F]{4}|x[0-9a-fA-F]{2}|.)", re.S)
 ESCAPES = {"n": "\n", "t": "\t", "r": "\r", "b": "\b", "f": "\f", "v": "\v", "0": "\0"}
@@ -97,10 +97,26 @@ class _Reader:
         """Read the literals the validator needs; skip the other handler declarations."""
         key = self.key()
         self.expect(":")
-        if key in {"uses", "playback", "subtitles"}:
+        if key in {"query", "uses", "playback", "subtitles"}:
             return key, self.value()
         self.skip_value()
         return key, None
+
+    def query_field(self) -> tuple[str, object]:
+        if self.peek() in {"'", '"'} or IDENTIFIER.match(self.text, self.pos):
+            key = self.key()
+            if key == "resolveImage":
+                self.expect(":")
+                return key, self.value()
+        self.skip_value()
+        return "", None
+
+    def query_image(self) -> object:
+        if self.peek() != "{":
+            self.skip_value()
+            return None
+        self.pos += 1
+        return dict(self.sequence("}", self.query_field)).get("resolveImage")
 
     def sequence(self, close: str, read) -> list:
         items = []
@@ -125,6 +141,12 @@ class _Reader:
             if char in {"'", '"'}:
                 self.string()
                 continue
+            if char == "`":
+                match = TEMPLATE.match(self.text, self.pos)
+                if not match:
+                    raise self.error()
+                self.pos = match.end()
+                continue
             if char in {"{", "[", "("}:
                 depth += 1
             elif char in {"}", "]", ")"}:
@@ -139,8 +161,12 @@ def _export(text: str, name: str) -> _Reader | None:
 
 def read_extension(text: str) -> dict:
     """Return the Extension exports. A missing export is None; a non-literal export raises LiteralError."""
+    queries = _export(text, "queries")
     result: dict = {"schemaVersion": None, "meta": None, "capabilities": None,
-                    "has_queries": re.search(r"^export\s+const\s+queries\s*=", text, re.M) is not None}
+                    "has_queries": queries is not None, "query_images": []}
+    if queries and queries.peek() == "[":
+        queries.pos += 1
+        result["query_images"] = queries.sequence("]", queries.query_image)
     for name in ("schemaVersion", "meta"):
         reader = _export(text, name)
         if reader is not None:
