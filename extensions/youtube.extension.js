@@ -190,7 +190,7 @@ async function subscriptionPage(p) {
   }
   // A single explicit tab keeps the direct path, including its server-side paging.
   if (inputs.length === 1 && sort === "default") {
-    var only = await subscriptionSource(inputs[0], p.exclude_streams === true);
+    var only = await subscriptionSource(inputs[0], p.exclude_streams === true, singleName);
     if (!only.playlist && only.urls.length === 1) {
       only.url = only.urls[0];
       return await subscriptionSourceRows(only, sort, start, end, p);
@@ -278,17 +278,28 @@ function subscriptionDate(row) {
   return isNaN(time) ? Infinity : time;
 }
 
-async function subscriptionSource(input, excludeStreams) {
+async function subscriptionSource(input, excludeStreams, name) {
   var playlistId = parsePlaylistId(input);
   if (playlistId) return {
     playlist: true, accountOwned: isAccountOwnedPlaylist(playlistId),
     urls: ["https://www.youtube.com/playlist?list=" + enc(playlistId)], input: input,
   };
   var source = await resolveSource(input);
-  if (!source) throw new Error("Could not identify the YouTube channel or playlist. Check the subscription link.");
+  if (!source) throw new Error(await unknownSourceReason(input, name || input));
   var explicit = /\/(videos|streams|shorts)\/?$/i.test(_mydea.text(input).trim().replace(/[?#].*$/, ""));
   var tabs = excludeStreams ? ["videos"] : explicit ? [source.tab] : ["videos", "streams"];
   return {playlist: false, urls: tabs.map(function(tab) { return "https://www.youtube.com" + source.path + "/" + tab; }), input: input};
+}
+
+// A subscription can be a link to a video of the channel. When YouTube hides the video, the link no longer leads to the channel.
+async function unknownSourceReason(input, name) {
+  var videoId = parseVideoId(input), subject = "\u201c" + name + "\u201d";
+  if (!videoId) return subject + " is not a link to a YouTube channel or playlist. Correct the subscription link.";
+  var player = parseInitialData(await videoPage(videoId), "ytInitialPlayerResponse = ") || {};
+  var playability = player.playabilityStatus || {}, reason = _mydea.text(playability.reason);
+  if (!playability.status || playability.status === "OK") return "Could not find the channel of " + subject + ". Try again later.";
+  return subject + " is saved as a link to a video that YouTube no longer shows" + (reason ? " (" + reason + ")" : "") +
+    ". Replace it with the link of the channel.";
 }
 
 function subscriptionSortToken(root, name) {
@@ -667,13 +678,18 @@ async function resolveChannel(input) {
   if (direct) return { path: direct, channelId: parseChannelId(input) };
   var videoId = parseVideoId(input);
   if (!videoId) return { path: "", channelId: "" };
-  var response = await _mydea.http.get(
-    "https://www.youtube.com/watch?v=" + enc(videoId) + "&app=desktop",
-    { headers: { Accept: "text/html" } },
-  );
-  var channelId = _mydea.firstMatch(typeof response.data === "string" ? response.data : "", /"browseId":"(UC[\w-]{20,})"/);
-  if (!channelId) return { path: "", channelId: "" };
+  // The video can become private or be deleted later: its channel stays known.
+  var key = "video-channel:" + videoId, channelId = _mydea.text(_mydea.storage.get(key));
+  if (!channelId) {
+    channelId = _mydea.firstMatch(await videoPage(videoId), /"browseId":"(UC[\w-]{20,})"/);
+    if (!channelId) return { path: "", channelId: "" };
+    _mydea.storage.set(key, channelId);
+  }
   return { path: "/channel/" + channelId, channelId: channelId };
+}
+
+function videoPage(videoId) {
+  return youtubePage("https://www.youtube.com/watch?v=" + enc(videoId), "en", false, true);
 }
 
 // Watch links, short links, embed, Shorts and bare 11-character IDs.
@@ -937,8 +953,8 @@ async function continuationPage(html, token, hl, account) {
 
 // Cut the JSON out of `var ytInitialData = {...};` by matching braces (skipping braces inside strings),
 // instead of a backtracking regex. `_mydea.jsonFromScript` ignores strings and breaks on braces in titles.
-function parseInitialData(html) {
-  var marker = html ? html.indexOf("ytInitialData") : -1;
+function parseInitialData(html, name) {
+  var marker = html ? html.indexOf(name || "ytInitialData") : -1;
   var start = marker < 0 ? -1 : html.indexOf("{", marker);
   if (start < 0) return null;
   var depth = 0, inString = false, escaped = false;
