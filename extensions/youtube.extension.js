@@ -511,9 +511,9 @@ export async function channelPlaylists(request) {
   var channel = await resolveChannel(_mydea.text((request || {}).keyword).trim());
   if (!channel.path) return [];
   var html = await youtubePage("https://www.youtube.com" + channel.path + "/playlists?view=1&sort=lad&flow=grid", PARSE_LANGUAGE, false);
-  var channelId = channel.channelId || _mydea.firstMatch(html, /"channelId":"(UC[\w-]{20,})"/);
-  if (!channelId) return [];
   var data = parseInitialData(html);
+  var channelId = channel.channelId || pageChannelId(data);
+  if (!channelId) return [];
   // The channel name shows beside the "Channel" menu item; the ID stands in when the page has none.
   var name = _mydea.text((((data || {}).metadata || {}).channelMetadataRenderer || {}).title);
   var tabs = channelNavigationTabs(data);
