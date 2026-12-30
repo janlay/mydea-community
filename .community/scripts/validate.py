@@ -231,8 +231,8 @@ def check_extension(path: Path, node: str | None) -> int:
             problem(f"field meta.icon must be builtin:<Name>, an http(s) URL of an image or page, or {RAW_BASE}extensions/{identifier}.png")
     if meta.get("requiresCredential") is not None and not isinstance(meta["requiresCredential"], bool):
         problem("field meta.requiresCredential must be true, false, or null")
-    # Only YouTube uses this legacy background-playback flag.
-    if meta.get("playsInBackground", False) not in ((True, False) if identifier == "youtube" else (False,)):
+    # Only services with native video playback can enable background playback.
+    if meta.get("playsInBackground", False) not in ((True, False) if identifier in ("youtube", "bilibili") else (False,)):
         problem("field meta.playsInBackground must be false when present")
     if "concurrentRequests" in meta and not (type(meta["concurrentRequests"]) is int
                                              and 1 <= meta["concurrentRequests"] <= 60):
