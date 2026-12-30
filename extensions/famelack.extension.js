@@ -10,9 +10,9 @@ export const meta = {
     name: "Famelack Live",
     author: "Mydea",
     description: "Browse, search, and watch live TV channels from around the world on Famelack.",
-    version: "1",
+    version: "1.0",
     url: "https://famelack.com/",
-    icon: "https://famelack.com/",
+    icon: "famelack.png",
     domains: ["*"]
 };
 
@@ -304,7 +304,6 @@ export const queries = [
         icon: "tv",
         resultType: "tvlive",
         fixedLayout: "landscape",
-        onSelect: "play",
         preserveOrder: true,
         params: [keywordParam, categoryParam, countryParam, languageParam, accessParam, sourceParam, sortParam, pageParam, countParam],
     },
@@ -315,7 +314,6 @@ export const queries = [
         icon: "shuffle",
         resultType: "tvlive",
         fixedLayout: "landscape",
-        onSelect: "play",
         preserveOrder: true,
         cacheTtlInDays: 0,
         params: [
@@ -332,7 +330,6 @@ export const queries = [
         title: "搜索频道",
         resultType: "tvlive",
         fixedLayout: "landscape",
-        onSelect: "play",
         preserveOrder: true,
         params: [
             { name: "query", title: "关键词", type: "input", required: true },

@@ -38,12 +38,25 @@ class _IconLinks(HTMLParser):
             self.links.append((svg, size, a["href"]))
 
 
+def _open(url: str):
+    return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "mydea-community-registry"}), timeout=15)
+
+
+def _is_image(url: str) -> bool:
+    try:
+        with _open(url) as response:
+            return response.headers.get_content_type().startswith("image/")
+    except Exception:
+        return False
+
+
 def resolve_icon(url: str) -> str | None:
-    """Follow redirects. An image URL is kept as its final URL; for an HTML page take its icon, SVG first.
+    """Follow redirects. An image URL is kept as its final URL; for an HTML page take its icon, SVG first, then
+    the largest. Declared icons that do not return an image are skipped, unless none does.
     When the page cannot be fetched (e.g. blocked by bot protection), fall back to the site's /favicon.ico."""
     fallback = urljoin(url, "/favicon.ico")
     try:
-        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "mydea-community-registry"}), timeout=15) as response:
+        with _open(url) as response:
             final = response.geturl()
             if response.headers.get_content_type().startswith("image/"):
                 return final
@@ -53,8 +66,9 @@ def resolve_icon(url: str) -> str | None:
         print(f"warning: icon {url} unavailable, falling back to {fallback}: {error}")
         return fallback
     root = urljoin(final, parser.base) if parser.base else final
-    best = next((link for link in parser.links if link[0]), None) or max(parser.links, key=lambda link: link[1], default=None)
-    return urljoin(root, best[2] if best else "/favicon.ico")
+    links = sorted(parser.links, key=lambda link: (not link[0], -link[1]))
+    icons = [urljoin(root, link[2]) for link in links] or [urljoin(root, "/favicon.ico")]
+    return next(filter(_is_image, icons), icons[0])
 
 
 def localized_paths(pattern: str) -> list[Path]:

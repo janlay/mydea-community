@@ -5,7 +5,7 @@ export const meta = {
   id: "bbc-one",
   name: "BBC One",
   description: "Browse BBC One highlights and search BBC One programmes on iPlayer.",
-  version: "1",
+  version: "1.0",
   url: "https://www.bbc.co.uk/bbcone",
   designatedLanguage: "en-GB",
   domains: ["www.bbc.co.uk", "ichef.bbci.co.uk"],

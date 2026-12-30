@@ -6,7 +6,7 @@ export const meta = {
   id: "iqiyi",
   name: "iQIYI",
   description: "Browse iQIYI catalog, rankings, and search.",
-  version: "1",
+  version: "1.0",
   url: "https://www.iqiyi.com/",
   designatedLanguage: "zh-Hans-CN",
   domains: ["iqiyi.com", "iqiyipic.com"],
@@ -910,6 +910,7 @@ function toMediaItem(row) {
   if (row.poster) item.poster = row.poster;
   if (row.backdrop) item.backdrop = row.backdrop;
   if (row.description) item.description = row.description;
+  if (row.tagline && item.mediaType === "tv") item.tagline = row.tagline;
   if (row.genre) item.genreTitle = row.genre;
   if (row.ratingText) {
     item.rating = row.ratingText;
@@ -932,6 +933,16 @@ async function enrichWithTmdb(rows, allowCrossType, context) {
     items.push(toMediaItem(rows[i]));
   }
   return items;
+}
+
+// The catalog gives only numbers: write them as the site does. A variety show has the date of the
+// last issue.
+function episodeText(entry) {
+  var total = _mydea.intValue(entry.videoCount) || 0;
+  var latest = _mydea.intValue(entry.latestOrder) || 0;
+  if (String(entry.channelId) === "6") return entry.period ? cleanText(entry.period) + "期" : "";
+  if (latest <= 0) return "";
+  return total > 0 && latest >= total ? total + "集全" : "更新至" + latest + "集";
 }
 
 function normalizeCatalogItem(entry, fallbackMediaType) {
@@ -970,6 +981,7 @@ function normalizeCatalogItem(entry, fallbackMediaType) {
     rating: score ? score.value : null,
     ratingText: score ? score.text : "",
     genre: cats,
+    tagline: episodeText(entry),
     poster: poster,
     backdrop: backdrop,
     description: cleanText(entry.description || entry.focus),
@@ -1160,6 +1172,7 @@ function normalizeSearchTemplate(tmpl) {
     rating: score ? score.value : null,
     ratingText: score ? score.text : "",
     genre: tags,
+    tagline: cleanText(info.subscriptContent),
     poster: httpsUrl(info.img),
     backdrop: httpsUrl(info.imgH),
     description: cleanText(info.introduction || info.brief || info.subtitle),

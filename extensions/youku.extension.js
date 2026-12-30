@@ -6,7 +6,7 @@ export const meta = {
   id: "youku",
   name: "Youku",
   description: "Browse Youku catalog, rankings, and search.",
-  version: "1",
+  version: "1.0",
   url: "https://www.youku.com/",
   designatedLanguage: "zh-Hans-CN",
   domains: ["youku.com", "ykimg.com"],
@@ -917,6 +917,7 @@ function toMediaItem(row) {
   if (row.poster) item.poster = row.poster;
   if (row.backdrop) item.backdrop = row.backdrop;
   if (row.description) item.description = row.description;
+  if (row.tagline && item.mediaType === "tv") item.tagline = row.tagline;
   if (row.genre) item.genreTitle = row.genre;
   if (row.ratingText) {
     item.rating = row.ratingText;
@@ -962,6 +963,8 @@ function normalizeCategoryItem(entry, mediaType, yearHint, genreHint) {
     rating: score ? score.value : null,
     ratingText: score ? score.text : "",
     genre: cleanText(genreHint),
+    // The label can also be a promotion ("限免06集").
+    tagline: /全|更新/.test(entry.summary) ? cleanText(entry.summary) : "",
     poster: httpsUrl(entry.img),
     backdrop: "",
     description: desc,
@@ -1169,6 +1172,7 @@ function normalizeSearchCard(card) {
     rating: score ? score.value : null,
     ratingText: score ? score.text : "",
     genre: feat.genre,
+    tagline: cleanText(cd.stripeBottom),
     poster: poster,
     backdrop: "",
     description: desc,

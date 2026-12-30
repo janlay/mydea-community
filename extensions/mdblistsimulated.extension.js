@@ -1,12 +1,11 @@
 export const schemaVersion = 1;
 export const meta = {
   description: "Import public MDBList lists without an API key.",
-  version: "1",
+  version: "1.0",
   id: "mdblistsimulated",
   name: "MDBList Simulated",
   author: "Mydea",
   url: "https://mdblist.com/",
-  icon: "builtin:MDBList",
   designatedLanguage: "en-US",
   domains: ["mdblist.com"],
 };

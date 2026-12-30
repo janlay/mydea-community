@@ -40,7 +40,7 @@ EXTENSION_SCRIPT = re.compile(r"^([a-z0-9][a-z0-9-]*)\.extension\.js$")
 EXTENSION_ICON = re.compile(r"^([a-z0-9][a-z0-9-]*)\.png$")
 EXTENSION_META_KEYS = {"id", "version", "name", "title", "description", "icon", "author", "url",
                        "concurrentRequests", "domains", "requiresCredential",
-                       "playsInBackground", "designatedLanguage"}
+                       "designatedLanguage"}
 # Service identifiers of the app's built-in scripts (source.rs::BUILTINS) and its other providers.
 RESERVED_SERVICE_IDS = {"tmdb", "imdb", "trakt", "letterboxd", "rottentomatoes", "mdblist",
                         "nuvio", "douban", "tvdb", "mydea", "library", "plex", "emby",
@@ -223,17 +223,14 @@ def check_extension(path: Path, node: str | None) -> int:
         problem("field meta.url must be an https URL")
     if "icon" in meta:
         icon = meta["icon"]
-        if icon == f"{RAW_BASE}extensions/{identifier}.png":
+        if icon in (f"{identifier}.png", f"{RAW_BASE}extensions/{identifier}.png"):
             if not (EXTENSIONS / f"{identifier}.png").is_file():
                 problem(f"field meta.icon points at {icon} but that file is missing")
         elif not (isinstance(icon, str) and (BUILTIN_ICON.fullmatch(icon) or (
                 urlparse(icon).scheme in ("http", "https") and urlparse(icon).netloc))):
-            problem(f"field meta.icon must be builtin:<Name>, an http(s) URL of an image or page, or {RAW_BASE}extensions/{identifier}.png")
+            problem(f"field meta.icon must be builtin:<Name>, an http(s) URL of an image or page, or {identifier}.png")
     if meta.get("requiresCredential") is not None and not isinstance(meta["requiresCredential"], bool):
         problem("field meta.requiresCredential must be true, false, or null")
-    # Only services with native video playback can enable background playback.
-    if meta.get("playsInBackground", False) not in ((True, False) if identifier in ("youtube", "bilibili") else (False,)):
-        problem("field meta.playsInBackground must be false when present")
     if "concurrentRequests" in meta and not (type(meta["concurrentRequests"]) is int
                                              and 1 <= meta["concurrentRequests"] <= 60):
         problem("field meta.concurrentRequests must be an integer from 1 to 60")

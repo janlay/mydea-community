@@ -5,7 +5,7 @@ export const meta = {
   id: "hbo",
   name: "HBO",
   description: "Browse and search the HBO Max catalog by region via JustWatch.",
-  version: "1",
+  version: "1.0",
   url: "https://www.hbomax.com/",
   domains: ["apis.justwatch.com", "images.justwatch.com", "hbomax.com"],
 };
@@ -97,7 +97,7 @@ const query = `query Catalog($country: Country!, $language: Language!, $filter: 
     edges {
       node {
         id objectType
-        offers(country: $country, platform: WEB, filter: { packages: ["${provider}"] }) { standardWebURL }
+        offers(country: $country, platform: WEB, filter: { packages: ["${provider}"] }) { standardWebURL elementCount }
         content(country: $country, language: $language) {
           title originalTitle originalReleaseYear shortDescription fullPath
           posterUrl(profile: S332, format: JPG)
@@ -108,7 +108,14 @@ const query = `query Catalog($country: Country!, $language: Language!, $filter: 
   }
 }`;
 
-function mediaItem({ node }) {
+// The number of seasons in the subscription.
+function seasonText(node, context) {
+  const count = Math.max(0, ...(node.offers || []).map(offer => _mydea.intValue(offer.elementCount) || 0));
+  if (node.objectType !== "SHOW" || !count) return undefined;
+  return /^zh/i.test(context?.locale) ? count + " 季" : count + (count === 1 ? " season" : " seasons");
+}
+
+function mediaItem({ node }, context) {
   const data = node?.content;
   if (!node?.id || !data?.title || !["MOVIE", "SHOW"].includes(node.objectType)) return null;
   const url = node.offers?.[0]?.standardWebURL;
@@ -121,6 +128,7 @@ function mediaItem({ node }) {
     title: data.title,
     originalTitle: data.originalTitle,
     releaseDate: data.originalReleaseYear ? String(data.originalReleaseYear) : undefined,
+    tagline: seasonText(node, context),
     description: data.shortDescription,
     poster: data.posterUrl ? "https://images.justwatch.com" + data.posterUrl : undefined,
     link: /^https:\/\/(?:[a-z0-9-]+\.)*hbomax\.com\//i.test(url)
@@ -147,7 +155,7 @@ async function titles(params, context, filter) {
   const body = typeof response.data === "string" ? JSON.parse(response.data) : response.data;
   const rows = body?.data?.popularTitles?.edges;
   if (!Array.isArray(rows)) throw new Error(body?.errors?.[0]?.message || "Invalid JustWatch response");
-  return rows.map(mediaItem).filter(Boolean);
+  return rows.map(row => mediaItem(row, context)).filter(Boolean);
 }
 
 export async function catalog(params = {}, context) {

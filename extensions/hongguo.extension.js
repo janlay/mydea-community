@@ -5,7 +5,7 @@ export const meta = {
   id: "hongguo",
   name: "Hongguo",
   description: "Browse short dramas, search by title or cast, and play episodes published on the public website.",
-  version: "1.2",
+  version: "1.0",
   url: "https://hongguoduanju.com/",
   designatedLanguage: "zh-Hans-CN",
   domains: ["hongguoduanju.com", "byteimg.com"],
@@ -30,12 +30,12 @@ const page = { name: "page", title: "Page", type: "page", defaultValue: "1", col
 export const queries = [
   {
     function: "catalog", title: "Short Dramas", icon: "tv",
-    resultType: "video", fixedLayout: "portrait", onSelect: "play", preserveOrder: true, params: [channel, page],
+    resultType: "video", fixedLayout: "portrait", preserveOrder: true, params: [channel, page],
   },
   {
     function: "search", title: "Search", icon: "magnifyingglass",
     description: "Search up to 800 titles in one channel. The first search loads the catalog.",
-    resultType: "video", fixedLayout: "portrait", onSelect: "play", preserveOrder: true,
+    resultType: "video", fixedLayout: "portrait", preserveOrder: true,
     params: [
       { name: "query", title: "Title or Cast", type: "input", required: true },
       channel, page,

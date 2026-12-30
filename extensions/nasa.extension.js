@@ -5,10 +5,9 @@ export const meta = {
     id: "nasa",
     name: "NASA",
     description: "Search and play public NASA videos by keyword. Requires Mydea with external video playback support.",
-    version: "1",
+    version: "1.0",
     author: "Mydea",
     url: "https://images.nasa.gov/",
-    icon: "http://nasa.gov",
     domains: ["images-api.nasa.gov", "images-assets.nasa.gov"],
 };
 

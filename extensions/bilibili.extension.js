@@ -5,9 +5,8 @@ export const meta = {
   id: "bilibili",
   name: "Bilibili",
   description: "Browse and play Bilibili videos. Sign in for eligible VIP episodes.",
-  version: "1.14",
+  version: "1.0",
   url: "https://www.bilibili.com/",
-  playsInBackground: true,
   designatedLanguage: "zh-Hans-CN",
   domains: ["api.bilibili.com", "b23.tv", "hdslb.com", "bilivideo.com", "bilivideo.cn"],
 };
@@ -210,7 +209,7 @@ export const queries = [
   },
   {
     function: "videos", title: "Popular Videos", icon: "play.rectangle",
-    resultType: "bilibili", filters: videoFilters, preserveOrder: true,
+    resultType: "bilibili", filters: videoFilters, preserveOrder: true, cacheTtlInDays: 0,
     params: [
       {
         name: "section", title: "Section", type: "enumeration", defaultValue: "",
@@ -231,7 +230,7 @@ export const queries = [
     function: "subscription", title: "Subscription", icon: "person.crop.rectangle.stack",
     resultType: "bilibili", filters: [...videoFilters, { key: "sourceInput", title: "Source", type: "text" }],
     preserveOrder: true, isPrivate: true, cacheTtlInDays: 0, params: subscriptionParams,
-    variables: [{ name: "channel", title: "Uploader", param: "subscription" }],
+    variables: [{ name: "channel", title: "Uploader / Playlist", param: "subscription" }],
     defaultTitle: "$channel.title",
   },
   ownListQuery("history", "history", "History", "clock.arrow.circlepath"),
@@ -284,6 +283,7 @@ export const translation = {
     "*": "Start playback in audio mode; you can switch to video at any time during playback.",
   },
   "Uploader": { "zh-Hans": "UP 主", "zh-Hant": "UP 主", "*": "Uploader" },
+  "Uploader / Playlist": { "zh-Hans": "UP 主 / 播放列表", "zh-Hant": "UP 主 / 播放清單", "*": "Uploader / Playlist" },
   "Published": { "zh-Hans": "发布日期", "zh-Hant": "發佈日期", "*": "Published" },
   "Duration (sec)": { "zh-Hans": "时长（秒）", "zh-Hant": "時長（秒）", "*": "Duration (sec)" },
   "Subscription": { "zh-Hans": "订阅", "zh-Hant": "訂閱", "*": "Subscription" },
@@ -779,6 +779,7 @@ export async function myFavorites() {
 
 // The channel page and the card menu of the app: the uploader, then the seasons (合集) and series (系列) of the uploader,
 // the list with the newest video first. `subtitle` is the tabs of the page, and the number of videos of a list.
+// `updatedAt` is the time of the newest video of a season, or of the last change of a series.
 export async function uploaderLists({ keyword } = {}) {
   const { mid } = await parseSource(_mydea.text(keyword).trim());
   if (!mid) return [];
@@ -797,6 +798,7 @@ export async function uploaderLists({ keyword } = {}) {
       value: "https://space.bilibili.com/" + mid + "/lists/" + (list.season_id || list.series_id) +
         "?type=" + (list.season_id ? "season" : "series"),
       title: list.title || list.name, subtitle: String(list.total),
+      updatedAt: newest(list) ? new Date(newest(list) * 1000).toISOString() : undefined,
     })),
   ];
 }

@@ -6,7 +6,7 @@ export const meta = {
   id: "tencent-video",
   name: "Tencent Video",
   description: "Browse Tencent Video catalog, rankings, and search.",
-  version: "1",
+  version: "1.0",
   url: "https://v.qq.com/",
   designatedLanguage: "zh-Hans-CN",
   domains: ["qq.com", "qpic.cn"],
@@ -750,11 +750,16 @@ function parseBracketNames(value) {
   }).slice(0, 10);
 }
 
-function extractScore(markLabelJson) {
+// The corner label of a poster: the score of a movie, or the episodes of a show ("全30集").
+function cornerLabel(markLabelJson) {
   var parsed = parseJSON(markLabelJson);
-  if (!parsed || typeof parsed !== "object") return null;
+  if (!parsed || typeof parsed !== "object") return "";
   var slot = parsed["4"] && parsed["4"].info;
-  var text = _mydea.text(slot && slot.text);
+  return _mydea.text(slot && slot.text);
+}
+
+function extractScore(markLabelJson) {
+  var text = cornerLabel(markLabelJson);
   if (!/^\d(?:\.\d)?$/.test(text)) return null;
   var num = _mydea.numberValue(text);
   return num != null && num > 0 && num <= 10 ? { text: text, value: num } : null;
@@ -882,6 +887,7 @@ function normalizeMvlCard(card, fallbackMediaType) {
     ratingText: score ? score.text : "",
     area: cleanText(p.area_name || p.areaName || p.gen_area_name),
     genre: cleanText(p.main_genre),
+    tagline: cleanText(p.timelong) || (score ? "" : cornerLabel(p.latest_mark_label)),
     poster: poster,
     backdrop: backdrop,
     description: desc,
@@ -1064,6 +1070,7 @@ function toMediaItem(row) {
   if (row.poster) item.poster = row.poster;
   if (row.backdrop) item.backdrop = row.backdrop;
   if (row.description) item.description = row.description;
+  if (row.tagline && item.mediaType === "tv") item.tagline = row.tagline;
   if (row.genre) item.genreTitle = row.genre;
   if (row.ratingText) {
     item.rating = row.ratingText;
@@ -1201,6 +1208,7 @@ function normalizeVideoInfoItem(item, fallbackMediaType) {
     ratingText: score ? score.text : "",
     area: cleanText(vi.area),
     genre: genre,
+    tagline: score ? "" : cornerLabel(vi.imgTag),
     poster: poster,
     backdrop: "",
     description: desc,

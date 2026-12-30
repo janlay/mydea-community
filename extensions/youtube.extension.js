@@ -6,11 +6,8 @@ export const meta = {
   name: "YouTube",
   author: "Mydea",
   url: "https://www.youtube.com",
-  icon: "http://youtube.com",
   designatedLanguage: "en-US",
   domains: ["www.youtube.com", "i.ytimg.com", "i2.ytimg.com"],
-  // Regular YouTube videos are not movies or TV shows, so skip metadata identification.
-  playsInBackground: true,
 };
 
 // Web sign-in: when already signed in to Google, `passive` redirects straight back to YouTube.
@@ -29,7 +26,6 @@ export const config = [
   // Channel and playlist pages are large HTML pages.
   { name: "requestTimeout", title: "Timeout in seconds", type: "count", defaultValue: 30 },
   { name: "concurrentRequests", title: "Max Concurrency", type: "count", defaultValue: 2 },
-  { name: "backgroundPlayback", title: "Background Playback on iPhone and iPad", type: "boolean", defaultValue: true },
   {
     name: "backgroundPlaybackDataSaver",
     title: "Data-Saving Background Playback on iPhone and iPad",
@@ -143,13 +139,21 @@ export const queries = [
     params: youtubeParams("channel_shortcut", "playlist_shortcut", "subscription", "sort_by", "exclude_streams", "hide_members_only", "audio_only", "removePattern", "page", "page_size"),
     preserveOrder: true,
     // `$channel.title` / `$channel.icon`: written together with the ID when a source is selected.
-    variables: [{ name: "channel", title: "Channel", param: "subscription" }],
+    variables: [{ name: "channel", title: "Channel / Playlist", param: "subscription" }],
     defaultTitle: "$channel.title",
   }),
   ownListQuery("history", "history", "History", "clock.arrow.circlepath"),
   ownListQuery("watch_later", "watchLater", "Watch Later", "clock"),
   ownListQuery("liked_videos", "liked", "Liked Videos", "hand.thumbsup"),
 ];
+
+// The app translates the other texts.
+export const translation = {
+  "Channel / Playlist": {
+    "zh-Hans": "频道 / 播放列表", "zh-Hant": "頻道 / 播放清單", ja: "チャンネル / プレイリスト", ko: "채널 / 재생목록",
+    "*": "Channel / Playlist",
+  },
+};
 
 // Subscription accepts comma-separated sources. Apply the requested complete order before paging.
 export async function subscription(params) {
