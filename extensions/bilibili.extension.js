@@ -519,7 +519,7 @@ const lists = {
   season: {
     size: 100,
     path: ({ id, mid }, page) => "/x/polymer/web-space/seasons_archives_list?mid=" + mid + "&season_id=" + id +
-      "&sort_reverse=false&page_size=100&page_num=" + page,
+      "&sort_reverse=true&page_size=100&page_num=" + page,
     rows: data => data.archives, total: data => data.page?.total,
   },
   series: {
@@ -656,7 +656,7 @@ async function checkedRows(source, sort, rows, hidesMemberOnly) {
     const data = await request("/x/v2/medialist/resource/list?mobi_app=web&otype=2&direction=false&with_current=true" +
       "&type=" + { uploader: 1, favorite: 3, series: 5, season: 8 }[source.kind] + "&biz_id=" + source.id +
       "&oid=" + first.aid + "&ps=" + Math.min(100, rows.length + 5) +
-      "&sort_field=" + (sort === "popular" ? 2 : 1) + "&desc=" + (sort !== "oldest" && source.kind !== "season"), true);
+      "&sort_field=" + (sort === "popular" ? 2 : 1) + "&desc=" + (sort !== "oldest"), true);
     for (const item of data.media_list || []) marks.set(item.bv_id, hidesMemberOnly && item.badge?.text === "充电专属");
   } catch (_) {}
   const open = rows.filter(row => row.bvid && !marks.has(row.bvid));
