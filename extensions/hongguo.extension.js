@@ -83,7 +83,7 @@ function series(row) {
     title: row.series_name, poster: row.series_cover,
     link: meta.url + "detail?series_id=" + row.series_id,
     description: row.series_intro, genreTitle: (row.tags || []).join(" / "),
-    tagline: row.episode_cnt ? row.episode_cnt + " 集" : undefined,
+    tagline: _mydea.text(row.episode_right_text) || undefined,
     rating: row.rating ? String(row.rating) : undefined, ratingSource: row.rating ? title : undefined,
     cast: cast.filter(Boolean),
   };
@@ -95,7 +95,7 @@ async function pages(id, first, count) {
   const missing = [];
   for (let i = 0; i < count; i++) {
     const number = first + i;
-    const key = "catalog:v2:" + id + ":" + number;
+    const key = "catalog:v3:" + id + ":" + number;
     const cached = _mydea.cache.get(key);
     if (cached) results[i] = JSON.parse(cached);
     else missing.push({ i, number, key });
