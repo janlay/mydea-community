@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "page",
+  "author": "Mydea",
+  "icon": "tv",
+  "title": "影集",
+  "showsCollectionServiceIcons": true,
+  "collections": [
+    {
+      "title": "本週熱門影集",
+      "service": "tmdb",
+      "query": "trending",
+      "params": [
+        {
+          "name": "media_type",
+          "value": "tv"
+        }
+      ],
+      "layout": "carousel",
+      "cacheTtlInDays": 1
+    },
+    {
+      "title": "爛番茄口碑影集",
+      "service": "rottentomatoes",
+      "query": "browse",
+      "params": [
+        {
+          "name": "category",
+          "value": "tv_series_browse"
+        },
+        {
+          "name": "critics",
+          "value": "fresh"
+        },
+        {
+          "name": "page_size",
+          "value": "10"
+        }
+      ],
+      "layout": "itunes",
+      "cacheTtlInDays": 1
+    },
+    {
+      "title": "本地影集",
+      "service": "tmdb",
+      "query": "regional",
+      "params": [
+        {
+          "name": "media_type",
+          "value": "tv"
+        },
+        {
+          "name": "regional_scope",
+          "value": "origin"
+        },
+        {
+          "name": "region",
+          "value": "{{region}}"
+        },
+        {
+          "name": "released_within",
+          "value": "365"
+        }
+      ],
+      "layout": "grid",
+      "cacheTtlInDays": 1,
+      "includedRegions": [
+        "JP",
+        "KR",
+        "TW",
+        "HK",
+        "GB",
+        "FR",
+        "DE",
+        "ES",
+        "IT",
+        "IN",
+        "BR",
+        "MX",
+        "TH",
+        "TR",
+        "CA",
+        "AU"
+      ],
+      "limit": 10
+    },
+    {
+      "title": "韓劇",
+      "service": "tmdb",
+      "query": "regional",
+      "params": [
+        {
+          "name": "media_type",
+          "value": "tv"
+        },
+        {
+          "name": "regional_scope",
+          "value": "origin"
+        },
+        {
+          "name": "region",
+          "value": "KR"
+        },
+        {
+          "name": "released_within",
+          "value": "365"
+        }
+      ],
+      "layout": "grid",
+      "cacheTtlInDays": 1,
+      "excludedRegions": [
+        "KR"
+      ],
+      "limit": 10
+    },
+    {
+      "title": "日劇",
+      "service": "tmdb",
+      "query": "regional",
+      "params": [
+        {
+          "name": "media_type",
+          "value": "tv"
+        },
+        {
+          "name": "regional_scope",
+          "value": "origin"
+        },
+        {
+          "name": "region",
+          "value": "JP"
+        },
+        {
+          "name": "released_within",
+          "value": "365"
+        }
+      ],
+      "layout": "grid",
+      "cacheTtlInDays": 1,
+      "excludedRegions": [
+        "JP"
+      ],
+      "limit": 10
+    },
+    {
+      "title": "歷年高分",
+      "service": "tmdb",
+      "query": "top_rated",
+      "params": [
+        {
+          "name": "media_type",
+          "value": "tv"
+        }
+      ],
+      "layout": "hive",
+      "cacheTtlInDays": 7
+    }
+  ]
+}

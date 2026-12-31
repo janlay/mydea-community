@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "kind": "page",
+  "author": "Mydea",
+  "icon": "trophy",
+  "title": "名作と受賞作",
+  "showsCollectionServiceIcons": true,
+  "collections": [
+    {
+      "title": "アカデミー賞 作品賞",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/ja/oscars.list.json"
+        }
+      ],
+      "layout": "carousel",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "作品賞"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "カンヌ映画祭 パルム・ドール",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/ja/cannes.list.json"
+        }
+      ],
+      "layout": "grid",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "パルム・ドール"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "ヴェネツィア映画祭 金獅子賞",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/ja/venice.list.json"
+        }
+      ],
+      "layout": "grid",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "金獅子賞"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "日本アカデミー賞 最優秀作品賞",
+      "service": "letterboxd",
+      "query": "custom_list",
+      "params": [
+        {
+          "name": "list_url",
+          "value": "https://letterboxd.com/stately_plump/list/japan-academy-prize-for-best-picture-of-the/"
+        },
+        {
+          "name": "page_size",
+          "value": "60"
+        }
+      ],
+      "layout": "grid",
+      "limit": 10,
+      "sortBy": [
+        [
+          "releaseDate",
+          "desc"
+        ]
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "エミー賞 作品賞（ドラマ・シリーズ）",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/ja/emmys.list.json"
+        }
+      ],
+      "layout": "grid",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "作品賞 ドラマ・シリーズ部門"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "NYT 21世紀の映画ベスト100",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/press/ja/nyt-best-movies-21st-century.list.json"
+        }
+      ],
+      "layout": "itunes",
+      "limit": 10,
+      "sortBy": [
+        [
+          "rank",
+          "asc"
+        ]
+      ],
+      "bindings": [
+        "title with year",
+        "ranking"
+      ],
+      "cacheTtlInDays": 360
+    },
+    {
+      "title": "NYT 21世紀の TV 番組ベスト100",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/press/ja/nyt-best-tv-shows-21st-century.list.json"
+        }
+      ],
+      "layout": "itunes",
+      "limit": 10,
+      "sortBy": [
+        [
+          "rank",
+          "asc"
+        ]
+      ],
+      "bindings": [
+        "title with year",
+        "ranking"
+      ],
+      "cacheTtlInDays": 360
+    }
+  ]
+}

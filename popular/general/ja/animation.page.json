@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "kind": "page",
+  "author": "Mydea",
+  "icon": "sparkles.tv",
+  "title": "アニメ",
+  "showsCollectionServiceIcons": true,
+  "collections": [
+    {
+      "title": "Crunchyroll の人気作品",
+      "service": "nuvio",
+      "query": "streaming",
+      "params": [
+        {
+          "name": "provider",
+          "value": "cru"
+        },
+        {
+          "name": "media_type",
+          "value": "series"
+        }
+      ],
+      "layout": "carousel",
+      "limit": 20
+    },
+    {
+      "title": "アニメーション映画",
+      "service": "letterboxd",
+      "query": "custom_list",
+      "params": [
+        {
+          "name": "list_shortcut",
+          "value": "genre/animation"
+        },
+        {
+          "name": "list_url",
+          "value": "genre/animation"
+        },
+        {
+          "name": "page_size",
+          "value": "20"
+        }
+      ],
+      "layout": "itunes"
+    },
+    {
+      "title": "高評価のアニメ",
+      "service": "rottentomatoes",
+      "query": "browse",
+      "params": [
+        {
+          "name": "category",
+          "value": "tv_series_browse"
+        },
+        {
+          "name": "critics",
+          "value": "fresh"
+        },
+        {
+          "name": "genres",
+          "value": "anime"
+        },
+        {
+          "name": "page_size",
+          "value": "10"
+        }
+      ],
+      "layout": "grid",
+      "cacheTtlInDays": 1
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "kind": "page",
+  "author": "Mydea",
+  "icon": "trophy",
+  "title": "Classics & Awards",
+  "showsCollectionServiceIcons": true,
+  "collections": [
+    {
+      "title": "Academy Awards — Best Picture",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/en/oscars.list.json"
+        }
+      ],
+      "layout": "carousel",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "Best Picture"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "Cannes — Palme d'Or",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/en/cannes.list.json"
+        }
+      ],
+      "layout": "grid",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "Palme d'Or"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "Venice — Golden Lion",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/en/venice.list.json"
+        }
+      ],
+      "layout": "grid",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "Golden Lion"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "Berlin — Golden Bear",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/en/berlinale.list.json"
+        }
+      ],
+      "layout": "grid",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "Golden Bear for Best Film"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "Golden Globes — Best Drama",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/en/golden-globes.list.json"
+        }
+      ],
+      "layout": "grid",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "Best Motion Picture – Drama"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "Emmys — Best Drama Series",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/en/emmys.list.json"
+        }
+      ],
+      "layout": "grid",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "Outstanding Drama Series"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "NYT — Best Movies of the 21st Century",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/press/en/nyt-best-movies-21st-century.list.json"
+        }
+      ],
+      "layout": "itunes",
+      "limit": 10,
+      "sortBy": [
+        [
+          "rank",
+          "asc"
+        ]
+      ],
+      "bindings": [
+        "title with year",
+        "ranking"
+      ],
+      "cacheTtlInDays": 360
+    },
+    {
+      "title": "NYT — Best TV Shows of the 21st Century",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/press/en/nyt-best-tv-shows-21st-century.list.json"
+        }
+      ],
+      "layout": "itunes",
+      "limit": 10,
+      "sortBy": [
+        [
+          "rank",
+          "asc"
+        ]
+      ],
+      "bindings": [
+        "title with year",
+        "ranking"
+      ],
+      "cacheTtlInDays": 360
+    }
+  ]
+}

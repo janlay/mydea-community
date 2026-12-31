@@ -35,7 +35,7 @@
       "cacheTtlInDays": 7
     },
     {
-      "title": "대기열",
+      "title": "재생 대기열",
       "service": "mydea",
       "query": "queue",
       "params": [],

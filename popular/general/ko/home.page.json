@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "kind": "page",
+  "author": "Mydea",
+  "icon": "house",
+  "title": "홈",
+  "showsCollectionServiceIcons": true,
+  "collections": [
+    {
+      "title": "이번 주 트렌드",
+      "service": "tmdb",
+      "query": "trending",
+      "params": [
+        {
+          "name": "media_type",
+          "value": ""
+        }
+      ],
+      "layout": "carousel",
+      "cacheTtlInDays": 1
+    },
+    {
+      "title": "이어보기",
+      "service": "media.library",
+      "query": "continue_watching",
+      "params": [
+        {
+          "name": "sources",
+          "value": "*"
+        },
+        {
+          "name": "page_size",
+          "value": "12"
+        }
+      ],
+      "layout": "hero",
+      "cacheTtlInDays": 7
+    },
+    {
+      "title": "재생 대기열",
+      "service": "mydea",
+      "query": "queue",
+      "params": [],
+      "layout": "hero"
+    },
+    {
+      "title": "최근 추가",
+      "service": "media.library",
+      "query": "recently_added",
+      "params": [
+        {
+          "name": "sources",
+          "value": "*"
+        }
+      ],
+      "layout": "grid"
+    },
+    {
+      "title": "현재 상영작",
+      "service": "tmdb",
+      "query": "now_playing",
+      "params": [
+        {
+          "name": "region",
+          "value": "{{region}}"
+        }
+      ],
+      "layout": "film",
+      "cacheTtlInDays": 1
+    },
+    {
+      "title": "넷플릭스 인기 시리즈",
+      "service": "nuvio",
+      "query": "netflix_top10",
+      "params": [
+        {
+          "name": "media_type",
+          "value": "series"
+        },
+        {
+          "name": "region",
+          "value": "{{region}}"
+        }
+      ],
+      "layout": "itunes",
+      "excludedRegions": [
+        "CN",
+        "MO",
+        "MY"
+      ]
+    },
+    {
+      "title": "인기 시리즈",
+      "service": "tmdb",
+      "query": "popular",
+      "params": [
+        {
+          "name": "media_type",
+          "value": "tv"
+        }
+      ],
+      "layout": "itunes",
+      "cacheTtlInDays": 1,
+      "includedRegions": [
+        "CN",
+        "MO",
+        "MY"
+      ]
+    },
+    {
+      "title": "국내 신작",
+      "service": "tmdb",
+      "query": "regional",
+      "params": [
+        {
+          "name": "media_type",
+          "value": ""
+        },
+        {
+          "name": "regional_scope",
+          "value": "origin"
+        },
+        {
+          "name": "region",
+          "value": "{{region}}"
+        },
+        {
+          "name": "released_within",
+          "value": "365"
+        }
+      ],
+      "layout": "grid",
+      "cacheTtlInDays": 1,
+      "includedRegions": [
+        "JP",
+        "KR",
+        "TW",
+        "HK",
+        "GB",
+        "FR",
+        "DE",
+        "ES",
+        "IT",
+        "IN",
+        "BR",
+        "MX",
+        "TH",
+        "TR",
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "title": "개봉 예정",
+      "service": "tmdb",
+      "query": "upcoming",
+      "params": [
+        {
+          "name": "region",
+          "value": "{{region}}"
+        }
+      ],
+      "layout": "grid",
+      "cacheTtlInDays": 1,
+      "bindings": [
+        "Title with Year",
+        "releaseDate"
+      ]
+    }
+  ]
+}

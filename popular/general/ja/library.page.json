@@ -35,7 +35,7 @@
       "cacheTtlInDays": 7
     },
     {
-      "title": "キュー",
+      "title": "再生キュー",
       "service": "mydea",
       "query": "queue",
       "params": [],

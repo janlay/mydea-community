@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "page",
+  "author": "Mydea",
+  "icon": "house",
+  "title": "首页",
+  "showsCollectionServiceIcons": true,
+  "collections": [
+    {
+      "title": "本周热门",
+      "service": "tmdb",
+      "query": "trending",
+      "params": [
+        {
+          "name": "media_type",
+          "value": ""
+        }
+      ],
+      "layout": "carousel",
+      "cacheTtlInDays": 1
+    },
+    {
+      "title": "继续观看",
+      "service": "media.library",
+      "query": "continue_watching",
+      "params": [
+        {
+          "name": "sources",
+          "value": "*"
+        },
+        {
+          "name": "page_size",
+          "value": "12"
+        }
+      ],
+      "layout": "hero",
+      "cacheTtlInDays": 7
+    },
+    {
+      "title": "播放队列",
+      "service": "mydea",
+      "query": "queue",
+      "params": [],
+      "layout": "hero"
+    },
+    {
+      "title": "最近添加",
+      "service": "media.library",
+      "query": "recently_added",
+      "params": [
+        {
+          "name": "sources",
+          "value": "*"
+        }
+      ],
+      "layout": "grid"
+    },
+    {
+      "title": "影院上映",
+      "service": "douban",
+      "query": "theaters",
+      "params": [
+        {
+          "name": "theaters_region",
+          "value": "{{region}}"
+        }
+      ],
+      "layout": "film",
+      "includedRegions": [
+        "CN",
+        "HK"
+      ]
+    },
+    {
+      "title": "影院上映",
+      "service": "tmdb",
+      "query": "now_playing",
+      "params": [
+        {
+          "name": "region",
+          "value": "{{region}}"
+        }
+      ],
+      "layout": "film",
+      "cacheTtlInDays": 1,
+      "excludedRegions": [
+        "CN",
+        "HK"
+      ]
+    },
+    {
+      "title": "实时热播",
+      "service": "douban",
+      "query": "collection",
+      "params": [
+        {
+          "name": "collection",
+          "value": "tv_real_time_hotest"
+        }
+      ],
+      "layout": "itunes"
+    },
+    {
+      "title": "一周口碑",
+      "service": "douban",
+      "query": "collection",
+      "params": [
+        {
+          "name": "collection",
+          "value": "movie_weekly_best"
+        }
+      ],
+      "layout": "grid"
+    },
+    {
+      "title": "即将上映",
+      "service": "douban",
+      "query": "collection",
+      "params": [
+        {
+          "name": "collection",
+          "value": "movie_soon"
+        },
+        {
+          "name": "page_size",
+          "value": "10"
+        }
+      ],
+      "layout": "grid",
+      "bindings": [
+        "Title with Year",
+        "regionalReleaseDate"
+      ],
+      "includedRegions": [
+        "CN"
+      ]
+    },
+    {
+      "title": "即将上映",
+      "service": "tmdb",
+      "query": "upcoming",
+      "params": [
+        {
+          "name": "region",
+          "value": "{{region}}"
+        }
+      ],
+      "layout": "grid",
+      "cacheTtlInDays": 1,
+      "bindings": [
+        "Title with Year",
+        "releaseDate"
+      ],
+      "excludedRegions": [
+        "CN"
+      ]
+    }
+  ]
+}

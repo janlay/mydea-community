@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "kind": "page",
+  "author": "Mydea",
+  "icon": "trophy",
+  "title": "經典與獎項",
+  "showsCollectionServiceIcons": true,
+  "collections": [
+    {
+      "title": "奧斯卡 — 最佳影片",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/zh-Hant/oscars.list.json"
+        }
+      ],
+      "layout": "carousel",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "最佳影片"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "坎城 — 金棕櫚獎",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/zh-Hant/cannes.list.json"
+        }
+      ],
+      "layout": "grid",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "金棕櫚獎"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "威尼斯 — 金獅獎",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/zh-Hant/venice.list.json"
+        }
+      ],
+      "layout": "grid",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "金獅獎"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "柏林 — 金熊獎",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/zh-Hant/berlinale.list.json"
+        }
+      ],
+      "layout": "grid",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "金熊獎"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "金馬獎 — 最佳劇情片",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/zh/golden-horse.list.json"
+        }
+      ],
+      "layout": "grid",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "最佳劇情片"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "香港電影金像獎 — 最佳電影",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/zh/hkfa.list.json"
+        }
+      ],
+      "layout": "grid",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "最佳電影"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "艾美獎 — 最佳劇情類影集",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/zh-Hant/emmys.list.json"
+        }
+      ],
+      "layout": "grid",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "最佳劇情類影集"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "紐約時報 — 21 世紀百大電影",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/press/zh-Hant/nyt-best-movies-21st-century.list.json"
+        }
+      ],
+      "layout": "itunes",
+      "limit": 10,
+      "sortBy": [
+        [
+          "rank",
+          "asc"
+        ]
+      ],
+      "bindings": [
+        "title with year",
+        "ranking"
+      ],
+      "cacheTtlInDays": 360
+    },
+    {
+      "title": "紐約時報 — 21 世紀百大影集",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/press/zh-Hant/nyt-best-tv-shows-21st-century.list.json"
+        }
+      ],
+      "layout": "itunes",
+      "limit": 10,
+      "sortBy": [
+        [
+          "rank",
+          "asc"
+        ]
+      ],
+      "bindings": [
+        "title with year",
+        "ranking"
+      ],
+      "cacheTtlInDays": 360
+    }
+  ]
+}

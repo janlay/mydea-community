@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "kind": "page",
+  "author": "Mydea",
+  "icon": "trophy",
+  "title": "명작과 수상작",
+  "showsCollectionServiceIcons": true,
+  "collections": [
+    {
+      "title": "아카데미 작품상",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/ko/oscars.list.json"
+        }
+      ],
+      "layout": "carousel",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "작품상"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "칸 영화제 황금종려상",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/ko/cannes.list.json"
+        }
+      ],
+      "layout": "grid",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "황금종려상"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "베네치아 영화제 황금사자상",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/ko/venice.list.json"
+        }
+      ],
+      "layout": "grid",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "황금사자상"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "백상예술대상 영화부문 작품상",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/ko/baeksang.list.json"
+        }
+      ],
+      "layout": "grid",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "영화부문 작품상"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "청룡영화상 최우수작품상",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/ko/blue-dragon.list.json"
+        }
+      ],
+      "layout": "grid",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "최우수작품상"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "에미상 최우수 드라마 시리즈",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/awards/ko/emmys.list.json"
+        }
+      ],
+      "layout": "grid",
+      "limit": 10,
+      "sortBy": [
+        [
+          "awardYear",
+          "desc"
+        ]
+      ],
+      "bindings": [
+        "Title with Year",
+        "winner",
+        "award"
+      ],
+      "filters": [
+        {
+          "field": "award",
+          "value": "최우수 드라마 시리즈"
+        }
+      ],
+      "cacheTtlInDays": 30
+    },
+    {
+      "title": "뉴욕 타임스 21세기 최고의 영화",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/press/ko/nyt-best-movies-21st-century.list.json"
+        }
+      ],
+      "layout": "itunes",
+      "limit": 10,
+      "sortBy": [
+        [
+          "rank",
+          "asc"
+        ]
+      ],
+      "bindings": [
+        "title with year",
+        "ranking"
+      ],
+      "cacheTtlInDays": 360
+    },
+    {
+      "title": "뉴욕 타임스 21세기 최고의 TV 시리즈",
+      "service": "mydea",
+      "query": "list",
+      "params": [
+        {
+          "name": "url",
+          "value": "pool/press/ko/nyt-best-tv-shows-21st-century.list.json"
+        }
+      ],
+      "layout": "itunes",
+      "limit": 10,
+      "sortBy": [
+        [
+          "rank",
+          "asc"
+        ]
+      ],
+      "bindings": [
+        "title with year",
+        "ranking"
+      ],
+      "cacheTtlInDays": 360
+    }
+  ]
+}

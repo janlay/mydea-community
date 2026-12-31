@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "kind": "page",
+  "author": "Mydea",
+  "icon": "film",
+  "title": "電影",
+  "showsCollectionServiceIcons": true,
+  "collections": [
+    {
+      "title": "熱門電影",
+      "service": "tmdb",
+      "query": "popular",
+      "params": [
+        {
+          "name": "media_type",
+          "value": "movie"
+        }
+      ],
+      "layout": "carousel",
+      "cacheTtlInDays": 1
+    },
+    {
+      "title": "在家看口碑好片",
+      "service": "rottentomatoes",
+      "query": "browse",
+      "params": [
+        {
+          "name": "category",
+          "value": "movies_at_home"
+        },
+        {
+          "name": "critics",
+          "value": "certified_fresh"
+        },
+        {
+          "name": "page_size",
+          "value": "10"
+        }
+      ],
+      "layout": "itunes",
+      "cacheTtlInDays": 1
+    },
+    {
+      "title": "Letterboxd 本週熱門",
+      "service": "letterboxd",
+      "query": "custom_list",
+      "params": [
+        {
+          "name": "list_shortcut",
+          "value": "this/week"
+        },
+        {
+          "name": "list_url",
+          "value": "this/week"
+        },
+        {
+          "name": "page_size",
+          "value": "20"
+        }
+      ],
+      "layout": "grid"
+    },
+    {
+      "title": "串流熱門",
+      "service": "tmdb",
+      "query": "regional",
+      "params": [
+        {
+          "name": "media_type",
+          "value": "movie"
+        },
+        {
+          "name": "regional_scope",
+          "value": "streaming"
+        },
+        {
+          "name": "region",
+          "value": "{{region}}"
+        }
+      ],
+      "layout": "grid",
+      "cacheTtlInDays": 1,
+      "excludedRegions": [
+        "CN"
+      ]
+    },
+    {
+      "title": "IMDb Top 250",
+      "service": "imdb",
+      "query": "custom_list",
+      "params": [
+        {
+          "name": "chart_shortcut",
+          "value": "top"
+        },
+        {
+          "name": "list_url",
+          "value": "top"
+        },
+        {
+          "name": "page_size",
+          "value": "30"
+        }
+      ],
+      "layout": "hive",
+      "cacheTtlInDays": 30
+    }
+  ]
+}

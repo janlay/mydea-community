@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "page",
+  "author": "Mydea",
+  "icon": "tv",
+  "title": "TV Shows",
+  "showsCollectionServiceIcons": true,
+  "collections": [
+    {
+      "title": "Trending TV Shows",
+      "service": "tmdb",
+      "query": "trending",
+      "params": [
+        {
+          "name": "media_type",
+          "value": "tv"
+        }
+      ],
+      "layout": "carousel",
+      "cacheTtlInDays": 1
+    },
+    {
+      "title": "Fresh on Rotten Tomatoes",
+      "service": "rottentomatoes",
+      "query": "browse",
+      "params": [
+        {
+          "name": "category",
+          "value": "tv_series_browse"
+        },
+        {
+          "name": "critics",
+          "value": "fresh"
+        },
+        {
+          "name": "page_size",
+          "value": "10"
+        }
+      ],
+      "layout": "itunes",
+      "cacheTtlInDays": 1
+    },
+    {
+      "title": "TV from Your Region",
+      "service": "tmdb",
+      "query": "regional",
+      "params": [
+        {
+          "name": "media_type",
+          "value": "tv"
+        },
+        {
+          "name": "regional_scope",
+          "value": "origin"
+        },
+        {
+          "name": "region",
+          "value": "{{region}}"
+        },
+        {
+          "name": "released_within",
+          "value": "365"
+        }
+      ],
+      "layout": "grid",
+      "cacheTtlInDays": 1,
+      "includedRegions": [
+        "JP",
+        "KR",
+        "TW",
+        "HK",
+        "GB",
+        "FR",
+        "DE",
+        "ES",
+        "IT",
+        "IN",
+        "BR",
+        "MX",
+        "TH",
+        "TR",
+        "CA",
+        "AU"
+      ],
+      "limit": 10
+    },
+    {
+      "title": "British TV",
+      "service": "tmdb",
+      "query": "regional",
+      "params": [
+        {
+          "name": "media_type",
+          "value": "tv"
+        },
+        {
+          "name": "regional_scope",
+          "value": "origin"
+        },
+        {
+          "name": "region",
+          "value": "GB"
+        },
+        {
+          "name": "released_within",
+          "value": "365"
+        }
+      ],
+      "layout": "grid",
+      "cacheTtlInDays": 1,
+      "excludedRegions": [
+        "GB"
+      ],
+      "limit": 10
+    },
+    {
+      "title": "Korean Dramas",
+      "service": "tmdb",
+      "query": "regional",
+      "params": [
+        {
+          "name": "media_type",
+          "value": "tv"
+        },
+        {
+          "name": "regional_scope",
+          "value": "origin"
+        },
+        {
+          "name": "region",
+          "value": "KR"
+        },
+        {
+          "name": "released_within",
+          "value": "365"
+        }
+      ],
+      "layout": "grid",
+      "cacheTtlInDays": 1,
+      "excludedRegions": [
+        "KR"
+      ],
+      "limit": 10
+    },
+    {
+      "title": "Top Rated TV Shows",
+      "service": "tmdb",
+      "query": "top_rated",
+      "params": [
+        {
+          "name": "media_type",
+          "value": "tv"
+        }
+      ],
+      "layout": "hive",
+      "cacheTtlInDays": 7
+    }
+  ]
+}

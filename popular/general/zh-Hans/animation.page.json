@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "kind": "page",
+  "author": "Mydea",
+  "icon": "sparkles.tv",
+  "title": "动画",
+  "showsCollectionServiceIcons": true,
+  "collections": [
+    {
+      "title": "热门动画",
+      "service": "douban",
+      "query": "collection",
+      "params": [
+        {
+          "name": "collection",
+          "value": "tv_animation"
+        }
+      ],
+      "layout": "carousel"
+    },
+    {
+      "title": "动画电影",
+      "service": "douban",
+      "query": "collection",
+      "params": [
+        {
+          "name": "collection",
+          "value": "EC3UOBDQY"
+        },
+        {
+          "name": "page_size",
+          "value": "10"
+        }
+      ],
+      "layout": "itunes"
+    },
+    {
+      "title": "Crunchyroll 热门",
+      "service": "nuvio",
+      "query": "streaming",
+      "params": [
+        {
+          "name": "provider",
+          "value": "cru"
+        },
+        {
+          "name": "media_type",
+          "value": "series"
+        }
+      ],
+      "layout": "grid",
+      "limit": 20,
+      "excludedRegions": [
+        "CN"
+      ]
+    }
+  ]
+}

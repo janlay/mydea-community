@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "kind": "page",
+  "author": "Mydea",
+  "icon": "tv",
+  "title": "剧集",
+  "showsCollectionServiceIcons": true,
+  "collections": [
+    {
+      "title": "热门剧集",
+      "service": "douban",
+      "query": "collection",
+      "params": [
+        {
+          "name": "collection",
+          "value": "tv_hot"
+        }
+      ],
+      "layout": "carousel"
+    },
+    {
+      "title": "全球口碑",
+      "service": "douban",
+      "query": "collection",
+      "params": [
+        {
+          "name": "collection",
+          "value": "tv_global_best_weekly"
+        }
+      ],
+      "layout": "itunes"
+    },
+    {
+      "title": "华语口碑",
+      "service": "douban",
+      "query": "collection",
+      "params": [
+        {
+          "name": "collection",
+          "value": "tv_chinese_best_weekly"
+        }
+      ],
+      "layout": "grid"
+    },
+    {
+      "title": "国产剧",
+      "service": "douban",
+      "query": "collection",
+      "params": [
+        {
+          "name": "collection",
+          "value": "tv_domestic"
+        },
+        {
+          "name": "page_size",
+          "value": "10"
+        }
+      ],
+      "layout": "grid"
+    },
+    {
+      "title": "美剧",
+      "service": "douban",
+      "query": "collection",
+      "params": [
+        {
+          "name": "collection",
+          "value": "tv_american"
+        },
+        {
+          "name": "page_size",
+          "value": "10"
+        }
+      ],
+      "layout": "grid"
+    },
+    {
+      "title": "韩剧",
+      "service": "douban",
+      "query": "collection",
+      "params": [
+        {
+          "name": "collection",
+          "value": "tv_korean"
+        },
+        {
+          "name": "page_size",
+          "value": "10"
+        }
+      ],
+      "layout": "grid"
+    },
+    {
+      "title": "日剧",
+      "service": "douban",
+      "query": "collection",
+      "params": [
+        {
+          "name": "collection",
+          "value": "tv_japanese"
+        },
+        {
+          "name": "page_size",
+          "value": "10"
+        }
+      ],
+      "layout": "grid"
+    },
+    {
+      "title": "历年高分",
+      "service": "tmdb",
+      "query": "top_rated",
+      "params": [
+        {
+          "name": "media_type",
+          "value": "tv"
+        }
+      ],
+      "layout": "hive",
+      "cacheTtlInDays": 7
+    }
+  ]
+}

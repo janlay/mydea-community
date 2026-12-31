@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "kind": "page",
+  "author": "Mydea",
+  "icon": "sparkles.tv",
+  "title": "애니메이션",
+  "showsCollectionServiceIcons": true,
+  "collections": [
+    {
+      "title": "크런치롤 인기작",
+      "service": "nuvio",
+      "query": "streaming",
+      "params": [
+        {
+          "name": "provider",
+          "value": "cru"
+        },
+        {
+          "name": "media_type",
+          "value": "series"
+        }
+      ],
+      "layout": "carousel",
+      "limit": 20
+    },
+    {
+      "title": "애니메이션 영화",
+      "service": "letterboxd",
+      "query": "custom_list",
+      "params": [
+        {
+          "name": "list_shortcut",
+          "value": "genre/animation"
+        },
+        {
+          "name": "list_url",
+          "value": "genre/animation"
+        },
+        {
+          "name": "page_size",
+          "value": "20"
+        }
+      ],
+      "layout": "itunes"
+    },
+    {
+      "title": "호평 애니메이션",
+      "service": "rottentomatoes",
+      "query": "browse",
+      "params": [
+        {
+          "name": "category",
+          "value": "tv_series_browse"
+        },
+        {
+          "name": "critics",
+          "value": "fresh"
+        },
+        {
+          "name": "genres",
+          "value": "anime"
+        },
+        {
+          "name": "page_size",
+          "value": "10"
+        }
+      ],
+      "layout": "grid",
+      "cacheTtlInDays": 1
+    }
+  ]
+}
