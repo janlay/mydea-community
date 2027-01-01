@@ -47,6 +47,9 @@ RESERVED_SERVICE_IDS = {"tmdb", "imdb", "trakt", "letterboxd", "rottentomatoes",
                         "jellyfin", "arr", "catalog"}
 SUPPORTED_SCHEMA_VERSIONS = {1}
 CAPABILITY_KEYS = {"query", "search", "lookup", "metadata", "account", "activity", "subtitles", "playback", "uses"}
+ACTIVITY_STATES = {"watchlist", "watching", "watched", "rating"}
+ACTIVITY_OPTIONS = {"seasons", "incremental"}
+ACTIVITY_MEDIA_TYPES = {"movie", "show", "season", "episode"}
 RAW_BASE = "https://raw.githubusercontent.com/janlay/mydea-community/main/"
 HOST = re.compile(r"(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?")
 BUILTIN_ICON = re.compile(r"builtin:[A-Za-z][A-Za-z0-9]*")
@@ -130,6 +133,38 @@ def check_icon(path: Path) -> int:
     return 0
 
 
+def activity_problems(activity: object) -> list[str]:
+    """The rules of `capabilities.activity`; the app turns the capability off for an invalid declaration."""
+    field = "field capabilities.activity"
+    if not isinstance(activity, dict):
+        return [f"{field} must be an object"]
+    problems = [f"{field}.{key} is not an activity state or option"
+                for key in sorted(set(activity) - ACTIVITY_STATES - ACTIVITY_OPTIONS)]
+    problems += [f"{field}.{key} must be a boolean"
+                 for key in sorted(ACTIVITY_OPTIONS & set(activity)) if not isinstance(activity[key], bool)]
+    has_handler = False
+    for name in sorted(ACTIVITY_STATES & set(activity)):
+        state = activity[name]
+        if not isinstance(state, dict):
+            problems.append(f"{field}.{name} must be an object with pull, push, and mediaTypes")
+            continue
+        problems += [f"{field}.{name}.{key} is not a field of an activity state"
+                     for key in sorted(set(state) - {"pull", "push", "mediaTypes"})]
+        for direction in ("pull", "push"):
+            if direction in state:
+                has_handler = True
+                if not (isinstance(state[direction], str) and state[direction].strip()):
+                    problems.append(f"{field}.{name}.{direction} must be a non-empty handler name")
+        if "mediaTypes" in state:
+            types = state["mediaTypes"]
+            if (not isinstance(types, list) or not types or not all(isinstance(kind, str) for kind in types)
+                    or len(set(types)) != len(types) or not set(types) <= ACTIVITY_MEDIA_TYPES):
+                problems.append(f"{field}.{name}.mediaTypes must be a non-empty list of movie, show, season, or episode without duplicates")
+    if not has_handler:
+        problems.append(f"{field} must have a pull or push handler in at least one state")
+    return problems
+
+
 def check_extension(path: Path, node: str | None) -> int:
     identifier = EXTENSION_SCRIPT.fullmatch(path.name)[1]
     raw = path.read_bytes()
@@ -188,6 +223,9 @@ def check_extension(path: Path, node: str | None) -> int:
             if (not isinstance(playback, dict) or not {"resolve"} <= set(playback) <= {"resolve", "detail"}
                     or not all(isinstance(handler, str) and handler.strip() for handler in playback.values())):
                 problem("field capabilities.playback must be an object with a non-empty resolve handler and an optional detail handler")
+        if "activity" in capabilities:
+            for message in activity_problems(capabilities["activity"]):
+                problem(message)
         if "subtitles" in capabilities:
             subtitles = capabilities["subtitles"]
             if (not isinstance(subtitles, dict) or set(subtitles) != {"search", "fetch"}

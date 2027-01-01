@@ -97,7 +97,7 @@ class _Reader:
         """Read the literals the validator needs; skip the other handler declarations."""
         key = self.key()
         self.expect(":")
-        if key in {"query", "uses", "playback", "subtitles"}:
+        if key in {"query", "uses", "playback", "activity", "subtitles"}:
             return key, self.value()
         self.skip_value()
         return key, None
