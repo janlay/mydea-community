@@ -1,0 +1,404 @@
+[
+  {
+    "title": "BBC One",
+    "description": "Browse BBC One highlights and search BBC One programmes on iPlayer.",
+    "digest": "sha256:ca6c75b4ad1378c6e9c861d9800377a78573c79d92800fcd349f89e48710c23d",
+    "path": "extensions/bbc-one.extension.js",
+    "version": "1.1",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "www.bbc.co.uk",
+        "ichef.bbci.co.uk"
+      ],
+      "uses": [
+        "tmdb"
+      ],
+      "capabilities": [
+        "query",
+        "search"
+      ]
+    },
+    "homepage": "https://www.bbc.co.uk/bbcone",
+    "icon": "https://static.files.bbci.co.uk/iplayer-web/page-builder/59.0.2/img/icons/touch-icon-512.png"
+  },
+  {
+    "title": "Bilibili",
+    "description": "Browse and play Bilibili videos. Sign in for eligible VIP episodes.",
+    "digest": "sha256:6b208f39b27ae095cf11cb72b1559945e3493448387f71754633cae3164f8c65",
+    "path": "extensions/bilibili.extension.js",
+    "version": "1.1",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "api.bilibili.com",
+        "b23.tv",
+        "hdslb.com",
+        "bilivideo.com",
+        "bilivideo.cn"
+      ],
+      "capabilities": [
+        "account",
+        "query",
+        "search",
+        "lookup",
+        "playback"
+      ]
+    },
+    "homepage": "https://www.bilibili.com/",
+    "icon": "https://i0.hdslb.com/bfs/static/jinkela/long/images/512.png"
+  },
+  {
+    "title": "CathayPlay",
+    "description": "The only streaming platform dedicated to independent East Asian cinema",
+    "digest": "sha256:82543bc4f57b9d114fd026819a3df7cd4a04de55d8a729e22189ae9bcec82f9f",
+    "path": "extensions/cathayplay.extension.js",
+    "version": "1.0",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "cathayplay.com"
+      ],
+      "uses": [
+        "tmdb"
+      ],
+      "capabilities": [
+        "query",
+        "search",
+        "lookup"
+      ]
+    },
+    "homepage": "https://cathayplay.com/",
+    "icon": "extensions/cathayplay.png"
+  },
+  {
+    "title": "Disney+",
+    "description": "Browse and search the Disney+ catalog by region via JustWatch.",
+    "digest": "sha256:0ff251f1a7272387f75ec5d517f25b8c759f858a4df10a60170a14f03154474b",
+    "path": "extensions/disney-plus.extension.js",
+    "version": "1.1",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "apis.justwatch.com",
+        "images.justwatch.com",
+        "disneyplus.com"
+      ],
+      "capabilities": [
+        "query",
+        "search"
+      ]
+    },
+    "homepage": "https://www.disneyplus.com/",
+    "icon": "https://static-assets.bamgrid.com/product/disneyplus/favicons/disPlus-favicon-180x180.7d56f648dc95f591721935193bc827cb.png"
+  },
+  {
+    "title": "Famelack Live",
+    "description": "Browse, search, and watch live TV channels from around the world on Famelack.",
+    "digest": "sha256:867299c51c6befc796ae9c56b41a1221622d1c82a1a967ad10a64e48690050a3",
+    "path": "extensions/famelack.extension.js",
+    "version": "1.0",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "*"
+      ],
+      "capabilities": [
+        "query",
+        "search",
+        "playback"
+      ]
+    },
+    "author": "Mydea",
+    "homepage": "https://famelack.com/",
+    "icon": "extensions/famelack.png"
+  },
+  {
+    "title": "Giloo",
+    "description": "Giloo, rooted in Taiwan, champions festival films and issue-driven storytelling — uniting film lovers and creators in a vibrant community. Support independent cinema today!",
+    "digest": "sha256:7d7846c94dc0d5698a2a2d1645943d1d4f9d2ee391716d6a8ab8d50b2fdaf822",
+    "path": "extensions/giloo.extension.js",
+    "version": "1.0",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "giloo.ist"
+      ],
+      "uses": [
+        "tmdb"
+      ],
+      "capabilities": [
+        "query",
+        "search",
+        "lookup"
+      ]
+    },
+    "homepage": "https://giloo.ist/",
+    "icon": "https://giloo.ist/favicon.ico"
+  },
+  {
+    "title": "HackerTube",
+    "description": "Videos recommended by Hacker News.",
+    "digest": "sha256:e9181d60c914ead17b847bb21cd4a6e6c2f0a1a781a60a1ea7419d230d199c3e",
+    "path": "extensions/hackertube.extension.js",
+    "version": "1.0",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "hackertube.org"
+      ],
+      "capabilities": [
+        "query",
+        "lookup"
+      ]
+    },
+    "author": "Mydea",
+    "homepage": "https://hackertube.org/",
+    "icon": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff6600'/%3E%3Ctext x='16' y='23.5' text-anchor='middle' font-family='Helvetica,Arial,sans-serif' font-weight='700' font-size='22' fill='white'%3EH%3C/text%3E%3C/svg%3E"
+  },
+  {
+    "title": "HBO",
+    "description": "Browse and search the HBO Max catalog by region via JustWatch.",
+    "digest": "sha256:7a40274df9e592ebe5f606a78e359c5529d5a0a3bd66d2056f4b1b1df6be8865",
+    "path": "extensions/hbo.extension.js",
+    "version": "1.1",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "apis.justwatch.com",
+        "images.justwatch.com",
+        "hbomax.com"
+      ],
+      "capabilities": [
+        "query",
+        "search"
+      ]
+    },
+    "homepage": "https://www.hbomax.com/",
+    "icon": "https://www.hbomax.com/dotcom/img/hbomax/apple-touch-icon.png"
+  },
+  {
+    "title": "Hongguo",
+    "description": "Browse short dramas, search by title or cast, and play episodes published on the public website.",
+    "digest": "sha256:c77018b50766b36124cbc1e480ed7466e38d8f86ac112b9fa7665454d38b8101",
+    "path": "extensions/hongguo.extension.js",
+    "version": "1.1",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "hongguoduanju.com",
+        "byteimg.com"
+      ],
+      "capabilities": [
+        "query",
+        "search",
+        "playback"
+      ]
+    },
+    "homepage": "https://hongguoduanju.com/",
+    "icon": "https://lf-fe.fqnovelstatic.com/obj/novel-fanqie-fe/growth/incentive-h5-monorepo/apps/hongguo/app-logo.png"
+  },
+  {
+    "title": "iQIYI",
+    "description": "Browse iQIYI catalog, rankings, and search.",
+    "digest": "sha256:a45fd616ab37ad313d868fc14b2612ca309dbd3730d3369c71f5e3626739e1b5",
+    "path": "extensions/iqiyi.extension.js",
+    "version": "1.1",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "iqiyi.com",
+        "iqiyipic.com"
+      ],
+      "uses": [
+        "tmdb"
+      ],
+      "capabilities": [
+        "query",
+        "search"
+      ]
+    },
+    "homepage": "https://www.iqiyi.com/",
+    "icon": "https://www.iqiyi.com/favicon.ico"
+  },
+  {
+    "title": "MDBList Simulated",
+    "description": "Import public MDBList lists without an API key.",
+    "digest": "sha256:7ba9a2150fcc04a8090999987b9e24d3d0be4aa9d0cfdca77fde76ceda10b963",
+    "path": "extensions/mdblistsimulated.extension.js",
+    "version": "1.0",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "mdblist.com"
+      ],
+      "capabilities": [
+        "query"
+      ]
+    },
+    "author": "Mydea",
+    "homepage": "https://mdblist.com/",
+    "icon": "https://mdblist.com/static/apple-touch-icon.png"
+  },
+  {
+    "title": "Mango TV",
+    "description": "Browse Mango TV catalog, rankings, and search.",
+    "digest": "sha256:8871baf5fbb2a84ab46d7a48ceae5433cce6acc6004afbae1bc07d7742b2969d",
+    "path": "extensions/mgtv.extension.js",
+    "version": "1.0",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "mgtv.com",
+        "hitv.com"
+      ],
+      "uses": [
+        "tmdb"
+      ],
+      "capabilities": [
+        "query",
+        "search"
+      ]
+    },
+    "homepage": "https://www.mgtv.com/",
+    "icon": "https://www.mgtv.com/favicon.ico"
+  },
+  {
+    "title": "Migu Video",
+    "description": "Browse Migu Video catalog, rankings, and search.",
+    "digest": "sha256:70bb6ae0d3751a9fb51494e4091d7240a80c7e87511974438661830be9d28d5d",
+    "path": "extensions/migu-video.extension.js",
+    "version": "1.0",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "miguvideo.com",
+        "migu.cn",
+        "cmvideo.cn"
+      ],
+      "uses": [
+        "tmdb"
+      ],
+      "capabilities": [
+        "query",
+        "search"
+      ]
+    },
+    "homepage": "https://www.miguvideo.com/",
+    "icon": "https://www.miguvideo.com/favicon.ico"
+  },
+  {
+    "title": "NASA",
+    "description": "Search and play public NASA videos by keyword. Requires Mydea with external video playback support.",
+    "digest": "sha256:4a78a7e4e1a38c3b9bd9ff8f25023e697d5055e060cad04d3c6729635772d991",
+    "path": "extensions/nasa.extension.js",
+    "version": "1.0",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "images-api.nasa.gov",
+        "images-assets.nasa.gov"
+      ],
+      "capabilities": [
+        "query",
+        "search",
+        "playback"
+      ]
+    },
+    "author": "Mydea",
+    "homepage": "https://images.nasa.gov/",
+    "icon": "https://images.nasa.gov/favicon-32x32.png?v=eEa2MLRaNk"
+  },
+  {
+    "title": "Netflix",
+    "description": "Browse and search the Netflix catalog by region via JustWatch.",
+    "digest": "sha256:04eb51d8f02f587fb56627399599ff19a7a56f4b5835e91346038bdf224c9065",
+    "path": "extensions/netflix.extension.js",
+    "version": "1.1",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "apis.justwatch.com",
+        "images.justwatch.com",
+        "netflix.com"
+      ],
+      "capabilities": [
+        "query",
+        "search"
+      ]
+    },
+    "homepage": "https://www.netflix.com/",
+    "icon": "https://assets.nflxext.com/us/ffe/siteui/common/icons/nficon2023.ico"
+  },
+  {
+    "title": "Tencent Video",
+    "description": "Browse Tencent Video catalog, rankings, and search.",
+    "digest": "sha256:22d4e63b3e8dd1c929dec9a521de77beea6c5622b8d6040db19b78a431553edd",
+    "path": "extensions/tencent-video.extension.js",
+    "version": "1.0",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "qq.com",
+        "qpic.cn"
+      ],
+      "uses": [
+        "tmdb"
+      ],
+      "capabilities": [
+        "query",
+        "search"
+      ]
+    },
+    "homepage": "https://v.qq.com/",
+    "icon": "https://vfiles.gtimg.cn/wuji_dashboard/xy/starter/4ea79867.png"
+  },
+  {
+    "title": "Youku",
+    "description": "Browse Youku catalog, rankings, and search.",
+    "digest": "sha256:f154cdffc715db93046d08c50eb582a5ca3a55944c381cbcbae7614792ff56f2",
+    "path": "extensions/youku.extension.js",
+    "version": "1.1",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "youku.com",
+        "ykimg.com"
+      ],
+      "uses": [
+        "tmdb"
+      ],
+      "capabilities": [
+        "query",
+        "search",
+        "lookup"
+      ]
+    },
+    "homepage": "https://www.youku.com/",
+    "icon": "https://img.alicdn.com/imgextra/i2/O1CN01BeAcgL1ywY0G5nSn8_!!6000000006643-2-tps-195-195.png"
+  },
+  {
+    "title": "YouTube",
+    "description": "Search YouTube and follow your subscriptions, channels, and playlists.",
+    "digest": "sha256:aa5ffed29e3fb50d052d616093a6eec7463f4aa8b1f9304dfdc9691e9d23ed6a",
+    "path": "extensions/youtube.extension.js",
+    "version": "1.2",
+    "schemaVersion": 1,
+    "permissions": {
+      "domains": [
+        "www.youtube.com",
+        "i.ytimg.com",
+        "i2.ytimg.com"
+      ],
+      "capabilities": [
+        "query",
+        "search",
+        "lookup",
+        "account"
+      ]
+    },
+    "author": "Mydea",
+    "homepage": "https://www.youtube.com",
+    "icon": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon_144x144.png"
+  }
+]
