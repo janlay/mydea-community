@@ -5,7 +5,7 @@ export const meta = {
   id: "disney-plus",
   name: "Disney+",
   description: "Browse and search the Disney+ catalog by region via JustWatch.",
-  version: "1.0",
+  version: "1.1",
   url: "https://www.disneyplus.com/",
   domains: ["apis.justwatch.com", "images.justwatch.com", "disneyplus.com"],
 };
@@ -33,7 +33,7 @@ export const queries = [
     params: [
       region,
       {
-        name: "channel", title: "Type", type: "enumeration", defaultValue: "all",
+        name: "channel", title: "Type", type: "enumeration", icon: "tv", defaultValue: "all",
         enumOptions: [
           { title: "All", value: "all" },
           { title: "Movies", value: "movie" },
@@ -41,7 +41,7 @@ export const queries = [
         ],
       },
       {
-        name: "year", title: "Year", type: "enumeration", defaultValue: "",
+        name: "year", title: "Year", type: "enumeration", icon: "calendar", defaultValue: "",
         enumOptions: [{ title: "All", value: "" }].concat(
           Array.from({ length: thisYear - 1899 }, (_, i) => {
             const year = String(thisYear - i);
@@ -50,7 +50,7 @@ export const queries = [
         ),
       },
       {
-        name: "sort", title: "Sort", type: "enumeration", defaultValue: "POPULAR",
+        name: "sort", title: "Sort", type: "enumeration", icon: "arrow.up.arrow.down", defaultValue: "POPULAR",
         enumOptions: [
           { title: "Popularity", value: "POPULAR" },
           { title: "Release Year", value: "RELEASE_YEAR" },

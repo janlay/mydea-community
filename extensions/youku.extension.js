@@ -6,7 +6,7 @@ export const meta = {
   id: "youku",
   name: "Youku",
   description: "Browse Youku catalog, rankings, and search.",
-  version: "1.0",
+  version: "1.1",
   url: "https://www.youku.com/",
   designatedLanguage: "zh-Hans-CN",
   domains: ["youku.com", "ykimg.com"],
@@ -15,6 +15,7 @@ export const meta = {
 export const capabilities = {
   query: true,
   search: { query: "search", type: "media" },
+  lookup: { youkuTags: "lookupTags" },
   uses: ["tmdb"],
 };
 
@@ -188,29 +189,29 @@ function mapRegionValue(channelKey, rawArea) {
 
 const catalogYears = channelPrefixedOptions({
   movie: [
-    ["2026", "2026"], ["2025", "2025"], ["2024", "2024"], ["2023", "2023"], ["2022", "2022"],
+    ["2027", "2027"], ["2026", "2026"], ["2025", "2025"], ["2024", "2024"], ["2023", "2023"], ["2022", "2022"],
     ["2021", "2021"], ["2020", "2020"], ["2019", "2019"], ["2018", "2018"], ["2017", "2017"],
     ["2016", "2016"], ["2015", "2015"], ["2014-2010", "2010-2014"], ["2009-2000", "2000-2009"],
     ["1990s", "1990-1999"], ["1980s", "1980-1989"], ["1970s", "1970-1979"], ["Earlier", "-1969"],
   ],
   tv: [
-    ["2026", "2026"], ["2025", "2025"], ["2024", "2024"], ["2023", "2023"], ["2022", "2022"],
+    ["2027", "2027"], ["2026", "2026"], ["2025", "2025"], ["2024", "2024"], ["2023", "2023"], ["2022", "2022"],
     ["2021", "2021"], ["2020", "2020"], ["2019", "2019"], ["2018", "2018"], ["2017", "2017"],
     ["2016", "2016"], ["2015", "2015"], ["2014-2011", "2011-2014"], ["Earlier", "-2010"],
   ],
   cartoon: [
-    ["2026", "2026"], ["2025", "2025"], ["2024", "2024"], ["2023", "2023"], ["2022", "2022"],
+    ["2027", "2027"], ["2026", "2026"], ["2025", "2025"], ["2024", "2024"], ["2023", "2023"], ["2022", "2022"],
     ["2021", "2021"], ["2020", "2020"], ["2019", "2019"], ["2018", "2018"], ["2017", "2017"],
     ["2016", "2016"], ["2015", "2015"], ["2014", "2014"], ["2013", "2013"], ["2012", "2012"],
     ["2011", "2011"], ["2000s", "2000-2010"], ["Earlier", "-1999"],
   ],
   variety: [
-    ["2026", "2026"], ["2025", "2025"], ["2024", "2024"], ["2023", "2023"], ["2022", "2022"],
+    ["2027", "2027"], ["2026", "2026"], ["2025", "2025"], ["2024", "2024"], ["2023", "2023"], ["2022", "2022"],
     ["2021", "2021"], ["2020", "2020"], ["2019", "2019"], ["2018", "2018"], ["2017", "2017"],
     ["2016", "2016"], ["2015", "2015"], ["2014-2011", "2011-2014"], ["Earlier", "-2010"],
   ],
   doco: [
-    ["2026", "2026"], ["2025", "2025"], ["2024", "2024"], ["2023", "2023"], ["2022", "2022"],
+    ["2027", "2027"], ["2026", "2026"], ["2025", "2025"], ["2024", "2024"], ["2023", "2023"], ["2022", "2022"],
     ["2021", "2021"], ["2020", "2020"], ["2019", "2019"], ["2018", "2018"], ["2017", "2017"],
     ["2016", "2016"], ["2015", "2015"], ["2014-2011", "2011-2014"], ["Earlier", "-2010"],
   ],
@@ -374,6 +375,15 @@ export const queries = [
           ["Shenghua Theater", "2"], ["HK Drama Theater", "3"],
           ["Urban Theater", "4"], ["Family Theater", "5"],
         ]),
+      },
+      {
+        name: "tag",
+        title: "Featured Tag",
+        type: "input",
+        defaultValue: "",
+        collapsed: true,
+        lookup: "youkuTags",
+        placeholder: "Actors, topics and other tags of the selected channel",
       },
       {
         name: "anime_completed",
@@ -669,6 +679,8 @@ export const translation = {
   "Mealtime Buddy": { "zh-Hans": "下饭搭子", "zh-Hant": "下飯搭子", "*": "Mealtime Buddy" },
   "Hormone Live": { "zh-Hans": "荷尔蒙现场", "zh-Hant": "荷爾蒙現場", "*": "Hormone Live" },
   "Laugh Out Loud": { "zh-Hans": "大笑特笑", "zh-Hant": "大笑特笑", "*": "Laugh Out Loud" },
+  "Featured Tag": { "zh-Hans": "推荐标签", "zh-Hant": "推薦標籤", "*": "Featured Tag" },
+  "Actors, topics and other tags of the selected channel": { "zh-Hans": "所选频道的演员、话题等标签", "zh-Hant": "所選頻道的演員、話題等標籤", "*": "Actors, topics and other tags of the selected channel" },
 };
 
 function parseJSON(value) {
@@ -1074,9 +1086,42 @@ export async function catalog(params, context) {
     filterObj[apiKey] = val;
   });
 
+  var tagVal = scopedValue(p.tag, channelKey);
+  if (tagVal) filterObj.tag_label_name = tagVal;
+
   var yearHint = /^\d{4}$/.test(yearVal) ? yearVal : "";
   var genreHint = genreVal ? genreVal.split(",")[0] : "";
   return fetchCategoryItems(filterObj, page, size, cfg.mediaType, cfg.allowCrossType, yearHint, genreHint, context);
+}
+
+// The website changes its featured tags, so they come from the filter data of each channel.
+export async function lookupTags(request) {
+  var keyword = _mydea.text(request && request.keyword).toLowerCase();
+  var channels = Object.keys(CATALOG_CHANNELS);
+  var groups = await Promise.all(channels.map(async function (channelKey) {
+    var cacheKey = "youku_tags_v1:" + channelKey;
+    var tags = parseJSON(_mydea.cache.get(cacheKey));
+    if (!Array.isArray(tags)) {
+      var res = await getJSON(CATEGORY_URL, {
+        params: JSON.stringify({ type: CATALOG_CHANNELS[channelKey].type }),
+        optionRefresh: "1",
+        pageNo: "1",
+      });
+      var rows = (((res.data || {}).filterData || {}).filter || {}).filterData || [];
+      tags = [];
+      rows.forEach(function (row) {
+        (row.subFilter || []).forEach(function (option) {
+          if (option.filterType === "tag_label_name" && option.value) tags.push(option.value);
+        });
+      });
+      if (tags.length) _mydea.cache.set(cacheKey, JSON.stringify(tags), 86400);
+    }
+    var matches = tags.filter(function (tag) { return tag.toLowerCase().indexOf(keyword) >= 0; });
+    if (!matches.length) return [];
+    return [{ title: CATALOG_CHANNELS[channelKey].type, value: "", isGroup: true }].concat(
+      matches.map(function (tag) { return { title: tag, value: channelKey + ":" + tag }; }));
+  }));
+  return [].concat.apply([], groups);
 }
 
 export async function ranking(params, context) {

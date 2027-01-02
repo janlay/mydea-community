@@ -6,7 +6,7 @@ export const meta = {
   id: "iqiyi",
   name: "iQIYI",
   description: "Browse iQIYI catalog, rankings, and search.",
-  version: "1.0",
+  version: "1.1",
   url: "https://www.iqiyi.com/",
   designatedLanguage: "zh-Hans-CN",
   domains: ["iqiyi.com", "iqiyipic.com"],
@@ -63,7 +63,7 @@ const CATALOG_CHANNELS = {
     id: 3,
     mediaType: "tv",
     allowCrossType: true,
-    extras: ["doco_producer", "doco_kind"],
+    extras: ["doco_producer", "doco_kind", "doco_duration"],
   },
 };
 
@@ -71,6 +71,7 @@ const SORT_MODE_MAP = {
   hot: "11",
   new: "4",
   score: "8",
+  default: "24",
 };
 
 const PAY_CODE_MAP = {
@@ -258,6 +259,7 @@ export const queries = [
           ["Most Popular", "hot"],
           ["Newest", "new"],
           ["Top Rated", "score"],
+          ["Recommended", "default"],
         ]),
       },
       {
@@ -319,6 +321,7 @@ export const queries = [
         enumOptions: options([
           ["All", ""], ["Animation", "30220"], ["Tokusatsu", "30223"], ["Puppetry", "30224"],
           ["Special", "32782"], ["Motion Comic", "32783"], ["Animated Film", "32784"],
+          ["Vertical Video", "32785"], ["Short Drama", "33483"],
         ]),
       },
       {
@@ -334,6 +337,17 @@ export const queries = [
         ]),
       },
       {
+        name: "anime_status",
+        title: "Status",
+        type: "enumeration",
+        defaultValue: "",
+        collapsed: true,
+        belongTo: { paramName: "channel", value: ["cartoon"] },
+        enumOptions: options([
+          ["All", ""], ["Ongoing", "0"], ["Completed", "1"],
+        ]),
+      },
+      {
         name: "variety_theme",
         title: "Theme",
         type: "enumeration",
@@ -345,6 +359,8 @@ export const queries = [
           ["Dating", "33193"], ["Documentary", "33195"], ["Lifestyle", "33196"], ["Family & Kids", "33197"],
           ["Travel", "33205"], ["Romance", "33316"], ["Comedy", "33317"], ["Puzzle & Quiz", "33318"],
           ["Workplace", "33319"], ["Language", "33530"],
+          ["Ethics", "33184"], ["Children", "33198"], ["Finance", "33199"], ["Health", "33200"],
+          ["Fashion", "33203"], ["Education", "33206"], ["Speech", "33843"], ["Other", "33220"],
         ]),
       },
       {
@@ -357,6 +373,8 @@ export const queries = [
         enumOptions: options([
           ["All", ""], ["iQIYI Original", "31283"], ["CCTV", "28472"], ["BBC", "28468"],
           ["Discovery", "28471"], ["History Channel", "28470"], ["NHK", "28480"], ["Netflix", "31286"],
+          ["Beijing Documentary Channel", "28473"], ["Shanghai Documentary Channel", "28474"],
+          ["Lonsee Media", "28476"], ["CNEX", "28477"], ["Wuxing Chuanqi", "28478"], ["IMG", "28479"],
         ]),
       },
       {
@@ -369,6 +387,17 @@ export const queries = [
         enumOptions: options([
           ["All", ""], ["Documentary Film", "29077"], ["Documentary Series", "29078"],
           ["Web Documentary", "29082"], ["Documentary Program", "29083"],
+        ]),
+      },
+      {
+        name: "doco_duration",
+        title: "Length",
+        type: "enumeration",
+        defaultValue: "",
+        collapsed: true,
+        belongTo: { paramName: "channel", value: ["doco"] },
+        enumOptions: options([
+          ["All", ""], ["Micro", "29079"], ["Long", "29080"], ["Short", "29081"],
         ]),
       },
     ].concat(pagingParams(12)),
@@ -652,6 +681,29 @@ export const translation = {
   "Relationships": { "zh-Hans": "情感榜", "zh-Hant": "情感榜", "*": "Relationships" },
   "Nature & Exploration": { "zh-Hans": "自然探索榜", "zh-Hant": "自然探索榜", "*": "Nature & Exploration" },
   "Popular Science": { "zh-Hans": "科普榜", "zh-Hant": "科普榜", "*": "Popular Science" },
+  "Recommended": { "zh-Hans": "综合排序", "zh-Hant": "綜合排序", "*": "Recommended" },
+  "Vertical Video": { "zh-Hans": "竖版视频", "zh-Hant": "直式影片", "*": "Vertical Video" },
+  "Short Drama": { "zh-Hans": "短剧", "zh-Hant": "短劇", "*": "Short Drama" },
+  "Ethics": { "zh-Hans": "伦理", "zh-Hant": "倫理", "*": "Ethics" },
+  "Children": { "zh-Hans": "少儿", "zh-Hant": "少兒", "*": "Children" },
+  "Health": { "zh-Hans": "健康", "zh-Hant": "健康", "*": "Health" },
+  "Fashion": { "zh-Hans": "时尚", "zh-Hant": "時尚", "*": "Fashion" },
+  "Education": { "zh-Hans": "教育", "zh-Hant": "教育", "*": "Education" },
+  "Speech": { "zh-Hans": "演讲", "zh-Hant": "演講", "*": "Speech" },
+  "Other": { "zh-Hans": "其他", "zh-Hant": "其他", "*": "Other" },
+  "Beijing Documentary Channel": { "zh-Hans": "北京纪实频道", "zh-Hant": "北京紀實頻道", "*": "Beijing Documentary Channel" },
+  "Shanghai Documentary Channel": { "zh-Hans": "上海纪实频道", "zh-Hant": "上海紀實頻道", "*": "Shanghai Documentary Channel" },
+  "Lonsee Media": { "zh-Hans": "朗思文化", "zh-Hant": "朗思文化", "*": "Lonsee Media" },
+  "Wuxing Chuanqi": { "zh-Hans": "五星传奇", "zh-Hant": "五星傳奇", "*": "Wuxing Chuanqi" },
+  "CNEX": { "zh-Hans": "CNEX", "zh-Hant": "CNEX", "*": "CNEX" },
+  "IMG": { "zh-Hans": "IMG", "zh-Hant": "IMG", "*": "IMG" },
+  "Length": { "zh-Hans": "时长", "zh-Hant": "時長", "*": "Length" },
+  "Micro": { "zh-Hans": "微纪录", "zh-Hant": "微紀錄", "*": "Micro" },
+  "Long": { "zh-Hans": "长纪录", "zh-Hant": "長紀錄", "*": "Long" },
+  "Short": { "zh-Hans": "短纪录", "zh-Hant": "短紀錄", "*": "Short" },
+  "Status": { "zh-Hans": "状态", "zh-Hant": "狀態", "*": "Status" },
+  "Ongoing": { "zh-Hans": "连载", "zh-Hant": "連載", "*": "Ongoing" },
+  "Completed": { "zh-Hans": "完结", "zh-Hant": "完結", "*": "Completed" },
 };
 
 function parseJSON(value) {
@@ -1021,6 +1073,9 @@ export async function catalog(params, context) {
   if (tags.length > 0) {
     queryParams.three_category_id = tags.join(",");
   }
+
+  var statusVal = channelKey === "cartoon" ? _mydea.text(p.anime_status) : "";
+  if (statusVal) queryParams.is_album_finished = statusVal;
 
   var yearVal = _mydea.text(p.year);
   if (yearVal) queryParams.market_release_date_level = yearVal;

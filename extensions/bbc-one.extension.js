@@ -5,7 +5,7 @@ export const meta = {
   id: "bbc-one",
   name: "BBC One",
   description: "Browse BBC One highlights and search BBC One programmes on iPlayer.",
-  version: "1.0",
+  version: "1.1",
   url: "https://www.bbc.co.uk/bbcone",
   designatedLanguage: "en-GB",
   domains: ["www.bbc.co.uk", "ichef.bbci.co.uk"],
@@ -28,7 +28,7 @@ export const queries = [
     resultType: "mixed", preserveOrder: true, cacheTtlInDays: 1,
     params: [
       {
-        name: "section", title: "Section", type: "enumeration", defaultValue: "all",
+        name: "section", title: "Section", type: "enumeration", icon: "square.grid.2x2", defaultValue: "all",
         enumOptions: [
           { title: "All", value: "all" },
           { title: "Highlights", value: "highlights" },

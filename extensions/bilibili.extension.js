@@ -5,7 +5,7 @@ export const meta = {
   id: "bilibili",
   name: "Bilibili",
   description: "Browse and play Bilibili videos. Sign in for eligible VIP episodes.",
-  version: "1.0",
+  version: "1.1",
   url: "https://www.bilibili.com/",
   designatedLanguage: "zh-Hans-CN",
   domains: ["api.bilibili.com", "b23.tv", "hdslb.com", "bilivideo.com", "bilivideo.cn"],
@@ -48,7 +48,7 @@ const sections = [
 ];
 
 // The season index uses different options per channel. Share an option only where the IDs agree.
-function filter(name, title, groups) {
+function filter(name, title, icon, groups) {
   const options = new Map();
   for (const [ids, pairs] of groups) {
     for (const [label, value] of pairs) {
@@ -58,6 +58,7 @@ function filter(name, title, groups) {
   }
   const param = {
     name, title, type: "enumeration", defaultValue: "",
+    ...(icon && { icon }),
     enumOptions: [{ title: "All", value: "" }, ...options.values()],
   };
   const allowed = [...new Set(groups.flatMap(([ids]) => ids))];
@@ -72,7 +73,7 @@ const years = Array.from({ length: thisYear - 1979 }, (_, i) => {
   return [year, year];
 });
 const filters = [
-  filter("style_id", "Genre", [
+  filter("style_id", "Genre", "tag", [
     [["2"], [
       ["短片", "10104"], ["剧情", "10050"], ["喜剧", "10051"], ["爱情", "10052"], ["动作", "10053"],
       ["恐怖", "10054"], ["科幻", "10023"], ["犯罪", "10055"], ["惊悚", "10056"], ["悬疑", "10057"],
@@ -109,29 +110,33 @@ const filters = [
       ["喜剧", "10051"], ["亲子", "10097"], ["文化", "10100"], ["职场", "10048"], ["萌宠", "10069"], ["养成", "10099"],
     ]],
   ]),
-  filter("area", "Region", [
+  filter("area", "Region", "globe", [
     [["2"], [["中国大陆", "1"], ["中国港台", "6,7"], ["韩国", "8"], ["法国", "9"], ["德国", "15"],
       ["泰国", "10"], ["意大利", "35"], ["西班牙", "13"]]],
     [["5"], [["中国", "1,6,7"]]],
     [["2", "5"], [["英国", "4"]]],
     [["1", "2", "5"], [["日本", "2"], ["美国", "3"]]],
+    [["1"], [["其他", "1,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70"]]],
+    [["2"], [["其他", "5,11,12,14,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70"]]],
+    [["5"], [["其他", "5,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70"]]],
   ]),
-  filter("year", "Year", [[["1", "2", "3", "4", "5"], years]]),
-  filter("producer_id", "Producer", [[["3"], [
+  filter("year", "Year", "calendar", [[["1", "2", "3", "4", "5"], years]]),
+  filter("producer_id", "Producer", null, [[["3"], [
     ["央视", "4"], ["BBC", "1"], ["探索频道", "7"], ["国家地理", "14"], ["NHK", "2"], ["历史频道", "6"],
     ["卫视", "8"], ["自制", "9"], ["ITV", "5"], ["SKY", "3"], ["ZDF", "10"], ["合作机构", "11"],
     ["国内其他", "12"], ["国外其他", "13"], ["索尼", "15"], ["环球", "16"], ["迪士尼", "19"],
   ]]]),
-  filter("season_version", "Format", [[animation, [["正片", "1"], ["电影", "2"], ["其他", "3"]]]]),
-  filter("is_finish", "Status", [[animation, [["完结", "1"], ["连载", "0"]]]]),
-  filter("spoken_language_type", "Audio", [[["1"], [["原声", "1"], ["中文配音", "2"]]]]),
-  filter("season_month", "Season", [[["1"], [["1月", "1"], ["4月", "4"], ["7月", "7"], ["10月", "10"]]]]),
-  filter("season_status", "Access", [
+  filter("season_version", "Format", null, [[animation, [["正片", "1"], ["电影", "2"], ["其他", "3"]]]]),
+  filter("is_finish", "Status", null, [[animation, [["完结", "1"], ["连载", "0"]]]]),
+  filter("spoken_language_type", "Audio", null, [[["1"], [["原声", "1"], ["中文配音", "2"]]]]),
+  filter("season_month", "Season", null, [[["1"], [["1月", "1"], ["4月", "4"], ["7月", "7"], ["10月", "10"]]]]),
+  filter("copyright", "Copyright", null, [[animation, [["独家", "3"], ["其他", "1,2,4"]]]]),
+  filter("season_status", "Access", "lock.open", [
     [channels.map(c => c.value), [["免费", "1"], ["大会员", "4,6"]]],
     [["1", "2", "4"], [["付费", "2,6"]]],
   ]),
   {
-    name: "order", title: "Sort", type: "enumeration", defaultValue: "2",
+    name: "order", title: "Sort", icon: "arrow.up.arrow.down", type: "enumeration", defaultValue: "2",
     enumOptions: [
       { title: "Views", value: "2" },
       { title: "Rating", value: "4" },
@@ -203,7 +208,7 @@ export const queries = [
     function: "catalog", title: "Movies and Series", icon: "film",
     resultType: "mixed", preserveOrder: true, cacheTtlInDays: 1, defaultTitle: "$channel.selectedItem.title",
     params: [
-      { name: "channel", title: "Channel", type: "enumeration", defaultValue: "2", enumOptions: channels },
+      { name: "channel", title: "Channel", type: "enumeration", defaultValue: "2", icon: "tv", enumOptions: channels },
       ...filters, page,
     ],
   },
@@ -212,7 +217,7 @@ export const queries = [
     resultType: "bilibili", filters: videoFilters, preserveOrder: true, cacheTtlInDays: 0,
     params: [
       {
-        name: "section", title: "Section", type: "enumeration", defaultValue: "",
+        name: "section", title: "Section", type: "enumeration", defaultValue: "", icon: "square.grid.2x2",
         enumOptions: [{ title: "All", value: "" }, ...sections.map(([title, value]) => ({ title, value }))],
       },
       audioOnly, page,
@@ -316,6 +321,7 @@ export const translation = {
   "Liked Videos": { "zh-Hans": "点赞的视频", "zh-Hant": "按讚的影片", "*": "Liked Videos" },
   "Page Size": { "zh-Hans": "每页数量", "zh-Hant": "每頁數量", "*": "Page Size" },
   "Page": { "zh-Hans": "页码", "zh-Hant": "頁碼", "*": "Page" },
+  "Copyright": { "zh-Hans": "版权", "zh-Hant": "版權", "*": "Copyright" },
 };
 
 // Bilibili sometimes answers -352 to a short User-Agent.
