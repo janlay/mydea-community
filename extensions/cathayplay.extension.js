@@ -8,6 +8,7 @@ export const meta = {
   description: "The only streaming platform dedicated to independent East Asian cinema",
   version: "1.0",
   url: "https://cathayplay.com/",
+  icon: "cathayplay.png",
   domains: ["cathayplay.com"],
 };
 
